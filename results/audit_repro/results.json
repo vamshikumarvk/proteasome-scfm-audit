@@ -1,0 +1,1261 @@
+{
+ "run_id": "audit-repro-20261213-r01",
+ "created_utc": "2026-12-14T00:19:19Z",
+ "inputs": {
+  "cells": {
+   "path": "/tmp/ab/data/cells.parquet",
+   "bytes": 1399516,
+   "n": 83969
+  },
+  "recipe_fingerprint_tokens": "9d654e42224735ed",
+  "embedding_fingerprints": {
+   "trained": "ba544a3593b3f8f1",
+   "random": "58e904eb4959ee8c"
+  },
+  "data_space_genes": 7028,
+  "pca": "PCA-50 arpack, sparse",
+  "units": {
+   "total": 1459,
+   "headline": 1309,
+   "by_pair": {
+    "Binimetinib | Trametinib": 274,
+    "Bortezomib | Binimetinib": 144,
+    "Bortezomib | Ixazomib": 150,
+    "Bortezomib | Ixazomib citrate": 134,
+    "Bortezomib | Pimitespib": 123,
+    "Bortezomib | Trametinib": 144,
+    "Ixazomib citrate | Binimetinib": 122,
+    "Ixazomib citrate | Trametinib": 124,
+    "Pimitespib | Binimetinib": 122,
+    "Pimitespib | Trametinib": 122
+   }
+  }
+ },
+ "status": {},
+ "A_headline_point_estimates": {
+  "trained_L17": {
+   "same_cos": 0.574885240615495,
+   "cross_cos": 0.3192956126377362,
+   "mech_gap": 0.25558962797775875,
+   "same_resid": 0.5020208990638566,
+   "cross_resid": 0.1726320426654624,
+   "gap_resid": 0.3293888563983942,
+   "saved_gap_resid": 0.3293888563983942,
+   "saved_mech_gap": 0.25558962797775875,
+   "abs_diff_gap_resid_vs_saved": 0.0
+  },
+  "random_L17": {
+   "same_cos": 0.3304201964997627,
+   "cross_cos": 0.3669859915385151,
+   "mech_gap": -0.0365657950387524,
+   "same_resid": 0.3071697952043408,
+   "cross_resid": 0.32390503288715916,
+   "gap_resid": -0.01673523768281837,
+   "saved_gap_resid": -0.01673523768281837,
+   "saved_mech_gap": -0.0365657950387524,
+   "abs_diff_gap_resid_vs_saved": 0.0
+  },
+  "pca50": {
+   "same_cos": 0.6770554273528568,
+   "cross_cos": 0.3469439899639238,
+   "mech_gap": 0.33011143738893306,
+   "same_resid": 0.5785305743976377,
+   "cross_resid": 0.12332462144477517,
+   "gap_resid": 0.4552059529528625,
+   "saved_gap_resid": 0.4552061085185198,
+   "saved_mech_gap": 0.3301115364876824,
+   "abs_diff_gap_resid_vs_saved": 1.5556565730046046e-07
+  }
+ },
+ "B_well_level_permutation": {
+  "trained_L17": {
+   "cos_resid": {
+    "T_same_minus_cross": 0.4878212163527882,
+    "p_one_sided": 0.006249687515624219,
+    "n_same": 9,
+    "n_cross": 21,
+    "mean_same": 0.5012740833934106,
+    "mean_cross": 0.013452867040622424
+   },
+   "cos": {
+    "T_same_minus_cross": 0.3078850732295265,
+    "p_one_sided": 0.014849257537123144,
+    "n_same": 9,
+    "n_cross": 21,
+    "mean_same": 0.6177504101429784,
+    "mean_cross": 0.30986533691345186
+   }
+  },
+  "random_L17": {
+   "cos_resid": {
+    "T_same_minus_cross": 0.26809085412073363,
+    "p_one_sided": 0.1094945252737363,
+    "n_same": 9,
+    "n_cross": 21,
+    "mean_same": 0.4236371692667831,
+    "mean_cross": 0.15554631514604944
+   },
+   "cos": {
+    "T_same_minus_cross": 0.1412302845124822,
+    "p_one_sided": 0.21793910304484776,
+    "n_same": 9,
+    "n_cross": 21,
+    "mean_same": 0.4666735598858673,
+    "mean_cross": 0.3254432753733851
+   }
+  },
+  "pca50": {
+   "cos_resid": {
+    "T_same_minus_cross": 0.7058446768320138,
+    "p_one_sided": 0.00039998000099995,
+    "n_same": 9,
+    "n_cross": 21,
+    "mean_same": 0.60634497460965,
+    "mean_cross": -0.09949970222236383
+   },
+   "cos": {
+    "T_same_minus_cross": 0.4033119974723382,
+    "p_one_sided": 0.00034998250087495624,
+    "n_same": 9,
+    "n_cross": 21,
+    "mean_same": 0.743299385119561,
+    "mean_cross": 0.33998738764722275
+   }
+  },
+  "pca_ge_trained_in_same_wells_cos_resid": {
+   "count": 7,
+   "of": 9
+  },
+  "n_perm": 20000,
+  "wells_table": {
+   "trained_L17": [
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate1",
+     "role": "same_mech",
+     "n_lines": 45,
+     "cos_resid": -0.1418,
+     "cos": 0.1553
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate10",
+     "role": "same_mech",
+     "n_lines": 44,
+     "cos_resid": 0.3507,
+     "cos": 0.4189
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate11",
+     "role": "same_mech",
+     "n_lines": 43,
+     "cos_resid": 0.6221,
+     "cos": 0.7545
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate12",
+     "role": "same_mech",
+     "n_lines": 44,
+     "cos_resid": 0.7905,
+     "cos": 0.8621
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate2",
+     "role": "same_mech",
+     "n_lines": 49,
+     "cos_resid": 0.9165,
+     "cos": 0.9412
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate3",
+     "role": "same_mech",
+     "n_lines": 49,
+     "cos_resid": 0.4638,
+     "cos": 0.5444
+    },
+    {
+     "pair": "Bortezomib | Binimetinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.5895,
+     "cos": -0.0078
+    },
+    {
+     "pair": "Bortezomib | Binimetinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": 0.4199,
+     "cos": 0.6401
+    },
+    {
+     "pair": "Bortezomib | Binimetinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": -0.4263,
+     "cos": 0.1829
+    },
+    {
+     "pair": "Bortezomib | Ixazomib citrate",
+     "well": "plate1/plate10",
+     "role": "same_mech",
+     "n_lines": 34,
+     "cos_resid": 0.4455,
+     "cos": 0.4342
+    },
+    {
+     "pair": "Bortezomib | Ixazomib citrate",
+     "well": "plate2/plate11",
+     "role": "same_mech",
+     "n_lines": 50,
+     "cos_resid": 0.2545,
+     "cos": 0.5668
+    },
+    {
+     "pair": "Bortezomib | Ixazomib citrate",
+     "well": "plate3/plate12",
+     "role": "same_mech",
+     "n_lines": 50,
+     "cos_resid": 0.8097,
+     "cos": 0.8823
+    },
+    {
+     "pair": "Bortezomib | Pimitespib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 34,
+     "cos_resid": -0.0954,
+     "cos": 0.3247
+    },
+    {
+     "pair": "Bortezomib | Pimitespib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 47,
+     "cos_resid": 0.7114,
+     "cos": 0.7508
+    },
+    {
+     "pair": "Bortezomib | Pimitespib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 42,
+     "cos_resid": -0.1837,
+     "cos": 0.1222
+    },
+    {
+     "pair": "Bortezomib | Trametinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.0149,
+     "cos": 0.2204
+    },
+    {
+     "pair": "Bortezomib | Trametinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": 0.4496,
+     "cos": 0.6467
+    },
+    {
+     "pair": "Bortezomib | Trametinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": 0.0189,
+     "cos": 0.2215
+    },
+    {
+     "pair": "Ixazomib citrate | Binimetinib",
+     "well": "plate10",
+     "role": "cross_mech",
+     "n_lines": 31,
+     "cos_resid": 0.0249,
+     "cos": 0.0969
+    },
+    {
+     "pair": "Ixazomib citrate | Binimetinib",
+     "well": "plate11",
+     "role": "cross_mech",
+     "n_lines": 45,
+     "cos_resid": -0.4149,
+     "cos": 0.073
+    },
+    {
+     "pair": "Ixazomib citrate | Binimetinib",
+     "well": "plate12",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.625,
+     "cos": 0.0638
+    },
+    {
+     "pair": "Ixazomib citrate | Trametinib",
+     "well": "plate10",
+     "role": "cross_mech",
+     "n_lines": 34,
+     "cos_resid": 0.6794,
+     "cos": 0.682
+    },
+    {
+     "pair": "Ixazomib citrate | Trametinib",
+     "well": "plate11",
+     "role": "cross_mech",
+     "n_lines": 44,
+     "cos_resid": -0.255,
+     "cos": 0.235
+    },
+    {
+     "pair": "Ixazomib citrate | Trametinib",
+     "well": "plate12",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.5381,
+     "cos": -0.0026
+    },
+    {
+     "pair": "Pimitespib | Binimetinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 33,
+     "cos_resid": 0.4964,
+     "cos": 0.7007
+    },
+    {
+     "pair": "Pimitespib | Binimetinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 47,
+     "cos_resid": 0.8602,
+     "cos": 0.8798
+    },
+    {
+     "pair": "Pimitespib | Binimetinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 42,
+     "cos_resid": -0.0511,
+     "cos": 0.2344
+    },
+    {
+     "pair": "Pimitespib | Trametinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 33,
+     "cos_resid": -0.4069,
+     "cos": -0.0211
+    },
+    {
+     "pair": "Pimitespib | Trametinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 47,
+     "cos_resid": 0.8943,
+     "cos": 0.9088
+    },
+    {
+     "pair": "Pimitespib | Trametinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 42,
+     "cos_resid": -0.6715,
+     "cos": -0.445
+    }
+   ],
+   "random_L17": [
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate1",
+     "role": "same_mech",
+     "n_lines": 45,
+     "cos_resid": -0.0393,
+     "cos": 0.1976
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate10",
+     "role": "same_mech",
+     "n_lines": 44,
+     "cos_resid": 0.5287,
+     "cos": 0.3561
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate11",
+     "role": "same_mech",
+     "n_lines": 43,
+     "cos_resid": 0.6545,
+     "cos": 0.6835
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate12",
+     "role": "same_mech",
+     "n_lines": 44,
+     "cos_resid": 0.4844,
+     "cos": 0.7068
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate2",
+     "role": "same_mech",
+     "n_lines": 49,
+     "cos_resid": 0.9379,
+     "cos": 0.9618
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate3",
+     "role": "same_mech",
+     "n_lines": 49,
+     "cos_resid": 0.5292,
+     "cos": 0.3788
+    },
+    {
+     "pair": "Bortezomib | Binimetinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.7501,
+     "cos": -0.3183
+    },
+    {
+     "pair": "Bortezomib | Binimetinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": 0.8673,
+     "cos": 0.9265
+    },
+    {
+     "pair": "Bortezomib | Binimetinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": -0.2864,
+     "cos": 0.1725
+    },
+    {
+     "pair": "Bortezomib | Ixazomib citrate",
+     "well": "plate1/plate10",
+     "role": "same_mech",
+     "n_lines": 34,
+     "cos_resid": 0.6692,
+     "cos": 0.5143
+    },
+    {
+     "pair": "Bortezomib | Ixazomib citrate",
+     "well": "plate2/plate11",
+     "role": "same_mech",
+     "n_lines": 50,
+     "cos_resid": -0.5375,
+     "cos": -0.2149
+    },
+    {
+     "pair": "Bortezomib | Ixazomib citrate",
+     "well": "plate3/plate12",
+     "role": "same_mech",
+     "n_lines": 50,
+     "cos_resid": 0.5857,
+     "cos": 0.6161
+    },
+    {
+     "pair": "Bortezomib | Pimitespib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 34,
+     "cos_resid": -0.4628,
+     "cos": 0.0527
+    },
+    {
+     "pair": "Bortezomib | Pimitespib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 47,
+     "cos_resid": 0.9277,
+     "cos": 0.9502
+    },
+    {
+     "pair": "Bortezomib | Pimitespib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 42,
+     "cos_resid": -0.1211,
+     "cos": 0.3846
+    },
+    {
+     "pair": "Bortezomib | Trametinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.114,
+     "cos": 0.0042
+    },
+    {
+     "pair": "Bortezomib | Trametinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": 0.8713,
+     "cos": 0.9208
+    },
+    {
+     "pair": "Bortezomib | Trametinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": -0.0817,
+     "cos": -0.148
+    },
+    {
+     "pair": "Ixazomib citrate | Binimetinib",
+     "well": "plate10",
+     "role": "cross_mech",
+     "n_lines": 31,
+     "cos_resid": 0.2139,
+     "cos": 0.0437
+    },
+    {
+     "pair": "Ixazomib citrate | Binimetinib",
+     "well": "plate11",
+     "role": "cross_mech",
+     "n_lines": 45,
+     "cos_resid": -0.0127,
+     "cos": 0.0582
+    },
+    {
+     "pair": "Ixazomib citrate | Binimetinib",
+     "well": "plate12",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.2427,
+     "cos": -0.0109
+    },
+    {
+     "pair": "Ixazomib citrate | Trametinib",
+     "well": "plate10",
+     "role": "cross_mech",
+     "n_lines": 34,
+     "cos_resid": 0.8829,
+     "cos": 0.8894
+    },
+    {
+     "pair": "Ixazomib citrate | Trametinib",
+     "well": "plate11",
+     "role": "cross_mech",
+     "n_lines": 44,
+     "cos_resid": 0.0895,
+     "cos": 0.161
+    },
+    {
+     "pair": "Ixazomib citrate | Trametinib",
+     "well": "plate12",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.4793,
+     "cos": -0.121
+    },
+    {
+     "pair": "Pimitespib | Binimetinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 33,
+     "cos_resid": 0.6832,
+     "cos": 0.8324
+    },
+    {
+     "pair": "Pimitespib | Binimetinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 47,
+     "cos_resid": 0.9464,
+     "cos": 0.9654
+    },
+    {
+     "pair": "Pimitespib | Binimetinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 42,
+     "cos_resid": -0.0385,
+     "cos": 0.3434
+    },
+    {
+     "pair": "Pimitespib | Trametinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 33,
+     "cos_resid": -0.0288,
+     "cos": 0.2374
+    },
+    {
+     "pair": "Pimitespib | Trametinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 47,
+     "cos_resid": 0.959,
+     "cos": 0.9741
+    },
+    {
+     "pair": "Pimitespib | Trametinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 42,
+     "cos_resid": -0.5566,
+     "cos": -0.4839
+    }
+   ],
+   "pca50": [
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate1",
+     "role": "same_mech",
+     "n_lines": 45,
+     "cos_resid": 0.0091,
+     "cos": 0.4225
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate10",
+     "role": "same_mech",
+     "n_lines": 44,
+     "cos_resid": 0.5428,
+     "cos": 0.7335
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate11",
+     "role": "same_mech",
+     "n_lines": 43,
+     "cos_resid": 0.7336,
+     "cos": 0.8345
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate12",
+     "role": "same_mech",
+     "n_lines": 44,
+     "cos_resid": 0.815,
+     "cos": 0.93
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate2",
+     "role": "same_mech",
+     "n_lines": 49,
+     "cos_resid": 0.8335,
+     "cos": 0.9103
+    },
+    {
+     "pair": "Binimetinib | Trametinib",
+     "well": "plate3",
+     "role": "same_mech",
+     "n_lines": 49,
+     "cos_resid": 0.5941,
+     "cos": 0.643
+    },
+    {
+     "pair": "Bortezomib | Binimetinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.625,
+     "cos": 0.1112
+    },
+    {
+     "pair": "Bortezomib | Binimetinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": 0.2655,
+     "cos": 0.6179
+    },
+    {
+     "pair": "Bortezomib | Binimetinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": -0.6086,
+     "cos": 0.1821
+    },
+    {
+     "pair": "Bortezomib | Ixazomib citrate",
+     "well": "plate1/plate10",
+     "role": "same_mech",
+     "n_lines": 34,
+     "cos_resid": 0.4132,
+     "cos": 0.5115
+    },
+    {
+     "pair": "Bortezomib | Ixazomib citrate",
+     "well": "plate2/plate11",
+     "role": "same_mech",
+     "n_lines": 50,
+     "cos_resid": 0.6462,
+     "cos": 0.7881
+    },
+    {
+     "pair": "Bortezomib | Ixazomib citrate",
+     "well": "plate3/plate12",
+     "role": "same_mech",
+     "n_lines": 50,
+     "cos_resid": 0.8696,
+     "cos": 0.9162
+    },
+    {
+     "pair": "Bortezomib | Pimitespib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 34,
+     "cos_resid": 0.0295,
+     "cos": 0.4826
+    },
+    {
+     "pair": "Bortezomib | Pimitespib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 47,
+     "cos_resid": 0.5668,
+     "cos": 0.7092
+    },
+    {
+     "pair": "Bortezomib | Pimitespib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 42,
+     "cos_resid": -0.1476,
+     "cos": 0.2741
+    },
+    {
+     "pair": "Bortezomib | Trametinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.242,
+     "cos": 0.1644
+    },
+    {
+     "pair": "Bortezomib | Trametinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": 0.2168,
+     "cos": 0.5957
+    },
+    {
+     "pair": "Bortezomib | Trametinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 49,
+     "cos_resid": -0.2368,
+     "cos": 0.0769
+    },
+    {
+     "pair": "Ixazomib citrate | Binimetinib",
+     "well": "plate10",
+     "role": "cross_mech",
+     "n_lines": 31,
+     "cos_resid": 0.0622,
+     "cos": 0.2984
+    },
+    {
+     "pair": "Ixazomib citrate | Binimetinib",
+     "well": "plate11",
+     "role": "cross_mech",
+     "n_lines": 45,
+     "cos_resid": -0.6605,
+     "cos": -0.0686
+    },
+    {
+     "pair": "Ixazomib citrate | Binimetinib",
+     "well": "plate12",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.7114,
+     "cos": 0.1523
+    },
+    {
+     "pair": "Ixazomib citrate | Trametinib",
+     "well": "plate10",
+     "role": "cross_mech",
+     "n_lines": 34,
+     "cos_resid": 0.4674,
+     "cos": 0.553
+    },
+    {
+     "pair": "Ixazomib citrate | Trametinib",
+     "well": "plate11",
+     "role": "cross_mech",
+     "n_lines": 44,
+     "cos_resid": -0.5458,
+     "cos": 0.1627
+    },
+    {
+     "pair": "Ixazomib citrate | Trametinib",
+     "well": "plate12",
+     "role": "cross_mech",
+     "n_lines": 46,
+     "cos_resid": -0.6495,
+     "cos": 0.1248
+    },
+    {
+     "pair": "Pimitespib | Binimetinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 33,
+     "cos_resid": 0.2266,
+     "cos": 0.6779
+    },
+    {
+     "pair": "Pimitespib | Binimetinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 47,
+     "cos_resid": 0.833,
+     "cos": 0.875
+    },
+    {
+     "pair": "Pimitespib | Binimetinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 42,
+     "cos_resid": -0.1537,
+     "cos": 0.3327
+    },
+    {
+     "pair": "Pimitespib | Trametinib",
+     "well": "plate1",
+     "role": "cross_mech",
+     "n_lines": 33,
+     "cos_resid": -0.3171,
+     "cos": 0.2717
+    },
+    {
+     "pair": "Pimitespib | Trametinib",
+     "well": "plate2",
+     "role": "cross_mech",
+     "n_lines": 47,
+     "cos_resid": 0.8469,
+     "cos": 0.8834
+    },
+    {
+     "pair": "Pimitespib | Trametinib",
+     "well": "plate3",
+     "role": "cross_mech",
+     "n_lines": 42,
+     "cos_resid": -0.7061,
+     "cos": -0.3376
+    }
+   ]
+  }
+ },
+ "C_well_leakage": {
+  "dmso_vs_dmso": {
+   "plate1": {
+    "trained": 0.7710762687309684,
+    "pca50": 0.6615230420750897,
+    "random": 0.5951847539074673,
+    "gene_count": 0.5834799373857646,
+    "n_cells": 4687
+   },
+   "plate10": {
+    "trained": 0.7493699990003433,
+    "pca50": 0.6828882688120168,
+    "random": 0.615602901612055,
+    "gene_count": 0.6018558842832245,
+    "n_cells": 4667
+   },
+   "plate11": {
+    "trained": 0.7439893925739267,
+    "pca50": 0.6740030200686552,
+    "random": 0.5951204965103697,
+    "gene_count": 0.5753764877957728,
+    "n_cells": 4689
+   },
+   "plate12": {
+    "trained": 0.7314425226126201,
+    "pca50": 0.673642848615763,
+    "random": 0.601554446354013,
+    "gene_count": 0.5720482337492088,
+    "n_cells": 4655
+   },
+   "plate2": {
+    "trained": 0.7457507035259063,
+    "pca50": 0.659128547517887,
+    "random": 0.5761525869521233,
+    "gene_count": 0.5457220107046294,
+    "n_cells": 4689
+   },
+   "plate3": {
+    "trained": 0.7333405458554494,
+    "pca50": 0.6762760644357895,
+    "random": 0.5929576345282569,
+    "gene_count": 0.5237100624987121,
+    "n_cells": 4672
+   }
+  },
+  "twin_plate_same_drug": {
+   "Binimetinib:plate1-vs-plate10": {
+    "trained": 0.8214542182326791,
+    "pca50": 0.7524898518595506,
+    "random": 0.6364789983963589,
+    "gene_count": 0.7076443127334109,
+    "n_cells": 4696
+   },
+   "Binimetinib:plate2-vs-plate11": {
+    "trained": 0.9716991512907575,
+    "pca50": 0.9332690659811482,
+    "random": 0.8000322067902588,
+    "gene_count": 0.7591173365386583,
+    "n_cells": 4678
+   },
+   "Binimetinib:plate3-vs-plate12": {
+    "trained": 0.8936049866570958,
+    "pca50": 0.7492947164163044,
+    "random": 0.6620536428228736,
+    "gene_count": 0.5168693220802402,
+    "n_cells": 4660
+   },
+   "Trametinib:plate1-vs-plate10": {
+    "trained": 0.8879808030256972,
+    "pca50": 0.8084075046696921,
+    "random": 0.663457402818378,
+    "gene_count": 0.6403121251750149,
+    "n_cells": 4644
+   },
+   "Trametinib:plate2-vs-plate11": {
+    "trained": 0.9803562189197076,
+    "pca50": 0.9299729705886184,
+    "random": 0.7887960641274023,
+    "gene_count": 0.7322224808329982,
+    "n_cells": 4670
+   },
+   "Trametinib:plate3-vs-plate12": {
+    "trained": 0.9931893072768996,
+    "pca50": 0.9819959370102262,
+    "random": 0.8396104071711789,
+    "gene_count": 0.7762837523571376,
+    "n_cells": 4726
+   }
+  },
+  "mek_pair_plate_matched": {
+   "trained": 0.8400182185805106,
+   "pca50": 0.7275863613835398,
+   "random": 0.660773032850764,
+   "gene_count": 0.6831006708362166,
+   "n_cells": 26150,
+   "n_lines": 49
+  },
+  "dmso_vs_dmso_mean_over_plates": {
+   "trained": 0.7458282387165358,
+   "pca50": 0.6712436319208669,
+   "random": 0.5960954699773808,
+   "gene_count": 0.5670321027362187
+  },
+  "twin_plate_mean": {
+   "trained": 0.9247141142338062,
+   "pca50": 0.85923834108759,
+   "random": 0.7317381203544085,
+   "gene_count": 0.6887415549529101
+  },
+  "margin_trained_minus_pca": {
+   "dmso_vs_dmso": 0.07458460679566892,
+   "mek_pair": 0.1124318571969708
+  }
+ },
+ "D_independent_vehicle": {
+  "n_units_headline": 1309,
+  "n_units_with_two_vehicle_wells": 1309,
+  "trained_L17": {
+   "shared": {
+    "mech_gap": 0.25558962797775875,
+    "gap_resid": 0.3293888563983942
+   },
+   "independent": {
+    "mech_gap": 0.2429872350572927,
+    "gap_resid": 0.30379635223085005
+   },
+   "btz_vs_citrate_cos": {
+    "shared": 0.5757565107049133,
+    "independent": 0.5419103429488057
+   },
+   "mek_cos": {
+    "shared": 0.5744591450243196,
+    "independent": 0.4042576837800796
+   }
+  },
+  "random_L17": {
+   "shared": {
+    "mech_gap": -0.0365657950387524,
+    "gap_resid": -0.01673523768281837
+   },
+   "independent": {
+    "mech_gap": 0.011126233206334046,
+    "gap_resid": 0.029461777232964004
+   },
+   "btz_vs_citrate_cos": {
+    "shared": 0.15997064377245823,
+    "independent": 0.13790784577765483
+   },
+   "mek_cos": {
+    "shared": 0.41377873688464883,
+    "independent": 0.15086904978651638
+   }
+  },
+  "pca50": {
+   "shared": {
+    "mech_gap": 0.33011143738893306,
+    "gap_resid": 0.45520595295286254
+   },
+   "independent": {
+    "mech_gap": 0.3001593218087993,
+    "gap_resid": 0.3990552861480032
+   },
+   "btz_vs_citrate_cos": {
+    "shared": 0.6893182948341768,
+    "independent": 0.6726831951345286
+   },
+   "mek_cos": {
+    "shared": 0.6710582585846201,
+    "independent": 0.5202384292015008
+   }
+  },
+  "expression_log1p": {
+   "shared": {
+    "mech_gap": 0.12012966719362167,
+    "gap_resid": 0.12782799070009243
+   },
+   "independent": {
+    "mech_gap": 0.13361186815297443,
+    "gap_resid": 0.14439766086635009
+   },
+   "btz_vs_citrate_cos": {
+    "shared": 0.37252220107288647,
+    "independent": 0.32645799364782063
+   },
+   "mek_cos": {
+    "shared": 0.47416575206898354,
+    "independent": 0.19645375229066397
+   }
+  },
+  "definition": "drug A subtracts the mean of DMSO well 1 (lower sample id) on its plate, drug B the mean of DMSO well 2 on its plate; shared = both subtract the stratum vehicle mean over both wells (the headline definition). Same units in both columns (units with 2 vehicle wells >= 5 cells each). The distress axis u is the headline one."
+ },
+ "E_step28_from_cached_scores": {
+  "drugs_in_cache": [
+   "Bortezomib",
+   "Homoharringtonine",
+   "Ixazomib",
+   "Ixazomib citrate",
+   "Menadione",
+   "Pimitespib"
+  ],
+  "n_cells": 40992,
+  "btz_vs_plain_ixazomib__cell_type_plate": {
+   "a": "Bortezomib",
+   "b": "Ixazomib",
+   "n_strata": 135,
+   "n_matched_pairs": 1702,
+   "mean_severity_gap": 0.09642313666005838,
+   "matched": {
+    "proteotoxic": 0.8437122114924384,
+    "isr": 0.053219082720216034,
+    "oxidative": 0.07015618648665704
+   },
+   "matched_sd": {
+    "proteotoxic": 0.4286056271014653,
+    "isr": 0.18893753063038213,
+    "oxidative": 0.10953443159438514
+   },
+   "unmatched": {
+    "proteotoxic": 0.8378355584703125,
+    "isr": 0.07482624010178376,
+    "oxidative": 0.05926920962480309
+   },
+   "mean_abs_matched": 0.32236249356643715
+  },
+  "btz_vs_citrate__cell_type_only_(plate_not_held_fixed)": {
+   "a": "Bortezomib",
+   "b": "Ixazomib citrate",
+   "n_strata": 50,
+   "n_matched_pairs": 2229,
+   "mean_severity_gap": 0.09925493539969521,
+   "matched": {
+    "proteotoxic": 0.39635607526131067,
+    "isr": 0.008634479757167055,
+    "oxidative": 0.01926042297539946
+   },
+   "matched_sd": {
+    "proteotoxic": 0.15558276927164744,
+    "isr": 0.09704288000993301,
+    "oxidative": 0.08053973799607332
+   },
+   "unmatched": {
+    "proteotoxic": 0.3857076408979018,
+    "isr": 0.018684197950778123,
+    "oxidative": 0.014483474703741818
+   },
+   "mean_abs_matched": 0.14141699266462573,
+   "pct_of_corrected_null_below": 25.0,
+   "n_null_distinct_pairs": 12,
+   "pct_of_original_style_null_below": 21.428571428571427,
+   "n_original_style_distinct_pairs": 14
+  },
+  "btz_vs_citrate__cell_type_plate": null,
+  "corrected_null_pairs_cell_type_matched": {
+   "Bortezomib|Homoharringtonine": 0.4030316710544048,
+   "Bortezomib|Menadione": 0.3587950398959682,
+   "Bortezomib|Pimitespib": 0.3172724198552788,
+   "Homoharringtonine|Ixazomib": 0.24776249893073124,
+   "Homoharringtonine|Ixazomib citrate": 0.2915121719853178,
+   "Homoharringtonine|Menadione": 0.29093635677227386,
+   "Homoharringtonine|Pimitespib": 0.24394898379438837,
+   "Ixazomib|Menadione": 0.03767651401908589,
+   "Ixazomib|Pimitespib": 0.01936701240397191,
+   "Ixazomib citrate|Menadione": 0.2150817403312947,
+   "Ixazomib citrate|Pimitespib": 0.1818400997097287,
+   "Menadione|Pimitespib": 0.03908339295888067
+  },
+  "original_style_null_pairs_includes_test_pair": {
+   "Bortezomib|Homoharringtonine": 0.4030316710544048,
+   "Bortezomib|Ixazomib citrate": 0.14141699266462573,
+   "Bortezomib|Menadione": 0.3587950398959682,
+   "Bortezomib|Pimitespib": 0.3172724198552788,
+   "Homoharringtonine|Ixazomib": 0.24776249893073124,
+   "Homoharringtonine|Ixazomib citrate": 0.2915121719853178,
+   "Homoharringtonine|Menadione": 0.29093635677227386,
+   "Homoharringtonine|Pimitespib": 0.24394898379438837,
+   "Ixazomib|Ixazomib citrate": 0.1812929724733986,
+   "Ixazomib|Menadione": 0.03767651401908589,
+   "Ixazomib|Pimitespib": 0.01936701240397191,
+   "Ixazomib citrate|Menadione": 0.2150817403312947,
+   "Ixazomib citrate|Pimitespib": 0.1818400997097287,
+   "Menadione|Pimitespib": 0.03908339295888067
+  },
+  "inflammatory_decoupling": {
+   "Bortezomib": {
+    "n": 2681,
+    "inflam_shift": -0.0003688506816881472,
+    "severity_shift": -0.28317590866714015,
+    "r_inflam_severity_per_cell": 0.08934831656621443
+   },
+   "Homoharringtonine": {
+    "n": 3674,
+    "inflam_shift": 0.35351008472250994,
+    "severity_shift": -0.44458185727022553,
+    "r_inflam_severity_per_cell": -0.07262030775839699
+   },
+   "Ixazomib": {
+    "n": 2734,
+    "inflam_shift": 0.02120347571592426,
+    "severity_shift": -0.5559958759769893,
+    "r_inflam_severity_per_cell": -0.03310771468015751
+   },
+   "Ixazomib citrate": {
+    "n": 2840,
+    "inflam_shift": 0.021235381237166916,
+    "severity_shift": -0.2480566099366363,
+    "r_inflam_severity_per_cell": 0.06813684232746686
+   },
+   "Menadione": {
+    "n": 2722,
+    "inflam_shift": 0.03205132994546479,
+    "severity_shift": -0.6407680613174872,
+    "r_inflam_severity_per_cell": -0.016826168011352317
+   },
+   "Pimitespib": {
+    "n": 2573,
+    "inflam_shift": 0.03134467275957226,
+    "severity_shift": -0.29694730662872765,
+    "r_inflam_severity_per_cell": -0.010205936397855216
+   }
+  },
+  "r_across_drugs_sev_shift_vs_inflam_shift": -0.13662761640608645
+ },
+ "expected_vs_observed": [
+  {
+   "item": "A trained gap_resid",
+   "quoted_in_audit_note": 0.329,
+   "this_run": 0.3293888563983942,
+   "status": "reproduced"
+  },
+  {
+   "item": "A random gap_resid",
+   "quoted_in_audit_note": -0.017,
+   "this_run": -0.01673523768281837,
+   "status": "reproduced"
+  },
+  {
+   "item": "A PCA-50 gap_resid",
+   "quoted_in_audit_note": 0.455,
+   "this_run": 0.4552059529528625,
+   "status": "reproduced"
+  },
+  {
+   "item": "B perm p trained",
+   "quoted_in_audit_note": 0.004,
+   "this_run": 0.006249687515624219,
+   "status": "see value (no tolerance set; permutation/other statistic)"
+  },
+  {
+   "item": "B perm p PCA-50",
+   "quoted_in_audit_note": 0.0005,
+   "this_run": 0.00039998000099995,
+   "status": "see value (no tolerance set; permutation/other statistic)"
+  },
+  {
+   "item": "B perm p random-init",
+   "quoted_in_audit_note": 0.57,
+   "this_run": 0.1094945252737363,
+   "status": "see value (no tolerance set; permutation/other statistic)"
+  },
+  {
+   "item": "C DMSO-vs-DMSO trained AUROC",
+   "quoted_in_audit_note": 0.778,
+   "this_run": 0.7458282387165358,
+   "status": "DIFFERS"
+  },
+  {
+   "item": "C DMSO-vs-DMSO PCA-50 AUROC",
+   "quoted_in_audit_note": 0.643,
+   "this_run": 0.6712436319208669,
+   "status": "reproduced"
+  },
+  {
+   "item": "C MEK trained AUROC (saved headline 0.840)",
+   "quoted_in_audit_note": 0.84,
+   "this_run": 0.8400182185805106,
+   "status": "reproduced"
+  },
+  {
+   "item": "C MEK PCA-50 AUROC (saved headline 0.728)",
+   "quoted_in_audit_note": 0.7276,
+   "this_run": 0.7275863613835398,
+   "status": "reproduced"
+  },
+  {
+   "item": "D independent-vehicle trained gap",
+   "quoted_in_audit_note": 0.243,
+   "this_run": 0.2429872350572927,
+   "status": "see value (no tolerance set; permutation/other statistic)"
+  },
+  {
+   "item": "D shared-vehicle trained gap",
+   "quoted_in_audit_note": 0.215,
+   "this_run": 0.25558962797775875,
+   "status": "see value (no tolerance set; permutation/other statistic)"
+  },
+  {
+   "item": "E BTZ-citrate matched proteotoxic offset",
+   "quoted_in_audit_note": 0.4,
+   "this_run": 0.39635607526131067,
+   "status": "reproduced"
+  }
+ ]
+}

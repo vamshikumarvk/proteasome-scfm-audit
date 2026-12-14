@@ -1,0 +1,19 @@
+# Endothelial transfer test: apply the Tahoe probe UNCHANGED to bortezomib vs carfilzomib in
+# GSE217898 (bulk, ~72 samples, iPSC-derived and aortic endothelial cells).
+# Nothing is fitted here. Keep model.backbone and the probe's layer identical to the Tahoe analysis.
+seed: 0
+device: cuda
+data:
+  adapter: gse217898
+  path: null
+  tumor_cell_types: []
+  vascular_cell_types: []   # fill from the GEO sample metadata
+  probe_train_drugs: []     # the transfer test trains nothing
+  twin_drugs: [bortezomib, carfilzomib]
+  secondary_twin_drugs: [bortezomib, carfilzomib]
+  controls: [DMSO, untreated]
+  match_on: [cell_type, time_h]
+gene_sets: {source: gmt, gmt_path: null, z_high: 1.5, z_low: 0.5, mask_label_genes: false}
+model: {backbone: geneformer, checkpoint: null, random_init: false, fp16: true, batch_size: 2}
+probe: {pooling: mean, l2: 1.0, epochs: 200, lr: 0.01, standardize: true}
+out_dir: runs/gse217898

@@ -1,0 +1,724 @@
+{
+ "script_id": "psm-robust-20261213-r01",
+ "n_expressed": 13760,
+ "module": [
+  "PSMA1",
+  "PSMA2",
+  "PSMA3",
+  "PSMA4",
+  "PSMA5",
+  "PSMA6",
+  "PSMA7",
+  "PSMB1",
+  "PSMB2",
+  "PSMB3",
+  "PSMB4",
+  "PSMB5",
+  "PSMB6",
+  "PSMB7",
+  "PSMC1",
+  "PSMC2",
+  "PSMC3",
+  "PSMC4",
+  "PSMC5",
+  "PSMC6",
+  "PSMD1",
+  "PSMD10",
+  "PSMD11",
+  "PSMD12",
+  "PSMD13",
+  "PSMD14",
+  "PSMD2",
+  "PSMD3",
+  "PSMD4",
+  "PSMD5",
+  "PSMD6",
+  "PSMD7",
+  "PSMD8",
+  "PSMD9"
+ ],
+ "baseline": {
+  "per_line": {
+   "Bortezomib": {
+    "PAE1": 0.9181408298508882,
+    "PAE2": 1.2800945612893242,
+    "iPSC_EC1": -0.012132310084957717,
+    "iPSC_EC2": 1.1672819814094335
+   },
+   "Carfilzomib": {
+    "PAE1": 0.7024549370387951,
+    "PAE2": 0.6827100377143028,
+    "iPSC_EC1": 1.168267851669798,
+    "iPSC_EC2": 1.262971265856523
+   }
+  },
+  "mean": {
+   "Bortezomib": 0.838346265616172,
+   "Carfilzomib": 0.9541010230698548
+  },
+  "comparators_mean": {
+   "Aspirin": 0.138481092885675,
+   "Cyclophosphamide": 0.09207020068032587,
+   "Lapatinib": 0.03155531323572803,
+   "Chloroquine": 0.09642109804399576,
+   "Sunitinib": 0.048686653038157966,
+   "Doxorubicin": -0.03145942560042349
+  },
+  "best_comparator": 0.138481092885675,
+  "random_percentile": {
+   "Bortezomib": 1.0,
+   "Carfilzomib": 1.0
+  }
+ },
+ "a_ipsc_ec1": {
+  "table": [
+   {
+    "line": "PAE1",
+    "drug": "DMSO",
+    "lib_size": 22261643,
+    "detected_gt0": 22002,
+    "detected_cpm1": 13226,
+    "module_abs_log2cpm": 6.300998009545605,
+    "severity_mean_abs_lfc": NaN,
+    "n_abs_lfc_gt1": NaN,
+    "module_score": NaN
+   },
+   {
+    "line": "PAE1",
+    "drug": "Aspirin",
+    "lib_size": 18514290,
+    "detected_gt0": 19747,
+    "detected_cpm1": 13006,
+    "module_abs_log2cpm": 6.424387723394183,
+    "severity_mean_abs_lfc": 0.3674178075592542,
+    "n_abs_lfc_gt1": 572.0,
+    "module_score": 0.12338971384857805
+   },
+   {
+    "line": "PAE1",
+    "drug": "Bortezomib",
+    "lib_size": 31490699,
+    "detected_gt0": 18806,
+    "detected_cpm1": 12892,
+    "module_abs_log2cpm": 7.219138839396495,
+    "severity_mean_abs_lfc": 0.49205035958906274,
+    "n_abs_lfc_gt1": 1486.0,
+    "module_score": 0.9181408298508882
+   },
+   {
+    "line": "PAE1",
+    "drug": "Carfilzomib",
+    "lib_size": 27732801,
+    "detected_gt0": 19009,
+    "detected_cpm1": 12910,
+    "module_abs_log2cpm": 7.0034529465844,
+    "severity_mean_abs_lfc": 0.5763535986776634,
+    "n_abs_lfc_gt1": 2267.0,
+    "module_score": 0.7024549370387951
+   },
+   {
+    "line": "PAE1",
+    "drug": "Chloroquine",
+    "lib_size": 22468412,
+    "detected_gt0": 20537,
+    "detected_cpm1": 13065,
+    "module_abs_log2cpm": 6.393300481797675,
+    "severity_mean_abs_lfc": 0.38961373900088697,
+    "n_abs_lfc_gt1": 774.0,
+    "module_score": 0.09230247225206988
+   },
+   {
+    "line": "PAE1",
+    "drug": "Cyclophosphamide",
+    "lib_size": 19199681,
+    "detected_gt0": 20491,
+    "detected_cpm1": 13122,
+    "module_abs_log2cpm": 6.427709910661431,
+    "severity_mean_abs_lfc": 0.3550429647916938,
+    "n_abs_lfc_gt1": 576.0,
+    "module_score": 0.12671190111582534
+   },
+   {
+    "line": "PAE1",
+    "drug": "Doxorubicin",
+    "lib_size": 23064883,
+    "detected_gt0": 20369,
+    "detected_cpm1": 12913,
+    "module_abs_log2cpm": 6.228264731167628,
+    "severity_mean_abs_lfc": 0.4359826797508098,
+    "n_abs_lfc_gt1": 1024.0,
+    "module_score": -0.07273327837797802
+   },
+   {
+    "line": "PAE1",
+    "drug": "Lapatinib",
+    "lib_size": 15587404,
+    "detected_gt0": 21189,
+    "detected_cpm1": 13305,
+    "module_abs_log2cpm": 6.1584642326047,
+    "severity_mean_abs_lfc": 0.3356048460310146,
+    "n_abs_lfc_gt1": 605.0,
+    "module_score": -0.1425337769409052
+   },
+   {
+    "line": "PAE1",
+    "drug": "Sunitinib",
+    "lib_size": 16914089,
+    "detected_gt0": 20328,
+    "detected_cpm1": 13069,
+    "module_abs_log2cpm": 6.197561694190704,
+    "severity_mean_abs_lfc": 0.39088940323394533,
+    "n_abs_lfc_gt1": 887.0,
+    "module_score": -0.10343631535490017
+   },
+   {
+    "line": "PAE2",
+    "drug": "DMSO",
+    "lib_size": 29525918,
+    "detected_gt0": 19914,
+    "detected_cpm1": 12958,
+    "module_abs_log2cpm": 6.250097723723409,
+    "severity_mean_abs_lfc": NaN,
+    "n_abs_lfc_gt1": NaN,
+    "module_score": NaN
+   },
+   {
+    "line": "PAE2",
+    "drug": "Aspirin",
+    "lib_size": 24657654,
+    "detected_gt0": 21488,
+    "detected_cpm1": 13171,
+    "module_abs_log2cpm": 6.3509562139493205,
+    "severity_mean_abs_lfc": 0.3032514994081136,
+    "n_abs_lfc_gt1": 401.0,
+    "module_score": 0.10085849022590997
+   },
+   {
+    "line": "PAE2",
+    "drug": "Bortezomib",
+    "lib_size": 18736355,
+    "detected_gt0": 16300,
+    "detected_cpm1": 12699,
+    "module_abs_log2cpm": 7.530192285012735,
+    "severity_mean_abs_lfc": 0.8898177091244752,
+    "n_abs_lfc_gt1": 5149.0,
+    "module_score": 1.2800945612893242
+   },
+   {
+    "line": "PAE2",
+    "drug": "Carfilzomib",
+    "lib_size": 27427961,
+    "detected_gt0": 17906,
+    "detected_cpm1": 12848,
+    "module_abs_log2cpm": 6.932807761437712,
+    "severity_mean_abs_lfc": 0.6691340187565341,
+    "n_abs_lfc_gt1": 3271.0,
+    "module_score": 0.6827100377143028
+   },
+   {
+    "line": "PAE2",
+    "drug": "Chloroquine",
+    "lib_size": 18005726,
+    "detected_gt0": 20304,
+    "detected_cpm1": 13027,
+    "module_abs_log2cpm": 6.4222639349244055,
+    "severity_mean_abs_lfc": 0.3684027492627356,
+    "n_abs_lfc_gt1": 642.0,
+    "module_score": 0.1721662112009956
+   },
+   {
+    "line": "PAE2",
+    "drug": "Cyclophosphamide",
+    "lib_size": 18133029,
+    "detected_gt0": 20007,
+    "detected_cpm1": 12982,
+    "module_abs_log2cpm": 6.475673586947883,
+    "severity_mean_abs_lfc": 0.4180947205944232,
+    "n_abs_lfc_gt1": 889.0,
+    "module_score": 0.22557586322447354
+   },
+   {
+    "line": "PAE2",
+    "drug": "Doxorubicin",
+    "lib_size": 25386672,
+    "detected_gt0": 15894,
+    "detected_cpm1": 12570,
+    "module_abs_log2cpm": 6.366714166218094,
+    "severity_mean_abs_lfc": 0.9321540819431129,
+    "n_abs_lfc_gt1": 5159.0,
+    "module_score": 0.11661644249468488
+   },
+   {
+    "line": "PAE2",
+    "drug": "Lapatinib",
+    "lib_size": 17642652,
+    "detected_gt0": 21127,
+    "detected_cpm1": 12954,
+    "module_abs_log2cpm": 6.567867115530015,
+    "severity_mean_abs_lfc": 0.39862514613780947,
+    "n_abs_lfc_gt1": 747.0,
+    "module_score": 0.31776939180660446
+   },
+   {
+    "line": "PAE2",
+    "drug": "Sunitinib",
+    "lib_size": 19046331,
+    "detected_gt0": 17521,
+    "detected_cpm1": 12740,
+    "module_abs_log2cpm": 6.572339535019318,
+    "severity_mean_abs_lfc": 0.5986824582293456,
+    "n_abs_lfc_gt1": 2491.0,
+    "module_score": 0.3222418112959097
+   },
+   {
+    "line": "iPSC_EC1",
+    "drug": "DMSO",
+    "lib_size": 18648096,
+    "detected_gt0": 21979,
+    "detected_cpm1": 13359,
+    "module_abs_log2cpm": 6.3856933702402685,
+    "severity_mean_abs_lfc": NaN,
+    "n_abs_lfc_gt1": NaN,
+    "module_score": NaN
+   },
+   {
+    "line": "iPSC_EC1",
+    "drug": "Aspirin",
+    "lib_size": 19073204,
+    "detected_gt0": 22670,
+    "detected_cpm1": 13535,
+    "module_abs_log2cpm": 6.428420270418311,
+    "severity_mean_abs_lfc": 0.2370894081411163,
+    "n_abs_lfc_gt1": 247.0,
+    "module_score": 0.04272690017804252
+   },
+   {
+    "line": "iPSC_EC1",
+    "drug": "Bortezomib",
+    "lib_size": 21630636,
+    "detected_gt0": 22339,
+    "detected_cpm1": 13589,
+    "module_abs_log2cpm": 6.3735610601553105,
+    "severity_mean_abs_lfc": 0.23825875038834335,
+    "n_abs_lfc_gt1": 264.0,
+    "module_score": -0.012132310084957717
+   },
+   {
+    "line": "iPSC_EC1",
+    "drug": "Carfilzomib",
+    "lib_size": 19887149,
+    "detected_gt0": 22738,
+    "detected_cpm1": 13340,
+    "module_abs_log2cpm": 7.5539612219100665,
+    "severity_mean_abs_lfc": 0.6482613530537591,
+    "n_abs_lfc_gt1": 2733.0,
+    "module_score": 1.168267851669798
+   },
+   {
+    "line": "iPSC_EC1",
+    "drug": "Chloroquine",
+    "lib_size": 20982808,
+    "detected_gt0": 21845,
+    "detected_cpm1": 13472,
+    "module_abs_log2cpm": 6.706070997914942,
+    "severity_mean_abs_lfc": 0.38901267032431047,
+    "n_abs_lfc_gt1": 747.0,
+    "module_score": 0.32037762767467404
+   },
+   {
+    "line": "iPSC_EC1",
+    "drug": "Cyclophosphamide",
+    "lib_size": 17741725,
+    "detected_gt0": 22108,
+    "detected_cpm1": 13720,
+    "module_abs_log2cpm": 6.43255363421002,
+    "severity_mean_abs_lfc": 0.3005936082498491,
+    "n_abs_lfc_gt1": 547.0,
+    "module_score": 0.04686026396975174
+   },
+   {
+    "line": "iPSC_EC1",
+    "drug": "Doxorubicin",
+    "lib_size": 16915062,
+    "detected_gt0": 19518,
+    "detected_cpm1": 13551,
+    "module_abs_log2cpm": 6.362830329027593,
+    "severity_mean_abs_lfc": 0.3073592012970262,
+    "n_abs_lfc_gt1": 430.0,
+    "module_score": -0.022863041212675246
+   },
+   {
+    "line": "iPSC_EC1",
+    "drug": "Lapatinib",
+    "lib_size": 19006912,
+    "detected_gt0": 22128,
+    "detected_cpm1": 13632,
+    "module_abs_log2cpm": 6.427262962976023,
+    "severity_mean_abs_lfc": 0.272524311764258,
+    "n_abs_lfc_gt1": 313.0,
+    "module_score": 0.04156959273575397
+   },
+   {
+    "line": "iPSC_EC1",
+    "drug": "Sunitinib",
+    "lib_size": 21252408,
+    "detected_gt0": 21569,
+    "detected_cpm1": 13429,
+    "module_abs_log2cpm": 6.507328084020946,
+    "severity_mean_abs_lfc": 0.2920610020953174,
+    "n_abs_lfc_gt1": 385.0,
+    "module_score": 0.12163471378067718
+   },
+   {
+    "line": "iPSC_EC2",
+    "drug": "DMSO",
+    "lib_size": 20838842,
+    "detected_gt0": 16556,
+    "detected_cpm1": 13834,
+    "module_abs_log2cpm": 6.563067727788095,
+    "severity_mean_abs_lfc": NaN,
+    "n_abs_lfc_gt1": NaN,
+    "module_score": NaN
+   },
+   {
+    "line": "iPSC_EC2",
+    "drug": "Aspirin",
+    "lib_size": 19325305,
+    "detected_gt0": 21102,
+    "detected_cpm1": 13631,
+    "module_abs_log2cpm": 6.8500169950782634,
+    "severity_mean_abs_lfc": 0.6804130838196963,
+    "n_abs_lfc_gt1": 3223.0,
+    "module_score": 0.2869492672901695
+   },
+   {
+    "line": "iPSC_EC2",
+    "drug": "Bortezomib",
+    "lib_size": 26841986,
+    "detected_gt0": 24851,
+    "detected_cpm1": 13788,
+    "module_abs_log2cpm": 7.730349709197528,
+    "severity_mean_abs_lfc": 0.6945437973257617,
+    "n_abs_lfc_gt1": 3125.0,
+    "module_score": 1.1672819814094335
+   },
+   {
+    "line": "iPSC_EC2",
+    "drug": "Carfilzomib",
+    "lib_size": 20908505,
+    "detected_gt0": 22844,
+    "detected_cpm1": 13502,
+    "module_abs_log2cpm": 7.826038993644619,
+    "severity_mean_abs_lfc": 0.8078366839898645,
+    "n_abs_lfc_gt1": 4104.0,
+    "module_score": 1.262971265856523
+   },
+   {
+    "line": "iPSC_EC2",
+    "drug": "Chloroquine",
+    "lib_size": 17667936,
+    "detected_gt0": 23058,
+    "detected_cpm1": 13918,
+    "module_abs_log2cpm": 6.363905808836338,
+    "severity_mean_abs_lfc": 0.5009724118693577,
+    "n_abs_lfc_gt1": 1680.0,
+    "module_score": -0.1991619189517565
+   },
+   {
+    "line": "iPSC_EC2",
+    "drug": "Cyclophosphamide",
+    "lib_size": 19317850,
+    "detected_gt0": 22332,
+    "detected_cpm1": 13664,
+    "module_abs_log2cpm": 6.532200502199347,
+    "severity_mean_abs_lfc": 0.5440246269563315,
+    "n_abs_lfc_gt1": 1947.0,
+    "module_score": -0.030867225588747084
+   },
+   {
+    "line": "iPSC_EC2",
+    "drug": "Doxorubicin",
+    "lib_size": 19393781,
+    "detected_gt0": 22848,
+    "detected_cpm1": 13813,
+    "module_abs_log2cpm": 6.416209902482368,
+    "severity_mean_abs_lfc": 0.5626197567559881,
+    "n_abs_lfc_gt1": 2117.0,
+    "module_score": -0.14685782530572555
+   },
+   {
+    "line": "iPSC_EC2",
+    "drug": "Lapatinib",
+    "lib_size": 20899010,
+    "detected_gt0": 22128,
+    "detected_cpm1": 13703,
+    "module_abs_log2cpm": 6.472483773129553,
+    "severity_mean_abs_lfc": 0.6128260153440156,
+    "n_abs_lfc_gt1": 2515.0,
+    "module_score": -0.09058395465854113
+   },
+   {
+    "line": "iPSC_EC2",
+    "drug": "Sunitinib",
+    "lib_size": 20295328,
+    "detected_gt0": 23539,
+    "detected_cpm1": 13849,
+    "module_abs_log2cpm": 6.41737413021904,
+    "severity_mean_abs_lfc": 0.5191613940040619,
+    "n_abs_lfc_gt1": 1773.0,
+    "module_score": -0.14569359756905484
+   }
+  ],
+  "btz_profile_corr_between_lines": {
+   "PAE1~PAE2": 0.7272330217519241,
+   "PAE1~iPSC_EC1": 0.04519868128838817,
+   "PAE1~iPSC_EC2": 0.3762673312538949,
+   "PAE2~iPSC_EC1": -0.015107469854010172,
+   "PAE2~iPSC_EC2": 0.3456159611854742,
+   "iPSC_EC1~iPSC_EC2": -0.02167595612323243
+  },
+  "cfz_profile_corr_between_lines": {
+   "PAE1~PAE2": 0.7698659403044973,
+   "PAE1~iPSC_EC1": -0.024104175176067538,
+   "PAE1~iPSC_EC2": 0.2898772576873765,
+   "PAE2~iPSC_EC1": 0.017939954557113398,
+   "PAE2~iPSC_EC2": 0.3779750627732546,
+   "iPSC_EC1~iPSC_EC2": 0.5579902100588733
+  },
+  "btz_vs_cfz_within_line": {
+   "PAE1": 0.8226470065605631,
+   "PAE2": 0.7567066903319412,
+   "iPSC_EC1": 0.17700409772708203,
+   "iPSC_EC2": 0.9277189326388225
+  },
+  "btz_slope_on_other_lines": {
+   "PAE1": 0.7719497379713143,
+   "PAE2": 1.321549139670533,
+   "iPSC_EC1": -0.0018146823547919183,
+   "iPSC_EC2": 0.6486267947560177
+  },
+  "hallmark": {
+   "PAE1_Bor": {
+    "HMOX1": 2.4,
+    "DDIT3": 0.408,
+    "SQSTM1": 0.752,
+    "UBC": 0.619,
+    "HSPA5": -0.234,
+    "ATF3": 0.11,
+    "NFE2L1": -0.465,
+    "NFE2L2": -0.072,
+    "BAG3": 0.446,
+    "DNAJB1": 0.066,
+    "HSPB1": 0.899,
+    "HERPUD1": 0.068,
+    "XBP1": 0.393
+   },
+   "PAE1_Car": {
+    "HMOX1": 1.093,
+    "DDIT3": 0.842,
+    "SQSTM1": -0.137,
+    "UBC": 0.099,
+    "HSPA5": 0.078,
+    "ATF3": 0.034,
+    "NFE2L1": -0.363,
+    "NFE2L2": -0.553,
+    "BAG3": -0.041,
+    "DNAJB1": -0.24,
+    "HSPB1": 1.456,
+    "HERPUD1": -0.092,
+    "XBP1": 0.622
+   },
+   "PAE2_Bor": {
+    "HMOX1": 2.727,
+    "DDIT3": 1.527,
+    "SQSTM1": 0.38,
+    "UBC": 0.472,
+    "HSPA5": -0.682,
+    "ATF3": -0.115,
+    "NFE2L1": -1.198,
+    "NFE2L2": -1.266,
+    "BAG3": -0.136,
+    "DNAJB1": -0.308,
+    "HSPB1": 1.585,
+    "HERPUD1": -0.4,
+    "XBP1": 0.185
+   },
+   "PAE2_Car": {
+    "HMOX1": 1.458,
+    "DDIT3": 0.082,
+    "SQSTM1": 0.139,
+    "UBC": -0.05,
+    "HSPA5": 0.011,
+    "ATF3": -0.0,
+    "NFE2L1": -0.081,
+    "NFE2L2": -1.62,
+    "BAG3": 0.261,
+    "DNAJB1": -0.211,
+    "HSPB1": 1.369,
+    "HERPUD1": -0.276,
+    "XBP1": 0.413
+   },
+   "iPSC_EC1_Bor": {
+    "HMOX1": 0.308,
+    "DDIT3": -0.295,
+    "SQSTM1": 0.307,
+    "UBC": -0.003,
+    "HSPA5": -0.397,
+    "ATF3": 0.183,
+    "NFE2L1": 0.234,
+    "NFE2L2": 0.235,
+    "BAG3": -0.034,
+    "DNAJB1": -0.023,
+    "HSPB1": 0.113,
+    "HERPUD1": -0.31,
+    "XBP1": -0.256
+   },
+   "iPSC_EC1_Car": {
+    "HMOX1": 4.87,
+    "DDIT3": 2.079,
+    "SQSTM1": 2.723,
+    "UBC": 3.263,
+    "HSPA5": 0.813,
+    "ATF3": 3.088,
+    "NFE2L1": 0.512,
+    "NFE2L2": 0.616,
+    "BAG3": 2.861,
+    "DNAJB1": 3.342,
+    "HSPB1": 1.506,
+    "HERPUD1": 0.015,
+    "XBP1": -0.503
+   },
+   "iPSC_EC2_Bor": {
+    "HMOX1": 5.314,
+    "DDIT3": 2.049,
+    "SQSTM1": 3.594,
+    "UBC": 1.815,
+    "HSPA5": -0.345,
+    "ATF3": 0.734,
+    "NFE2L1": 0.11,
+    "NFE2L2": -0.06,
+    "BAG3": 1.372,
+    "DNAJB1": 0.865,
+    "HSPB1": 1.055,
+    "HERPUD1": -0.162,
+    "XBP1": -0.529
+   },
+   "iPSC_EC2_Car": {
+    "HMOX1": 5.69,
+    "DDIT3": 2.87,
+    "SQSTM1": 4.184,
+    "UBC": 2.631,
+    "HSPA5": -0.111,
+    "ATF3": 2.266,
+    "NFE2L1": -0.357,
+    "NFE2L2": 0.255,
+    "BAG3": 2.264,
+    "DNAJB1": 2.567,
+    "HSPB1": 1.318,
+    "HERPUD1": -0.231,
+    "XBP1": -0.441
+   }
+  },
+  "module_72h": {
+   "PAE1": {
+    "Bortezomib": -0.03558237398148706,
+    "Carfilzomib": -0.13525166773673575
+   },
+   "PAE2": {
+    "Bortezomib": 0.28668723510262906,
+    "Carfilzomib": 0.5040823001651664
+   },
+   "iPSC_EC1": {
+    "Bortezomib": 0.22045367910285607,
+    "Carfilzomib": 1.2139320372856224
+   },
+   "iPSC_EC2": {
+    "Bortezomib": 0.5784458805764287,
+    "Carfilzomib": 0.030764397827790644
+   }
+  },
+  "mean_without_iPSC_EC1": {
+   "Bortezomib": 1.1218391241832153,
+   "Carfilzomib": 0.882712080203207
+  }
+ },
+ "b_logo": {
+  "btz_range": [
+   0.8225241365499493,
+   0.8658305139385212
+  ],
+  "cfz_range": [
+   0.9319054552056845,
+   0.9873121113255117
+  ],
+  "btz_min_lines_pos": 3,
+  "cfz_min_lines_pos": 4,
+  "btz_min_rand_pct": 1.0,
+  "cfz_min_rand_pct": 1.0,
+  "families": {
+   "drop_PSMA": {
+    "n": 27,
+    "btz": 0.8579860668998014,
+    "btz_pos": 3,
+    "cfz": 0.9784188265873978,
+    "cfz_pos": 4
+   },
+   "only_PSMA": {
+    "n": 7,
+    "btz": 0.7625927463793154,
+    "btz_pos": 3,
+    "cfz": 0.8603037809307605,
+    "cfz_pos": 4
+   },
+   "drop_PSMB": {
+    "n": 27,
+    "btz": 0.7538262657479642,
+    "btz_pos": 3,
+    "cfz": 0.8530345414051274,
+    "cfz_pos": 4
+   },
+   "only_PSMB": {
+    "n": 7,
+    "btz": 1.1643519793935448,
+    "btz_pos": 4,
+    "cfz": 1.3439288809195178,
+    "cfz_pos": 4
+   },
+   "drop_PSMC": {
+    "n": 28,
+    "btz": 0.8162724411040299,
+    "btz_pos": 3,
+    "cfz": 0.9312174834880871,
+    "cfz_pos": 4
+   },
+   "only_PSMC": {
+    "n": 6,
+    "btz": 0.9413574466728354,
+    "btz_pos": 3,
+    "cfz": 1.060890874451437,
+    "cfz_pos": 4
+   },
+   "drop_PSMD": {
+    "n": 20,
+    "btz": 0.9568378880223518,
+    "btz_pos": 3,
+    "cfz": 1.0897486939830285,
+    "cfz_pos": 4
+   },
+   "only_PSMD": {
+    "n": 14,
+    "btz": 0.6690725193216296,
+    "btz_pos": 3,
+    "cfz": 0.7603186360510352,
+    "cfz_pos": 4
+   }
+  },
+  "all_psm_n": 37,
+  "all_psm": {
+   "btz": 0.8342307695462046,
+   "cfz": 0.9176901686942776
+  },
+  "genes_btz_mean_pos": 32,
+  "genes_cfz_mean_pos": 33
+ }
+}

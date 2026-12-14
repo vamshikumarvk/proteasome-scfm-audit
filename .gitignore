@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.h5ad
+*.npz
+*.parquet
+*.memmap
+*.zip
+*.pdf
+*.docx
+data/
+emb/
+venv/
+.venv/

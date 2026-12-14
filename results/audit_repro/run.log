@@ -1,0 +1,27 @@
+[     1s] embeddings (83969, 1152) ba544a3593b3f8f1 58e904eb4959ee8c
+[    39s] PCA PCA-50 arpack, sparse
+[    40s] design ready 1459 units
+[    40s] A {'trained_L17': 0.3294, 'random_L17': -0.0167, 'pca50': 0.4552}
+[    41s] B {'trained_L17': {'T_same_minus_cross': 0.4878212163527882, 'p_one_sided': 0.006249687515624219, 'n_same': 9, 'n_cross': 21, 'mean_same': 0.5012740833934106, 'mean_cross': 0.013452867040622424}, 'random_L17': {'T_same_minus_cross': 0.26809085412073363, 'p_one_sided': 0.1094945252737363, 'n_same': 9, 'n_cross': 21, 'mean_same': 0.4236371692667831, 'mean_cross': 0.15554631514604944}, 'pca50': {'T_same_minus_cross': 0.7058446768320138, 'p_one_sided': 0.00039998000099995, 'n_same': 9, 'n_cross': 21, 'mean_same': 0.60634497460965, 'mean_cross': -0.09949970222236383}}
+[    75s] C dmso plate1 {'trained': 0.771, 'pca50': 0.662, 'random': 0.595, 'gene_count': 0.583}
+[   102s] C dmso plate10 {'trained': 0.749, 'pca50': 0.683, 'random': 0.616, 'gene_count': 0.602}
+[   131s] C dmso plate11 {'trained': 0.744, 'pca50': 0.674, 'random': 0.595, 'gene_count': 0.575}
+[   159s] C dmso plate12 {'trained': 0.731, 'pca50': 0.674, 'random': 0.602, 'gene_count': 0.572}
+[   187s] C dmso plate2 {'trained': 0.746, 'pca50': 0.659, 'random': 0.576, 'gene_count': 0.546}
+[   215s] C dmso plate3 {'trained': 0.733, 'pca50': 0.676, 'random': 0.593, 'gene_count': 0.524}
+[   414s] C done {'dmso_vs_dmso': 0.07458460679566892, 'mek_pair': 0.1124318571969708}
+[   419s] D {'trained_L17': {'mech_gap': 0.2429872350572927, 'gap_resid': 0.30379635223085005}, 'random_L17': {'mech_gap': 0.011126233206334046, 'gap_resid': 0.029461777232964004}, 'pca50': {'mech_gap': 0.3001593218087993, 'gap_resid': 0.3990552861480032}, 'expression_log1p': {'mech_gap': 0.13361186815297443, 'gap_resid': 0.14439766086635009}}
+[   422s] wrote /tmp/ab/out/results.json
+{'item': 'A trained gap_resid', 'quoted_in_audit_note': 0.329, 'this_run': 0.3293888563983942, 'status': 'reproduced'}
+{'item': 'A random gap_resid', 'quoted_in_audit_note': -0.017, 'this_run': -0.01673523768281837, 'status': 'reproduced'}
+{'item': 'A PCA-50 gap_resid', 'quoted_in_audit_note': 0.455, 'this_run': 0.4552059529528625, 'status': 'reproduced'}
+{'item': 'B perm p trained', 'quoted_in_audit_note': 0.004, 'this_run': 0.006249687515624219, 'status': 'see value (no tolerance set; permutation/other statistic)'}
+{'item': 'B perm p PCA-50', 'quoted_in_audit_note': 0.0005, 'this_run': 0.00039998000099995, 'status': 'see value (no tolerance set; permutation/other statistic)'}
+{'item': 'B perm p random-init', 'quoted_in_audit_note': 0.57, 'this_run': 0.1094945252737363, 'status': 'see value (no tolerance set; permutation/other statistic)'}
+{'item': 'C DMSO-vs-DMSO trained AUROC', 'quoted_in_audit_note': 0.778, 'this_run': 0.7458282387165358, 'status': 'DIFFERS'}
+{'item': 'C DMSO-vs-DMSO PCA-50 AUROC', 'quoted_in_audit_note': 0.643, 'this_run': 0.6712436319208669, 'status': 'reproduced'}
+{'item': 'C MEK trained AUROC (saved headline 0.840)', 'quoted_in_audit_note': 0.84, 'this_run': 0.8400182185805106, 'status': 'reproduced'}
+{'item': 'C MEK PCA-50 AUROC (saved headline 0.728)', 'quoted_in_audit_note': 0.7276, 'this_run': 0.7275863613835398, 'status': 'reproduced'}
+{'item': 'D independent-vehicle trained gap', 'quoted_in_audit_note': 0.243, 'this_run': 0.2429872350572927, 'status': 'see value (no tolerance set; permutation/other statistic)'}
+{'item': 'D shared-vehicle trained gap', 'quoted_in_audit_note': 0.215, 'this_run': 0.25558962797775875, 'status': 'see value (no tolerance set; permutation/other statistic)'}
+{'item': 'E BTZ-citrate matched proteotoxic offset', 'quoted_in_audit_note': 0.4, 'this_run': 0.39635607526131067, 'status': 'reproduced'}

@@ -1,0 +1,201 @@
+{
+ "mapping": {
+  "walchli_genes": 26666,
+  "walchli_genes_mapped_to_ensembl": 19281,
+  "fraction_genes_mapped": 0.7230555763894098,
+  "fraction_counts_mapped": 0.965898871421814,
+  "census_genes": 61497,
+  "LOAD_in_walchli": 38,
+  "LOAD_in_census": 38,
+  "LOAD_n": 38,
+  "CONST_in_walchli": 3,
+  "CONST_in_census": 3,
+  "CONST_n": 3,
+  "IMMUNO_in_walchli": 3,
+  "IMMUNO_in_census": 3,
+  "IMMUNO_n": 3,
+  "STRESS_in_walchli": 13,
+  "STRESS_in_census": 13,
+  "STRESS_n": 13,
+  "common_genes": 19281
+ },
+ "stats": {
+  "primary_walchli|B_load": {
+   "values": {
+    "brain": 0.0927700623869896,
+    "lung": 0.11301062256097794,
+    "PBMC": -0.0492473840713501
+   },
+   "spearman": 0.5,
+   "kendall": 0.33333333333333337,
+   "perm_p_one_sided": 0.5,
+   "n_types": 3,
+   "min_possible_p": 0.16666666666666666
+  },
+  "primary_walchli|B_ratio": {
+   "values": {
+    "brain": 0.11523935198783875,
+    "lung": 0.18290069699287415,
+    "PBMC": -0.49159476161003113
+   },
+   "spearman": 0.5,
+   "kendall": 0.33333333333333337,
+   "perm_p_one_sided": 0.5,
+   "n_types": 3,
+   "min_possible_p": 0.16666666666666666
+  },
+  "primary_walchli|genecount": {
+   "values": {
+    "brain": 0.1474610574778753,
+    "lung": 0.10452878501135936,
+    "PBMC": -0.14063934938426922
+   },
+   "spearman": 1.0,
+   "kendall": 1.0,
+   "perm_p_one_sided": 0.16666666666666666,
+   "n_types": 3,
+   "min_possible_p": 0.16666666666666666
+  },
+  "sensitivity_census_mixed|B_load": {
+   "values": {
+    "brain": -0.04206865280866623,
+    "lung": 0.11301062256097794,
+    "PBMC": -0.0492473840713501
+   },
+   "spearman": 0.5,
+   "kendall": 0.33333333333333337,
+   "perm_p_one_sided": 0.5,
+   "n_types": 3,
+   "min_possible_p": 0.16666666666666666
+  },
+  "sensitivity_census_mixed|B_ratio": {
+   "values": {
+    "brain": 0.7209874391555786,
+    "lung": 0.18290069699287415,
+    "PBMC": -0.49159476161003113
+   },
+   "spearman": 1.0,
+   "kendall": 1.0,
+   "perm_p_one_sided": 0.16666666666666666,
+   "n_types": 3,
+   "min_possible_p": 0.16666666666666666
+  },
+  "sensitivity_census_mixed|genecount": {
+   "values": {
+    "brain": -0.13086966258643445,
+    "lung": 0.10452878501135936,
+    "PBMC": -0.14063934938426922
+   },
+   "spearman": 0.5,
+   "kendall": 0.33333333333333337,
+   "perm_p_one_sided": 0.5,
+   "n_types": 3,
+   "min_possible_p": 0.16666666666666666
+  }
+ },
+ "checks": {
+  "stress_by_group": {
+   "PBMC_B": -0.20800000429153442,
+   "PBMC_T": -0.08500000089406967,
+   "PBMC_mono": -0.11599999666213989,
+   "brain_EC_mixed_vessel": -0.017000000923871994,
+   "brain_capillary_EC_walchli": 0.5519999861717224,
+   "fibroblast": 0.6100000143051147,
+   "hepatocyte": -0.2800000011920929,
+   "lung_capillary_EC": 0.38199999928474426,
+   "plasma_cell": -0.3230000138282776
+  },
+  "corr_stress_vs_B_load_across_groups": 0.26666666666666666,
+  "cell_level_spearman_stress_vs_B_load": 0.22535897315396317,
+  "assay_means_B_load": {
+   "PBMC_B|10x 3' v2": [
+    -0.305,
+    1415
+   ],
+   "PBMC_B|10x 3' v3": [
+    -0.243,
+    394
+   ],
+   "PBMC_B|10x 5' v1": [
+    -0.088,
+    119
+   ],
+   "PBMC_B|10x 5' v2": [
+    -0.099,
+    942
+   ],
+   "PBMC_T|10x 3' v2": [
+    -0.189,
+    413
+   ],
+   "PBMC_T|10x 3' v3": [
+    0.488,
+    255
+   ],
+   "PBMC_T|10x 5' transcription profiling": [
+    -0.03,
+    58
+   ],
+   "PBMC_T|10x 5' v2": [
+    -0.001,
+    2162
+   ],
+   "PBMC_mono|10x 3' v2": [
+    -0.183,
+    936
+   ],
+   "PBMC_mono|10x 3' v3": [
+    -0.063,
+    894
+   ],
+   "PBMC_mono|10x 5' transcription profiling": [
+    -0.066,
+    172
+   ],
+   "PBMC_mono|10x 5' v1": [
+    0.001,
+    550
+   ],
+   "PBMC_mono|10x 5' v2": [
+    0.08,
+    347
+   ],
+   "brain_EC_mixed_vessel|10x 3' v2": [
+    0.261,
+    516
+   ],
+   "brain_EC_mixed_vessel|10x 3' v3": [
+    0.273,
+    100
+   ],
+   "brain_EC_mixed_vessel|SPLiT-seq": [
+    -0.402,
+    148
+   ],
+   "brain_EC_mixed_vessel|microwell-seq": [
+    -0.158,
+    138
+   ],
+   "lung_capillary_EC|10x 3' v2": [
+    -0.021,
+    672
+   ],
+   "lung_capillary_EC|10x 3' v3": [
+    -0.031,
+    828
+   ],
+   "lung_capillary_EC|10x 5' v1": [
+    0.174,
+    1207
+   ],
+   "lung_capillary_EC|Drop-seq": [
+    -0.308,
+    164
+   ],
+   "lung_capillary_EC|Smart-seq2": [
+    0.09,
+    119
+   ]
+  }
+ }
+}

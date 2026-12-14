@@ -1,0 +1,1733 @@
+{
+  "5-Fluorouracil": [
+    "TYMS"
+  ],
+  "9-ING-41": [
+    "GSK3B"
+  ],
+  "AT7519": [
+    "CDK1",
+    "CDK10",
+    "CDK11B",
+    "CDK12",
+    "CDK13",
+    "CDK14",
+    "CDK15",
+    "CDK16",
+    "CDK17",
+    "CDK18",
+    "CDK19",
+    "CDK2",
+    "CDK20",
+    "CDK3",
+    "CDK4",
+    "CDK5",
+    "CDK6",
+    "CDK7",
+    "CDK8",
+    "CDK9"
+  ],
+  "AZD-8055": [
+    "MTOR"
+  ],
+  "Abemaciclib": [
+    "CDK4",
+    "CDK6"
+  ],
+  "Abiraterone acetate": [
+    "CYP17A1"
+  ],
+  "Acetazolamide": [
+    "CA1",
+    "CA12",
+    "CA2",
+    "CA4"
+  ],
+  "Acetohexamide": [
+    "ABCC8",
+    "KCNJ11"
+  ],
+  "Adagrasib": [
+    "KRAS"
+  ],
+  "Adenosine": [
+    "ADORA1",
+    "ADORA2A",
+    "ADORA2B",
+    "ADORA3"
+  ],
+  "Afatinib": [
+    "EGFR",
+    "ERBB2",
+    "ERBB4"
+  ],
+  "Aliskiren": [
+    "REN"
+  ],
+  "Allopurinol": [
+    "XDH"
+  ],
+  "Almonertinib (hydrochloride)": [
+    "EGFR"
+  ],
+  "Almonertinib (mesylate)": [
+    "EGFR"
+  ],
+  "Alpelisib": [
+    "PIK3CA"
+  ],
+  "Amsacrine": [
+    "TOP2A",
+    "TOP2B"
+  ],
+  "Anastrozole": [
+    "CYP19A1"
+  ],
+  "Apalutamide": [
+    "AR"
+  ],
+  "Aprepitant": [
+    "TACR1"
+  ],
+  "Arbutin": [
+    "TYR"
+  ],
+  "Artemether": [
+    "Ferriprotoporphyrin IX"
+  ],
+  "Asciminib": [
+    "ABL1"
+  ],
+  "Aspirin": [
+    "PTGS1",
+    "PTGS2"
+  ],
+  "Ataluren": [
+    "FAU",
+    "RPL10",
+    "RPL10A",
+    "RPL11",
+    "RPL12",
+    "RPL13",
+    "RPL13A",
+    "RPL14",
+    "RPL15",
+    "RPL17",
+    "RPL18",
+    "RPL18A",
+    "RPL19",
+    "RPL21",
+    "RPL22",
+    "RPL23",
+    "RPL23A",
+    "RPL24",
+    "RPL26",
+    "RPL27",
+    "RPL27A",
+    "RPL28",
+    "RPL29",
+    "RPL3",
+    "RPL30",
+    "RPL31",
+    "RPL32",
+    "RPL34",
+    "RPL35",
+    "RPL35A",
+    "RPL36",
+    "RPL36A",
+    "RPL37",
+    "RPL37A",
+    "RPL38",
+    "RPL39",
+    "RPL4",
+    "RPL41",
+    "RPL5",
+    "RPL6",
+    "RPL7",
+    "RPL7A",
+    "RPL8",
+    "RPL9",
+    "RPL9P7",
+    "RPL9P8",
+    "RPL9P9",
+    "RPLP0",
+    "RPLP1",
+    "RPS10",
+    "RPS11",
+    "RPS12",
+    "RPS13",
+    "RPS14",
+    "RPS15",
+    "RPS15A",
+    "RPS16",
+    "RPS17",
+    "RPS18",
+    "RPS19",
+    "RPS2",
+    "RPS20",
+    "RPS21",
+    "RPS23",
+    "RPS24",
+    "RPS25",
+    "RPS26",
+    "RPS27",
+    "RPS27A",
+    "RPS28",
+    "RPS29",
+    "RPS3",
+    "RPS3A",
+    "RPS4X",
+    "RPS4Y1",
+    "RPS5",
+    "RPS6",
+    "RPS7",
+    "RPS8",
+    "RPS9",
+    "RPSA"
+  ],
+  "Atazanavir (sulfate)": [
+    "pol"
+  ],
+  "Azithromycin (hydrate)": [
+    "rplA",
+    "rplB",
+    "rplC",
+    "rplD",
+    "rplE",
+    "rplF",
+    "rplJ",
+    "rplK",
+    "rplL",
+    "rplM",
+    "rplN",
+    "rplO",
+    "rplP",
+    "rplQ",
+    "rplR",
+    "rplS",
+    "rplT",
+    "rplU",
+    "rplV",
+    "rplW",
+    "rplX",
+    "rplY",
+    "rpmA",
+    "rpmB",
+    "rpmC",
+    "rpmD",
+    "rpmE",
+    "rpmF",
+    "rpmG",
+    "rpmH",
+    "rpmI",
+    "rpmJ",
+    "rpsA",
+    "rpsB",
+    "rpsC",
+    "rpsD",
+    "rpsE",
+    "rpsF",
+    "rpsG",
+    "rpsH",
+    "rpsI",
+    "rpsJ",
+    "rpsK",
+    "rpsL",
+    "rpsM",
+    "rpsN",
+    "rpsO",
+    "rpsP",
+    "rpsQ",
+    "rpsR",
+    "rpsS",
+    "rpsT",
+    "rpsU",
+    "ykgM",
+    "ykgO"
+  ],
+  "BAY1125976": [
+    "AKT1",
+    "AKT2"
+  ],
+  "Balsalazide (sodium hydrate)": [
+    "ALOX5",
+    "PPARG",
+    "PTGS1",
+    "PTGS2"
+  ],
+  "Belinostat": [
+    "HDAC1",
+    "HDAC10",
+    "HDAC11",
+    "HDAC2",
+    "HDAC3",
+    "HDAC4",
+    "HDAC5",
+    "HDAC6",
+    "HDAC7",
+    "HDAC8",
+    "HDAC9"
+  ],
+  "Belumosudil": [
+    "ROCK2"
+  ],
+  "Belumosudil (mesylate)": [
+    "ROCK2"
+  ],
+  "Belzutifan": [
+    "EPAS1"
+  ],
+  "Bentamapimod": [
+    "MAPK10",
+    "MAPK8",
+    "MAPK9"
+  ],
+  "Benztropine (mesylate)": [
+    "CHRM1"
+  ],
+  "Betamethasone dipropionate": [
+    "NR3C1"
+  ],
+  "Bexarotene": [
+    "RXRA",
+    "RXRB",
+    "RXRG"
+  ],
+  "Bicalutamide": [
+    "AR"
+  ],
+  "Bimatoprost": [
+    "PTGFR"
+  ],
+  "Binimetinib": [
+    "MAP2K1",
+    "MAP2K2"
+  ],
+  "Bisoprolol (hemifumarate)": [
+    "ADRB1"
+  ],
+  "Bortezomib": [
+    "ADRM1",
+    "PSMA1",
+    "PSMA2",
+    "PSMA3",
+    "PSMA4",
+    "PSMA5",
+    "PSMA6",
+    "PSMA7",
+    "PSMA8",
+    "PSMB1",
+    "PSMB10",
+    "PSMB11",
+    "PSMB2",
+    "PSMB3",
+    "PSMB4",
+    "PSMB5",
+    "PSMB6",
+    "PSMB7",
+    "PSMB8",
+    "PSMB9",
+    "PSMC1",
+    "PSMC2",
+    "PSMC3",
+    "PSMC4",
+    "PSMC5",
+    "PSMC6",
+    "PSMD1",
+    "PSMD11",
+    "PSMD12",
+    "PSMD13",
+    "PSMD14",
+    "PSMD2",
+    "PSMD3",
+    "PSMD4",
+    "PSMD6",
+    "PSMD7",
+    "PSMD8",
+    "SEM1"
+  ],
+  "Bosentan (hydrate)": [
+    "EDNRA",
+    "EDNRB"
+  ],
+  "Brimonidine": [
+    "ADRA2A",
+    "ADRA2B",
+    "ADRA2C"
+  ],
+  "Budesonide": [
+    "NR3C1"
+  ],
+  "Cabozantinib (S-malate)": [
+    "KDR",
+    "MET"
+  ],
+  "Canagliflozin": [
+    "SLC5A2"
+  ],
+  "Canagliflozin (hemihydrate)": [
+    "SLC5A2"
+  ],
+  "Capivasertib": [
+    "AKT1",
+    "AKT2",
+    "AKT3"
+  ],
+  "Capmatinib": [
+    "MET"
+  ],
+  "Captopril": [
+    "ACE"
+  ],
+  "Carbamazepine": [
+    "SCN10A",
+    "SCN11A",
+    "SCN1A",
+    "SCN2A",
+    "SCN3A",
+    "SCN4A",
+    "SCN5A",
+    "SCN7A",
+    "SCN8A",
+    "SCN9A"
+  ],
+  "Carbidopa (monohydrate)": [
+    "DDC"
+  ],
+  "Celecoxib": [
+    "PTGS2"
+  ],
+  "Chlorhexidine (diacetate)": [
+    "Cell membrane"
+  ],
+  "Ciclopirox": [
+    "Aluminium",
+    "Iron"
+  ],
+  "Cilostazol": [
+    "PDE3A"
+  ],
+  "Cinacalcet": [
+    "CASR"
+  ],
+  "Citalopram (hydrobromide)": [
+    "SLC6A4"
+  ],
+  "Clobetasol propionate": [
+    "NR3C1"
+  ],
+  "Clofarabine": [
+    "POLA1",
+    "POLA2",
+    "POLD1",
+    "POLD2",
+    "POLD3",
+    "POLD4",
+    "POLE",
+    "POLE2",
+    "POLE3",
+    "PRIM1",
+    "PRIM2",
+    "RRM1",
+    "RRM2",
+    "RRM2B"
+  ],
+  "Clonidine (hydrochloride)": [
+    "ADRA2A",
+    "ADRA2B",
+    "ADRA2C"
+  ],
+  "Clopidogrel": [
+    "P2RY12"
+  ],
+  "Clotrimazole": [
+    "ERG11"
+  ],
+  "Cloxacillin (sodium)": [
+    "mecA",
+    "pbp2",
+    "pbp4",
+    "pbpA",
+    "pbpF"
+  ],
+  "Cobimetinib": [
+    "MAP2K1",
+    "MAP2K2"
+  ],
+  "Crizotinib (hydrochloride)": [
+    "ALK",
+    "EML4",
+    "MET",
+    "MST1R",
+    "NPM1",
+    "ROS1"
+  ],
+  "Cysteamine (hydrochloride)": [
+    "Cystine"
+  ],
+  "Cytarabine": [
+    "POLA1",
+    "POLA2",
+    "POLD1",
+    "POLD2",
+    "POLD3",
+    "POLD4",
+    "POLE",
+    "POLE2",
+    "POLE3",
+    "PRIM1",
+    "PRIM2"
+  ],
+  "Cytarabine (hydrochloride)": [
+    "POLA1",
+    "POLA2",
+    "POLD1",
+    "POLD2",
+    "POLD3",
+    "POLD4",
+    "POLE",
+    "POLE2",
+    "POLE3",
+    "PRIM1",
+    "PRIM2"
+  ],
+  "Dabrafenib": [
+    "BRAF"
+  ],
+  "Dapagliflozin": [
+    "SLC5A2"
+  ],
+  "Daptomycin": [
+    "Cell membrane"
+  ],
+  "Darolutamide": [
+    "AR"
+  ],
+  "Decitabine": [
+    "DNMT1",
+    "DNMT3A"
+  ],
+  "Delamanid": [
+    "Mycobacterium tuberculosis H37Rv"
+  ],
+  "Demeclocycline": [
+    "rplA",
+    "rplB",
+    "rplC",
+    "rplD",
+    "rplE",
+    "rplF",
+    "rplJ",
+    "rplK",
+    "rplL",
+    "rplM",
+    "rplN",
+    "rplO",
+    "rplP",
+    "rplQ",
+    "rplR",
+    "rplS",
+    "rplT",
+    "rplU",
+    "rplV",
+    "rplW",
+    "rplX",
+    "rplY",
+    "rpmA",
+    "rpmB",
+    "rpmC",
+    "rpmD",
+    "rpmE",
+    "rpmF",
+    "rpmG",
+    "rpmH",
+    "rpmI",
+    "rpmJ",
+    "rpsA",
+    "rpsB",
+    "rpsC",
+    "rpsD",
+    "rpsE",
+    "rpsF",
+    "rpsG",
+    "rpsH",
+    "rpsI",
+    "rpsJ",
+    "rpsK",
+    "rpsL",
+    "rpsM",
+    "rpsN",
+    "rpsO",
+    "rpsP",
+    "rpsQ",
+    "rpsR",
+    "rpsS",
+    "rpsT",
+    "rpsU",
+    "ykgM",
+    "ykgO"
+  ],
+  "Dexamethasone": [
+    "NR3C1"
+  ],
+  "Dexmedetomidine": [
+    "ADRA2A",
+    "ADRA2B",
+    "ADRA2C"
+  ],
+  "Digitoxin": [
+    "ATP1A1",
+    "ATP1A2",
+    "ATP1A3",
+    "ATP1A4",
+    "ATP1B1",
+    "ATP1B2",
+    "ATP1B3",
+    "FXYD2"
+  ],
+  "Dimethyl fumarate": [
+    "KEAP1"
+  ],
+  "Dinaciclib": [
+    "CDK1",
+    "CDK2",
+    "CDK5",
+    "CDK9"
+  ],
+  "Diphenhydramine": [
+    "HRH1"
+  ],
+  "Docetaxel": [
+    "TUBA1A",
+    "TUBA1B",
+    "TUBA1C",
+    "TUBA3C",
+    "TUBA3E",
+    "TUBA4A",
+    "TUBB",
+    "TUBB1",
+    "TUBB2A",
+    "TUBB2B",
+    "TUBB3",
+    "TUBB4A",
+    "TUBB4B",
+    "TUBB6",
+    "TUBB8"
+  ],
+  "Docetaxel (Trihydrate)": [
+    "TUBA1A",
+    "TUBA1B",
+    "TUBA1C",
+    "TUBA3C",
+    "TUBA3E",
+    "TUBA4A",
+    "TUBB",
+    "TUBB1",
+    "TUBB2A",
+    "TUBB2B",
+    "TUBB3",
+    "TUBB4A",
+    "TUBB4B",
+    "TUBB6",
+    "TUBB8"
+  ],
+  "Dorzolamide (hydrochloride)": [
+    "CA2"
+  ],
+  "Doxorubicin (hydrochloride)": [
+    "TOP2A"
+  ],
+  "Doxycycline (monohydrate)": [
+    "MMP1",
+    "MMP13",
+    "MMP7",
+    "MMP8",
+    "rplA",
+    "rplB",
+    "rplC",
+    "rplD",
+    "rplE",
+    "rplF",
+    "rplJ",
+    "rplK",
+    "rplL",
+    "rplM",
+    "rplN",
+    "rplO",
+    "rplP",
+    "rplQ",
+    "rplR",
+    "rplS",
+    "rplT",
+    "rplU",
+    "rplV",
+    "rplW",
+    "rplX",
+    "rplY",
+    "rpmA",
+    "rpmB",
+    "rpmC",
+    "rpmD",
+    "rpmE",
+    "rpmF",
+    "rpmG",
+    "rpmH",
+    "rpmI",
+    "rpmJ",
+    "rpsA",
+    "rpsB",
+    "rpsC",
+    "rpsD",
+    "rpsE",
+    "rpsF",
+    "rpsG",
+    "rpsH",
+    "rpsI",
+    "rpsJ",
+    "rpsK",
+    "rpsL",
+    "rpsM",
+    "rpsN",
+    "rpsO",
+    "rpsP",
+    "rpsQ",
+    "rpsR",
+    "rpsS",
+    "rpsT",
+    "rpsU",
+    "ykgM",
+    "ykgO"
+  ],
+  "Drospirenone": [
+    "NR3C2",
+    "PGR"
+  ],
+  "Econazole": [
+    "ERG11"
+  ],
+  "Edoxaban (tosylate monohydrate)": [
+    "F10"
+  ],
+  "Elagolix sodium": [
+    "GNRHR"
+  ],
+  "Elimusertib hydrochloride": [
+    "ATR"
+  ],
+  "Encorafenib": [
+    "BRAF"
+  ],
+  "Entecavir (monohydrate)": [
+    "P"
+  ],
+  "Entrectinib": [
+    "ALK",
+    "NTRK1",
+    "NTRK2",
+    "NTRK3",
+    "ROS1"
+  ],
+  "Eplerenone": [
+    "NR3C2"
+  ],
+  "Erdafitinib": [
+    "FGFR1",
+    "FGFR2",
+    "FGFR3",
+    "FGFR4"
+  ],
+  "Erlotinib": [
+    "EGFR"
+  ],
+  "Erythromycin": [
+    "rplA",
+    "rplB",
+    "rplC",
+    "rplD",
+    "rplE",
+    "rplF",
+    "rplJ",
+    "rplK",
+    "rplL",
+    "rplM",
+    "rplN",
+    "rplO",
+    "rplP",
+    "rplQ",
+    "rplR",
+    "rplS",
+    "rplT",
+    "rplU",
+    "rplV",
+    "rplW",
+    "rplX",
+    "rplY",
+    "rpmA",
+    "rpmB",
+    "rpmC",
+    "rpmD",
+    "rpmE",
+    "rpmF",
+    "rpmG",
+    "rpmH",
+    "rpmI",
+    "rpmJ",
+    "rpsA",
+    "rpsB",
+    "rpsC",
+    "rpsD",
+    "rpsE",
+    "rpsF",
+    "rpsG",
+    "rpsH",
+    "rpsI",
+    "rpsJ",
+    "rpsK",
+    "rpsL",
+    "rpsM",
+    "rpsN",
+    "rpsO",
+    "rpsP",
+    "rpsQ",
+    "rpsR",
+    "rpsS",
+    "rpsT",
+    "rpsU",
+    "ykgM",
+    "ykgO"
+  ],
+  "Esmolol (hydrochloride)": [
+    "ADRB1",
+    "ADRB2"
+  ],
+  "Estrone sulfate (potassium)": [
+    "ESR1"
+  ],
+  "Everolimus": [
+    "FKBP1A"
+  ],
+  "Fedratinib (hydrochloride hydrate)": [
+    "FLT3",
+    "JAK2"
+  ],
+  "Fenofibrate": [
+    "PPARA"
+  ],
+  "Filgotinib": [
+    "JAK1",
+    "JAK2",
+    "JAK3",
+    "TYK2"
+  ],
+  "Finasteride": [
+    "SRD5A2"
+  ],
+  "Fingolimod (hydrochloride)": [
+    "S1PR1",
+    "S1PR2",
+    "S1PR3",
+    "S1PR4",
+    "S1PR5"
+  ],
+  "Flumatinib (mesylate)": [
+    "ABL1"
+  ],
+  "Flutamide": [
+    "AR"
+  ],
+  "Fluvoxamine": [
+    "SLC6A4"
+  ],
+  "Fluvoxamine (maleate)": [
+    "SLC6A4"
+  ],
+  "Fostamatinib (disodium hexahydrate)": [
+    "SYK"
+  ],
+  "Fulvestrant": [
+    "ESR1"
+  ],
+  "Furosemide": [
+    "SLC12A1"
+  ],
+  "Fusidic acid": [
+    "fusA"
+  ],
+  "Futibatinib": [
+    "FGFR1",
+    "FGFR2",
+    "FGFR3",
+    "FGFR4"
+  ],
+  "GSK1059615": [
+    "PIK3CA",
+    "PIK3CB",
+    "PIK3CD",
+    "PIK3CG",
+    "PIK3R1",
+    "PIK3R2",
+    "PIK3R3",
+    "PIK3R5"
+  ],
+  "Gefitinib": [
+    "EGFR"
+  ],
+  "Gemcitabine": [
+    "POLA1",
+    "POLA2",
+    "POLD1",
+    "POLD2",
+    "POLD3",
+    "POLD4",
+    "POLE",
+    "POLE2",
+    "POLE3",
+    "PRIM1",
+    "PRIM2",
+    "RRM1",
+    "RRM2",
+    "RRM2B"
+  ],
+  "Gemfibrozil": [
+    "PPARA"
+  ],
+  "Glasdegib": [
+    "SMO"
+  ],
+  "Goserelin (acetate)": [
+    "GNRHR"
+  ],
+  "Hydroxyurea": [
+    "RRM1",
+    "RRM2",
+    "RRM2B"
+  ],
+  "Idarubicin (hydrochloride)": [
+    "TOP2A"
+  ],
+  "Imiquimod (hydrochloride)": [
+    "TLR7"
+  ],
+  "Imiquimod (maleate)": [
+    "TLR7"
+  ],
+  "Indacaterol (maleate)": [
+    "ADRB2"
+  ],
+  "Infigratinib": [
+    "FGFR1",
+    "FGFR2",
+    "FGFR3",
+    "FGFR4"
+  ],
+  "Ipatasertib": [
+    "AKT1",
+    "AKT2",
+    "AKT3"
+  ],
+  "Irinotecan": [
+    "TOP1"
+  ],
+  "Irinotecan (hydrochloride)": [
+    "TOP1"
+  ],
+  "Ivabradine (hydrochloride)": [
+    "HCN4"
+  ],
+  "Ivermectin": [
+    "GluClX",
+    "Glutamate-gated chloride channel"
+  ],
+  "Ixazomib": [
+    "ADRM1",
+    "PSMA1",
+    "PSMA2",
+    "PSMA3",
+    "PSMA4",
+    "PSMA5",
+    "PSMA6",
+    "PSMA7",
+    "PSMA8",
+    "PSMB1",
+    "PSMB10",
+    "PSMB11",
+    "PSMB2",
+    "PSMB3",
+    "PSMB4",
+    "PSMB5",
+    "PSMB6",
+    "PSMB7",
+    "PSMB8",
+    "PSMB9",
+    "PSMC1",
+    "PSMC2",
+    "PSMC3",
+    "PSMC4",
+    "PSMC5",
+    "PSMC6",
+    "PSMD1",
+    "PSMD11",
+    "PSMD12",
+    "PSMD13",
+    "PSMD14",
+    "PSMD2",
+    "PSMD3",
+    "PSMD4",
+    "PSMD6",
+    "PSMD7",
+    "PSMD8",
+    "SEM1"
+  ],
+  "Ixazomib citrate": [
+    "ADRM1",
+    "PSMA1",
+    "PSMA2",
+    "PSMA3",
+    "PSMA4",
+    "PSMA5",
+    "PSMA6",
+    "PSMA7",
+    "PSMA8",
+    "PSMB1",
+    "PSMB10",
+    "PSMB11",
+    "PSMB2",
+    "PSMB3",
+    "PSMB4",
+    "PSMB5",
+    "PSMB6",
+    "PSMB7",
+    "PSMB8",
+    "PSMB9",
+    "PSMC1",
+    "PSMC2",
+    "PSMC3",
+    "PSMC4",
+    "PSMC5",
+    "PSMC6",
+    "PSMD1",
+    "PSMD11",
+    "PSMD12",
+    "PSMD13",
+    "PSMD14",
+    "PSMD2",
+    "PSMD3",
+    "PSMD4",
+    "PSMD6",
+    "PSMD7",
+    "PSMD8",
+    "SEM1"
+  ],
+  "L-Thyroxine (sodium salt pentahydrate)": [
+    "THRA",
+    "THRB"
+  ],
+  "LB-100": [
+    "PPP2CA",
+    "PPP2CB",
+    "PPP5C"
+  ],
+  "LY-2584702 (tosylate salt)": [
+    "RPS6KB1"
+  ],
+  "LY2090314": [
+    "GSK3A",
+    "GSK3B"
+  ],
+  "Lapatinib ditosylate": [
+    "EGFR",
+    "ERBB2"
+  ],
+  "Larotrectinib": [
+    "NTRK1",
+    "NTRK2",
+    "NTRK3"
+  ],
+  "Larotrectinib sulfate": [
+    "NTRK1",
+    "NTRK2",
+    "NTRK3"
+  ],
+  "Lenalidomide (hemihydrate)": [
+    "CRBN",
+    "CUL4A",
+    "DDB1",
+    "RBX1"
+  ],
+  "Levobupivacaine (hydrochloride)": [
+    "SCN4A"
+  ],
+  "Lidocaine (hydrochloride)": [
+    "SCN10A",
+    "SCN11A",
+    "SCN1A",
+    "SCN2A",
+    "SCN3A",
+    "SCN4A",
+    "SCN5A",
+    "SCN7A",
+    "SCN8A",
+    "SCN9A"
+  ],
+  "Lonafarnib": [
+    "FNTA",
+    "FNTB"
+  ],
+  "Loperamide (hydrochloride)": [
+    "OPRM1"
+  ],
+  "Lopinavir": [
+    "pol"
+  ],
+  "Lumateperone (tosylate)": [
+    "DRD2",
+    "HTR2A",
+    "SLC6A4"
+  ],
+  "MK-8353": [
+    "MAPK1",
+    "MAPK3"
+  ],
+  "Macitentan": [
+    "EDNRA",
+    "EDNRB"
+  ],
+  "Mebendazole": [
+    "Tubulin"
+  ],
+  "Medroxyprogesterone acetate": [
+    "PGR"
+  ],
+  "Megestrol": [
+    "PGR"
+  ],
+  "Meloxicam": [
+    "PTGS2"
+  ],
+  "Methotrexate": [
+    "DHFR"
+  ],
+  "Methylprednisolone succinate": [
+    "NR3C1"
+  ],
+  "Mifepristone": [
+    "NR3C1",
+    "PGR"
+  ],
+  "Minodronic acid": [
+    "FDPS"
+  ],
+  "Mitoxantrone (dihydrochloride)": [
+    "TOP2A"
+  ],
+  "Mozavaptan": [
+    "AVPR2"
+  ],
+  "Naproxen": [
+    "PTGS1",
+    "PTGS2"
+  ],
+  "Neratinib": [
+    "EGFR",
+    "ERBB2",
+    "ERBB4"
+  ],
+  "Neratinib (maleate)": [
+    "EGFR",
+    "ERBB2",
+    "ERBB4"
+  ],
+  "Nevirapine": [
+    "pol"
+  ],
+  "Norepinephrine (hydrochloride)": [
+    "ADRA1A",
+    "ADRA1B",
+    "ADRA1D",
+    "ADRA2A",
+    "ADRA2B",
+    "ADRA2C",
+    "ADRB1",
+    "ADRB2",
+    "ADRB3"
+  ],
+  "Olanzapine": [
+    "DRD2",
+    "DRD3",
+    "DRD4",
+    "HTR2A",
+    "HTR2C"
+  ],
+  "Omeprazole": [
+    "ATP4A",
+    "ATP4B"
+  ],
+  "Omeprazole (sodium)": [
+    "ATP4A",
+    "ATP4B"
+  ],
+  "Orlistat": [
+    "LIPF",
+    "PNLIP"
+  ],
+  "Osimertinib (mesylate)": [
+    "EGFR"
+  ],
+  "Oxaprozin": [
+    "PTGS1",
+    "PTGS2"
+  ],
+  "PH-797804": [
+    "MAPK14"
+  ],
+  "Paclitaxel": [
+    "TUBA1A",
+    "TUBA1B",
+    "TUBA1C",
+    "TUBA3C",
+    "TUBA3E",
+    "TUBA4A",
+    "TUBB",
+    "TUBB1",
+    "TUBB2A",
+    "TUBB2B",
+    "TUBB3",
+    "TUBB4A",
+    "TUBB4B",
+    "TUBB6",
+    "TUBB8"
+  ],
+  "Panobinostat": [
+    "HDAC1",
+    "HDAC10",
+    "HDAC11",
+    "HDAC2",
+    "HDAC3",
+    "HDAC4",
+    "HDAC5",
+    "HDAC6",
+    "HDAC7",
+    "HDAC8",
+    "HDAC9"
+  ],
+  "Pasireotide (acetate)": [
+    "SSTR1",
+    "SSTR2",
+    "SSTR3",
+    "SSTR5"
+  ],
+  "Pemetrexed": [
+    "DHFR",
+    "GART",
+    "TYMS"
+  ],
+  "Pemigatinib": [
+    "FGFR1",
+    "FGFR2",
+    "FGFR3"
+  ],
+  "Pentamidine (isethionate)": [
+    "Kinetoplast DNA"
+  ],
+  "Pentoxifylline": [
+    "ADORA2A",
+    "ADORA2B",
+    "PDE10A",
+    "PDE1A",
+    "PDE1B",
+    "PDE1C",
+    "PDE2A",
+    "PDE3A",
+    "PDE3B",
+    "PDE4A",
+    "PDE4B",
+    "PDE4C",
+    "PDE4D",
+    "PDE5A",
+    "PDE6A",
+    "PDE6B",
+    "PDE6C",
+    "PDE6D",
+    "PDE6G",
+    "PDE6H",
+    "PDE7A",
+    "PDE7B",
+    "PDE8A",
+    "PDE8B",
+    "PDE9A"
+  ],
+  "Perindopril (erbumine)": [
+    "ACE"
+  ],
+  "Pexidartinib (hydrochloride)": [
+    "CSF1R",
+    "FLT3",
+    "KIT"
+  ],
+  "Phenylephrine (hydrochloride)": [
+    "ADRA1A",
+    "ADRA1B",
+    "ADRA1D"
+  ],
+  "Phenytoin (sodium)": [
+    "SCN10A",
+    "SCN11A",
+    "SCN1A",
+    "SCN2A",
+    "SCN3A",
+    "SCN4A",
+    "SCN5A",
+    "SCN7A",
+    "SCN8A",
+    "SCN9A"
+  ],
+  "Pimozide": [
+    "DRD1",
+    "DRD2",
+    "DRD3",
+    "DRD4",
+    "DRD5",
+    "HTR2A"
+  ],
+  "Pioglitazone": [
+    "PPARG"
+  ],
+  "Piroxicam": [
+    "PTGS1",
+    "PTGS2"
+  ],
+  "Pitavastatin (Calcium)": [
+    "HMGCR"
+  ],
+  "Ponatinib": [
+    "ABL1",
+    "BCR"
+  ],
+  "Posaconazole": [
+    "ERG11"
+  ],
+  "Pralsetinib": [
+    "CCDC6",
+    "KIF5B",
+    "RET"
+  ],
+  "Pravastatin (sodium)": [
+    "HMGCR"
+  ],
+  "Procainamide (hydrochloride)": [
+    "SCN10A",
+    "SCN11A",
+    "SCN1A",
+    "SCN2A",
+    "SCN3A",
+    "SCN4A",
+    "SCN5A",
+    "SCN7A",
+    "SCN8A",
+    "SCN9A"
+  ],
+  "Proglumide": [
+    "CCKAR",
+    "CCKBR"
+  ],
+  "Quinestrol": [
+    "ESR1",
+    "ESR2"
+  ],
+  "Quinidine (15% dihydroquinidine)": [
+    "SCN10A",
+    "SCN11A",
+    "SCN1A",
+    "SCN2A",
+    "SCN3A",
+    "SCN4A",
+    "SCN5A",
+    "SCN7A",
+    "SCN8A",
+    "SCN9A"
+  ],
+  "Radotinib": [
+    "ABL1",
+    "BCR"
+  ],
+  "Ralimetinib dimesylate": [
+    "MAPK14"
+  ],
+  "Raltitrexed": [
+    "TYMS"
+  ],
+  "Ranolazine": [
+    "SCN4A",
+    "SCN5A"
+  ],
+  "Rapamycin": [
+    "FKBP1A"
+  ],
+  "Regorafenib": [
+    "ABL1",
+    "BRAF",
+    "DDR2",
+    "EPHA2",
+    "FGFR1",
+    "FGFR2",
+    "FLT1",
+    "FLT4",
+    "FRK",
+    "KDR",
+    "KIT",
+    "MAPK11",
+    "NTRK1",
+    "PDGFRA",
+    "PDGFRB",
+    "RAF1",
+    "RET",
+    "TEK"
+  ],
+  "Relugolix": [
+    "GNRHR"
+  ],
+  "Ribociclib": [
+    "CDK4",
+    "CDK6"
+  ],
+  "Rifaximin": [
+    "rpoA",
+    "rpoB",
+    "rpoC",
+    "rpoZ"
+  ],
+  "Rimonabant": [
+    "CNR1"
+  ],
+  "Rimonabant (Hydrochloride)": [
+    "CNR1"
+  ],
+  "Ritonavir": [
+    "CYP3A4",
+    "CYP3A43",
+    "CYP3A5",
+    "CYP3A7",
+    "pol"
+  ],
+  "Ropivacaine (hydrochloride monohydrate)": [
+    "SCN10A",
+    "SCN11A",
+    "SCN1A",
+    "SCN2A",
+    "SCN3A",
+    "SCN4A",
+    "SCN5A",
+    "SCN7A",
+    "SCN8A",
+    "SCN9A"
+  ],
+  "Rosiglitazone": [
+    "PPARG"
+  ],
+  "Roxadustat": [
+    "EGLN1",
+    "EGLN2",
+    "EGLN3",
+    "P4HTM"
+  ],
+  "Rucaparib (phosphate)": [
+    "PARP1",
+    "PARP2",
+    "PARP3"
+  ],
+  "Sacubitril/Valsartan": [
+    "MME"
+  ],
+  "Sapanisertib": [
+    "MTOR"
+  ],
+  "Saquinavir": [
+    "pol"
+  ],
+  "Selinexor": [
+    "XPO1"
+  ],
+  "Sildenafil": [
+    "PDE5A"
+  ],
+  "Silodosin": [
+    "ADRA1A"
+  ],
+  "Simotinib": [
+    "EGFR"
+  ],
+  "Sivelestat (sodium tetrahydrate)": [
+    "ELANE"
+  ],
+  "Sonidegib": [
+    "SMO"
+  ],
+  "Sulfatinib": [
+    "FGFR1",
+    "FLT1",
+    "FLT4",
+    "KDR"
+  ],
+  "Sulfisoxazole": [
+    "folP"
+  ],
+  "Sunitinib": [
+    "CSF1R",
+    "FLT1",
+    "FLT3",
+    "FLT4",
+    "KDR",
+    "KIT",
+    "PDGFRA",
+    "PDGFRB",
+    "RET"
+  ],
+  "TAK-733": [
+    "MAP2K1",
+    "MAP2K2"
+  ],
+  "TAK-901": [
+    "AURKB"
+  ],
+  "Tadalafil": [
+    "PDE5A"
+  ],
+  "Tazarotene": [
+    "RARA",
+    "RARB",
+    "RARG"
+  ],
+  "Temsirolimus": [
+    "FKBP1A"
+  ],
+  "Temuterkib": [
+    "MAPK1",
+    "MAPK3"
+  ],
+  "Terfenadine": [
+    "HRH1"
+  ],
+  "Tetracycline (hydrochloride)": [
+    "rplA",
+    "rplB",
+    "rplC",
+    "rplD",
+    "rplE",
+    "rplF",
+    "rplJ",
+    "rplK",
+    "rplL",
+    "rplM",
+    "rplN",
+    "rplO",
+    "rplP",
+    "rplQ",
+    "rplR",
+    "rplS",
+    "rplT",
+    "rplU",
+    "rplV",
+    "rplW",
+    "rplX",
+    "rplY",
+    "rpmA",
+    "rpmB",
+    "rpmC",
+    "rpmD",
+    "rpmE",
+    "rpmF",
+    "rpmG",
+    "rpmH",
+    "rpmI",
+    "rpmJ",
+    "rpsA",
+    "rpsB",
+    "rpsC",
+    "rpsD",
+    "rpsE",
+    "rpsF",
+    "rpsG",
+    "rpsH",
+    "rpsI",
+    "rpsJ",
+    "rpsK",
+    "rpsL",
+    "rpsM",
+    "rpsN",
+    "rpsO",
+    "rpsP",
+    "rpsQ",
+    "rpsR",
+    "rpsS",
+    "rpsT",
+    "rpsU",
+    "ykgM",
+    "ykgO"
+  ],
+  "Tirabrutinib": [
+    "BTK"
+  ],
+  "Tirabrutinib (hydrochloride)": [
+    "BTK"
+  ],
+  "Tofacitinib": [
+    "JAK1",
+    "JAK2",
+    "JAK3",
+    "TYK2"
+  ],
+  "Tofacitinib (citrate)": [
+    "JAK1",
+    "JAK2",
+    "JAK3",
+    "TYK2"
+  ],
+  "Tolcapone": [
+    "COMT"
+  ],
+  "Tolmetin": [
+    "PTGS1",
+    "PTGS2"
+  ],
+  "Tomivosertib": [
+    "MKNK1",
+    "MKNK2"
+  ],
+  "Topotecan (hydrochloride)": [
+    "TOP1"
+  ],
+  "Trametinib": [
+    "MAP2K1",
+    "MAP2K2"
+  ],
+  "Trametinib (DMSO_TF solvate)": [
+    "MAP2K1",
+    "MAP2K2"
+  ],
+  "Triamcinolone": [
+    "NR3C1"
+  ],
+  "Triclosan": [
+    "fabI"
+  ],
+  "Trimetrexate": [
+    "Dihydrofolate reductase"
+  ],
+  "Tucatinib": [
+    "ERBB2"
+  ],
+  "Valdecoxib": [
+    "PTGS2"
+  ],
+  "Vandetanib": [
+    "EGFR",
+    "EPHA1",
+    "EPHA10",
+    "EPHA2",
+    "EPHA3",
+    "EPHA4",
+    "EPHA5",
+    "EPHA6",
+    "EPHA7",
+    "EPHA8",
+    "EPHB1",
+    "EPHB2",
+    "EPHB3",
+    "EPHB4",
+    "EPHB6",
+    "ERBB2",
+    "ERBB3",
+    "ERBB4",
+    "FLT1",
+    "FLT4",
+    "KDR",
+    "PTK6",
+    "RET",
+    "SRC",
+    "TEK"
+  ],
+  "Vemurafenib": [
+    "BRAF"
+  ],
+  "Verapamil": [
+    "CACNA1C",
+    "CACNA1D",
+    "CACNA1F",
+    "CACNA1S"
+  ],
+  "Vilanterol": [
+    "ADRB2"
+  ],
+  "Vinblastine (sulfate)": [
+    "TUBA1A",
+    "TUBA1B",
+    "TUBA1C",
+    "TUBA3C",
+    "TUBA3E",
+    "TUBA4A",
+    "TUBB",
+    "TUBB1",
+    "TUBB2A",
+    "TUBB2B",
+    "TUBB3",
+    "TUBB4A",
+    "TUBB4B",
+    "TUBB6",
+    "TUBB8"
+  ],
+  "Vismodegib": [
+    "SMO"
+  ],
+  "Volasertib": [
+    "PLK1"
+  ],
+  "Voriconazole": [
+    "ERG11"
+  ],
+  "Vortioxetine": [
+    "HTR1A",
+    "HTR3A",
+    "SLC6A4"
+  ],
+  "Zileuton": [
+    "ALOX5"
+  ],
+  "crizotinib": [
+    "ALK",
+    "EML4",
+    "MET",
+    "MST1R",
+    "NPM1",
+    "ROS1"
+  ],
+  "olaparib": [
+    "PARP1",
+    "PARP2",
+    "PARP3"
+  ],
+  "palbociclib": [
+    "CCND1",
+    "CDK4",
+    "CDK6"
+  ],
+  "venetoclax": [
+    "BCL2"
+  ],
+  "vincristine": [
+    "TUBA1A",
+    "TUBA1B",
+    "TUBA1C",
+    "TUBA3C",
+    "TUBA3E",
+    "TUBA4A",
+    "TUBB",
+    "TUBB1",
+    "TUBB2A",
+    "TUBB2B",
+    "TUBB3",
+    "TUBB4A",
+    "TUBB4B",
+    "TUBB6",
+    "TUBB8"
+  ]
+}

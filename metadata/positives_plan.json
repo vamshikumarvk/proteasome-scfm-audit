@@ -1,0 +1,233 @@
+{
+ "keep_mechanisms": [
+  "hsp90_inhibitor",
+  "mito_stressor_high_dose",
+  "translation_stress"
+ ],
+ "positives": [
+  {
+   "mech": "hsp90_inhibitor",
+   "drug": "Pimitespib",
+   "plate": "plate1",
+   "sample": "smp_1567"
+  },
+  {
+   "mech": "hsp90_inhibitor",
+   "drug": "Pimitespib",
+   "plate": "plate2",
+   "sample": "smp_1663"
+  },
+  {
+   "mech": "hsp90_inhibitor",
+   "drug": "Pimitespib",
+   "plate": "plate3",
+   "sample": "smp_1759"
+  },
+  {
+   "mech": "mito_stressor_high_dose",
+   "drug": "Menadione",
+   "plate": "plate7",
+   "sample": "smp_2146"
+  },
+  {
+   "mech": "mito_stressor_high_dose",
+   "drug": "Menadione",
+   "plate": "plate8",
+   "sample": "smp_2242"
+  },
+  {
+   "mech": "mito_stressor_high_dose",
+   "drug": "Menadione",
+   "plate": "plate9",
+   "sample": "smp_2338"
+  },
+  {
+   "mech": "translation_stress",
+   "drug": "Homoharringtonine",
+   "plate": "plate4",
+   "sample": "smp_1855"
+  },
+  {
+   "mech": "translation_stress",
+   "drug": "Homoharringtonine",
+   "plate": "plate5",
+   "sample": "smp_1951"
+  },
+  {
+   "mech": "translation_stress",
+   "drug": "Homoharringtonine",
+   "plate": "plate6",
+   "sample": "smp_2047"
+  },
+  {
+   "mech": "translation_stress",
+   "drug": "Homoharringtonine",
+   "plate": "plate14",
+   "sample": "smp_2815"
+  }
+ ],
+ "vehicle": [
+  {
+   "plate": "plate1",
+   "sample": "smp_1589",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate1",
+   "sample": "smp_1590",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate2",
+   "sample": "smp_1685",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate2",
+   "sample": "smp_1686",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate3",
+   "sample": "smp_1781",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate3",
+   "sample": "smp_1782",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate4",
+   "sample": "smp_1877",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate4",
+   "sample": "smp_1878",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate5",
+   "sample": "smp_1973",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate5",
+   "sample": "smp_1974",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate6",
+   "sample": "smp_2069",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate6",
+   "sample": "smp_2070",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate7",
+   "sample": "smp_2165",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate7",
+   "sample": "smp_2166",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate8",
+   "sample": "smp_2261",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate8",
+   "sample": "smp_2262",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate9",
+   "sample": "smp_2357",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate9",
+   "sample": "smp_2358",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate10",
+   "sample": "smp_2453",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate10",
+   "sample": "smp_2454",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate11",
+   "sample": "smp_2549",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate11",
+   "sample": "smp_2550",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate12",
+   "sample": "smp_2645",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate12",
+   "sample": "smp_2646",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate14",
+   "sample": "smp_2837",
+   "drug": "DMSO_TF"
+  },
+  {
+   "plate": "plate14",
+   "sample": "smp_2838",
+   "drug": "DMSO_TF"
+  }
+ ],
+ "new_plates": [
+  "plate4",
+  "plate5",
+  "plate6",
+  "plate7",
+  "plate8",
+  "plate9",
+  "plate14"
+ ],
+ "new_samples": [
+  "smp_1855",
+  "smp_1877",
+  "smp_1878",
+  "smp_1951",
+  "smp_1973",
+  "smp_1974",
+  "smp_2047",
+  "smp_2069",
+  "smp_2070",
+  "smp_2146",
+  "smp_2165",
+  "smp_2166",
+  "smp_2242",
+  "smp_2261",
+  "smp_2262",
+  "smp_2338",
+  "smp_2357",
+  "smp_2358",
+  "smp_2815",
+  "smp_2837",
+  "smp_2838"
+ ]
+}

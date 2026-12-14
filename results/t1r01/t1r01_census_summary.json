@@ -1,0 +1,137 @@
+{
+ "PBMC_mono": {
+  "n_available": 385159,
+  "n_available_donors": 466,
+  "n_available_datasets": 28,
+  "n_sampled": 3000,
+  "sampled_donors": 430,
+  "sampled_datasets": 27,
+  "sampled_by_dataset": {
+   "218acb0f-9f2f-4f76-b90b-15a4b7c7f629": 741,
+   "d9f3a82c-24bb-4277-b715-8ec92a33dd32": 344,
+   "2a498ace-872a-4935-984b-1afa70fd9886": 261,
+   "4a5b00e0-1ba3-4fd4-af89-d3512eb20720": 236,
+   "9dbab10c-118d-496b-966a-67f1763a6b7d": 170,
+   "5e717147-0f75-4de1-8bd2-6fda01b8d75f": 169,
+   "1b350d0a-4535-4879-beb6-1142f3f94947": 138,
+   "d18736c3-6292-4379-919a-d6d973204c87": 135,
+   "30cd5311-6c09-46c9-94f1-71fe4b91813c": 95,
+   "5af90777-6760-4003-9dba-8f945fec6fdf": 86
+  },
+  "sampled_labels": {
+   "classical monocyte": 1729,
+   "monocyte": 978,
+   "non-classical monocyte": 293
+  },
+  "assays": {
+   "10x 3' v2": 936,
+   "10x 3' v3": 894,
+   "10x 5' v1": 550,
+   "10x 5' v2": 347,
+   "10x 5' transcription profiling": 172,
+   "microwell-seq": 37,
+   "Seq-Well": 34,
+   "Smart-seq2": 24,
+   "BD Rhapsody Targeted mRNA": 6
+  }
+ },
+ "plasma_cell": {
+  "n_available": 25754,
+  "n_available_donors": 706,
+  "n_available_datasets": 24,
+  "n_sampled": 3000,
+  "sampled_donors": 457,
+  "sampled_datasets": 23,
+  "sampled_by_dataset": {
+   "c838aec3-03ef-4398-b882-0e3912abfff0": 383,
+   "46104f0b-9af5-466a-ae0f-56b8dc1969a2": 344,
+   "cd2f23c1-aef1-48ae-8eb4-0bcf124e567d": 340,
+   "e22482ee-19e8-40bc-9f6e-541dc3c82c20": 247,
+   "47e00f43-6176-44a5-b4d1-f88a1920fcab": 238,
+   "420d0f5d-b7ba-4b1e-88d0-44e9f733febd": 226,
+   "1b350d0a-4535-4879-beb6-1142f3f94947": 202,
+   "3cb646ab-d411-4e5b-89eb-082a786c953b": 178,
+   "53d208b0-2cfd-4366-9866-c3c6114081bc": 173,
+   "965386e9-1e4f-466d-bf59-ebdca4b66b9b": 90
+  },
+  "sampled_labels": {
+   "plasma cell": 3000
+  },
+  "assays": {
+   "10x 3' v3": 1190,
+   "10x 5' v2": 696,
+   "10x 3' v2": 423,
+   "10x 5' v1": 265,
+   "MARS-seq": 247,
+   "BD Rhapsody Targeted mRNA": 68,
+   "microwell-seq": 68,
+   "Smart-seq2": 31,
+   "BD Rhapsody Whole Transcriptome Analysis": 7,
+   "10x 5' transcription profiling": 5
+  }
+ },
+ "fibroblast": {
+  "n_available": 12963,
+  "n_available_donors": 72,
+  "n_available_datasets": 12,
+  "n_sampled": 3000,
+  "sampled_donors": 72,
+  "sampled_datasets": 12,
+  "sampled_by_dataset": {
+   "8fbed309-d3d4-441b-b3ff-e2dcbcec2d35": 655,
+   "2672b679-8048-4f5e-9786-f1b196ccfd08": 478,
+   "b617ee1b-f8c8-4de9-b82b-e803ab93550d": 407,
+   "8c42cfd0-0b0a-46d5-910c-fc833d83c45e": 284,
+   "e04daea4-4412-45b5-989e-76a9be070a89": 280,
+   "4b6af54a-4a21-46e0-bc8d-673c0561a836": 277,
+   "b61a921b-7fa3-4b42-b455-aaaf32447920": 247,
+   "9f222629-9e39-47d0-b83f-e08d610c7479": 167,
+   "350237e0-9f48-4cbd-9140-3b44495549f3": 98,
+   "2adb1f8a-a6b1-4909-8ee8-484814e2d4bf": 41
+  },
+  "sampled_labels": {
+   "fibroblast": 3000
+  },
+  "assays": {
+   "10x 3' v2": 1389,
+   "10x 3' v3": 1128,
+   "Smart-seq2": 280,
+   "10x 5' transcription profiling": 107,
+   "10x 5' v1": 52,
+   "microwell-seq": 41,
+   "10x 3' v1": 2,
+   "Drop-seq": 1
+  }
+ },
+ "hepatocyte": {
+  "n_available": 26155,
+  "n_available_donors": 60,
+  "n_available_datasets": 8,
+  "n_sampled": 3000,
+  "sampled_donors": 59,
+  "sampled_datasets": 8,
+  "sampled_by_dataset": {
+   "76af615b-12fe-4ebb-b8c6-239ad29e26e3": 866,
+   "fd072bc3-2dfb-46f8-b4e3-467cb3223182": 859,
+   "84cfa5aa-a0d1-415e-ac47-eb66c9cf8170": 635,
+   "4ce8d8ec-b94c-4b79-afcb-b094336d8a78": 273,
+   "53d208b0-2cfd-4366-9866-c3c6114081bc": 228,
+   "9968be68-ab65-4a38-9e1a-c9b6abece194": 71,
+   "e3ed2ba4-edf5-40ac-8750-8a417ad1eefe": 63,
+   "e84f2780-51e8-4cfa-8aa0-13bbfef677c7": 5,
+   "ac2fea99-ce08-4fca-8d03-a19f37bf21a3": 0,
+   "ac0fee7e-0999-4319-b244-20278e1ff2fb": 0
+  },
+  "sampled_labels": {
+   "hepatocyte": 3000
+  },
+  "assays": {
+   "10x 3' v2": 1633,
+   "10x 3' v3": 527,
+   "10x 5' v1": 484,
+   "10x 5' v2": 292,
+   "BD Rhapsody Whole Transcriptome Analysis": 63,
+   "Smart-seq2": 1
+  }
+ }
+}
