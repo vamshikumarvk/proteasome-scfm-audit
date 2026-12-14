@@ -6,7 +6,7 @@ The full record behind the [README](README.md): run ids, detailed results with t
 
 **Question:** can a single-cell foundation model (Geneformer V2-316M) tell *drug mechanism* from generic *cell distress*? Test bed: Tahoe-100M (50 cancer lines, same-target drug pairs at matched severity: bortezomib vs ixazomib citrate) plus an independent endothelial check, GSE217898. This is a mechanistic reliability audit, not a safety claim. Every number carries a run id or a file; numbers that exist only in a note are labelled.
 
-Release: 2026-12-14. Run ids: `gf_run_20261212` (retroactive id for the Geneformer run), `audit-repro-20261213-r01`, `marker-catalogue-20261213-r01`, `psm-robust-20261213-r01`, `barrier-dox-20261213-r01`, `lonp1-uprmt-20261213-r01`, `detfloor-20261213-r01`, `detfloor-wells-20261213-r01`, `studydesign-20261213-r02`, `t1r01`. Design for the follow-up experiment: [`DESIGN_NOTE.md`](DESIGN_NOTE.md).
+Release: 2026-12-14. Run ids: `gf_run_20261212` (retroactive id for the Geneformer run), `audit-repro-20261213-r01`, `marker-catalogue-20261213-r01`, `psm-robust-20261213-r01`, `barrier-dox-20261213-r01`, `lonp1-uprmt-20261213-r01`, `detfloor-20261213-r01`, `detfloor-wells-20261213-r01`, `studydesign-20261213-r02`, `t1r01`.
 
 ## Proteasome inhibitor biology: full record
 
@@ -66,7 +66,7 @@ Raw data and model weights are not included; `scripts/fetch/` and `toxprobe_pkg/
 
 ## Repository layout
 
-`DESIGN_NOTE.md` follow-up experiment design and power · `toxprobe_pkg/` original pipeline and tests (includes unused probe-and-steer experiments `exp1-3`, `patching/`, `steering/`) · `configs/` (7 YAML files, all loaded by `toxprobe_pkg/tests/test_all_configs.py`) · `scripts/{fetch,runs,figures}` (`scripts/superseded` on branch `archive/full-tree`) · `results/<run_id>/` · `notes/` · `literature/` · `metadata/`. Raw data and weights are never committed: fetch scripts only (Tahoe-100M, GSE217898, Wälchli GSE256493, CELLxGENE Census, Geneformer from Hugging Face). `.gitignore` excludes `*.npz *.parquet *.h5ad`.
+`toxprobe_pkg/` original pipeline and tests (includes unused probe-and-steer experiments `exp1-3`, `patching/`, `steering/`) · `configs/` (7 YAML files, all loaded by `toxprobe_pkg/tests/test_all_configs.py`) · `scripts/{fetch,runs,figures}` (`scripts/superseded` on branch `archive/full-tree`) · `results/<run_id>/` · `notes/` · `literature/` · `metadata/`. Raw data and weights are never committed: fetch scripts only (Tahoe-100M, GSE217898, Wälchli GSE256493, CELLxGENE Census, Geneformer from Hugging Face). `.gitignore` excludes `*.npz *.parquet *.h5ad`.
 
 ## Known issues
 
