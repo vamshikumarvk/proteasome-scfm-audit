@@ -1,0 +1,42 @@
+# Tiny end-to-end run: CPU, seconds, no downloads. Proves the wiring, not the biology.
+seed: 0
+device: cpu
+data:
+  adapter: synthetic
+  tumor_cell_types: [MM1S]
+  vascular_cell_types: [HUVEC]
+  probe_train_drugs: [tunicamycin, thapsigargin, rotenone, antimycin-a, menadione, MG-132]
+  # PRIMARY contrast: both are present together in single-cell perturbation data.
+  # NOTE: ixazomib is a reversible boronate like bortezomib, so this pair does NOT
+  # reproduce the reversible-vs-irreversible kinetic contrast of the project brief.
+  twin_drugs: [bortezomib, ixazomib]
+  # SECONDARY out-of-distribution check (GSE217898, bulk, n=72): bortezomib vs carfilzomib
+  secondary_twin_drugs: [bortezomib, carfilzomib]
+  controls: [DMSO]
+  match_on: [cell_type, time_h, plate]
+gene_sets:
+  source: builtin_placeholder
+  # robust z against the vehicle controls of the same cell_type x plate stratum
+  z_high: 1.5
+  z_low: 0.5
+  # Tiny synthetic dataset: lower the gate rather than switch it off.
+  min_coupled_positives: 20
+  min_cell_lines_with_positives: 1
+  mask_label_genes: false
+model:
+  backbone: toy
+  random_init: false
+  batch_size: 16
+probe:
+  pooling: mean
+  l2: 1.0
+  epochs: 150
+  lr: 0.05
+patching:
+  align: gene_matched
+  components: [resid, attn_preout]
+  top_k_frac: 0.25
+steering:
+  alphas: [0.0, 0.5, 1.0, 2.0, 4.0, 8.0]
+  layer: best_probe_layer
+out_dir: runs/smoke

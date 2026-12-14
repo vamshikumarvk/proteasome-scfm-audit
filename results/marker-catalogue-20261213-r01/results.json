@@ -1,0 +1,1695 @@
+{
+ "script_id": "marker-catalogue-20261213-r01",
+ "counts": "gse217898/counts.txt.gz",
+ "primary_24h": {
+  "time": "24",
+  "lines": [
+   "PAE1",
+   "PAE2",
+   "iPSC_EC1",
+   "iPSC_EC2"
+  ],
+  "n_expressed": 13184,
+  "rows": [
+   {
+    "entry": "DDIT3",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.41,
+     1.53,
+     -0.29,
+     2.05
+    ],
+    "Bortezomib_mean": 0.92,
+    "Bortezomib_n_up": 2,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     0.84,
+     0.08,
+     2.08,
+     2.87
+    ],
+    "Carfilzomib_mean": 1.47,
+    "Carfilzomib_n_up": 3,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": true,
+    "Carfilzomib_dir": "up",
+    "floor_min_per_line": [
+     0.16,
+     0.12,
+     -0.17,
+     0.54
+    ],
+    "floor_max_per_line": [
+     0.77,
+     1.07,
+     0.61,
+     1.12
+    ],
+    "floor_min_pooled": -0.17,
+    "floor_max_pooled": 1.12,
+    "comparator_means": {
+     "Aspirin": 0.44,
+     "Cyclophosphamide": 0.63,
+     "Lapatinib": 0.53,
+     "Chloroquine": 0.65,
+     "Sunitinib": 0.48,
+     "Doxorubicin": 0.42
+    },
+    "verdict": "CFZ-only",
+    "n_lines_pass_BTZ": 2,
+    "n_lines_pass_CFZ": 3
+   },
+   {
+    "entry": "HSPA5",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.23,
+     -0.68,
+     -0.4,
+     -0.34
+    ],
+    "Bortezomib_mean": -0.41,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     0.08,
+     0.01,
+     0.81,
+     -0.11
+    ],
+    "Carfilzomib_mean": 0.2,
+    "Carfilzomib_n_up": 1,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.77,
+     -0.85,
+     -0.33,
+     -0.97
+    ],
+    "floor_max_per_line": [
+     0.16,
+     0.11,
+     -0.19,
+     -0.54
+    ],
+    "floor_min_pooled": -0.97,
+    "floor_max_pooled": 0.16,
+    "comparator_means": {
+     "Aspirin": -0.15,
+     "Cyclophosphamide": -0.49,
+     "Lapatinib": -0.46,
+     "Chloroquine": -0.53,
+     "Sunitinib": -0.42,
+     "Doxorubicin": -0.72
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "EIF2AK3",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.92,
+     -1.28,
+     -0.13,
+     -0.52
+    ],
+    "Bortezomib_mean": -0.71,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -0.93,
+     -1.29,
+     0.19,
+     -0.22
+    ],
+    "Carfilzomib_mean": -0.56,
+    "Carfilzomib_n_up": 1,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.75,
+     -1.43,
+     -0.74,
+     -0.9
+    ],
+    "floor_max_per_line": [
+     -0.05,
+     0.09,
+     0.18,
+     -0.38
+    ],
+    "floor_min_pooled": -1.43,
+    "floor_max_pooled": 0.18,
+    "comparator_means": {
+     "Aspirin": -0.34,
+     "Cyclophosphamide": -0.51,
+     "Lapatinib": -0.39,
+     "Chloroquine": -0.46,
+     "Sunitinib": -0.53,
+     "Doxorubicin": -0.67
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "ERN1",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.56,
+     -1.13,
+     -0.16,
+     1.08
+    ],
+    "Bortezomib_mean": -0.19,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 2,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -0.85,
+     0.0,
+     1.43,
+     1.41
+    ],
+    "Carfilzomib_mean": 0.5,
+    "Carfilzomib_n_up": 2,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.44,
+     -1.06,
+     -0.54,
+     -0.41
+    ],
+    "floor_max_per_line": [
+     0.19,
+     0.25,
+     0.3,
+     0.72
+    ],
+    "floor_min_pooled": -1.06,
+    "floor_max_pooled": 0.72,
+    "comparator_means": {
+     "Aspirin": -0.08,
+     "Cyclophosphamide": 0.15,
+     "Lapatinib": 0.08,
+     "Chloroquine": -0.03,
+     "Sunitinib": -0.09,
+     "Doxorubicin": -0.18
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 2,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "ICAM1",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.19,
+     -0.64,
+     0.36,
+     2.61
+    ],
+    "Bortezomib_mean": 0.63,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -0.29,
+     0.13,
+     0.16,
+     2.4
+    ],
+    "Carfilzomib_mean": 0.6,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.33,
+     -0.65,
+     0.17,
+     1.74
+    ],
+    "floor_max_per_line": [
+     0.59,
+     0.41,
+     0.53,
+     2.56
+    ],
+    "floor_min_pooled": -0.65,
+    "floor_max_pooled": 2.56,
+    "comparator_means": {
+     "Aspirin": 0.38,
+     "Cyclophosphamide": 0.73,
+     "Lapatinib": 0.72,
+     "Chloroquine": 0.75,
+     "Sunitinib": 0.66,
+     "Doxorubicin": 0.98
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 0
+   },
+   {
+    "entry": "CASP8",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.32,
+     -0.1,
+     -0.07,
+     1.36
+    ],
+    "Bortezomib_mean": 0.38,
+    "Bortezomib_n_up": 2,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -0.14,
+     -0.36,
+     0.39,
+     1.3
+    ],
+    "Carfilzomib_mean": 0.3,
+    "Carfilzomib_n_up": 1,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.47,
+     -1.18,
+     0.15,
+     -0.0
+    ],
+    "floor_max_per_line": [
+     -0.04,
+     0.17,
+     0.54,
+     0.3
+    ],
+    "floor_min_pooled": -1.18,
+    "floor_max_pooled": 0.54,
+    "comparator_means": {
+     "Aspirin": 0.17,
+     "Cyclophosphamide": 0.05,
+     "Lapatinib": 0.07,
+     "Chloroquine": 0.11,
+     "Sunitinib": -0.15,
+     "Doxorubicin": -0.14
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 2,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "RIPK1",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.3,
+     -0.74,
+     0.14,
+     -0.6
+    ],
+    "Bortezomib_mean": -0.37,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 2,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -0.41,
+     -0.44,
+     -0.47,
+     -0.87
+    ],
+    "Carfilzomib_mean": -0.55,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 3,
+    "Carfilzomib_pass": true,
+    "Carfilzomib_dir": "down",
+    "floor_min_per_line": [
+     -0.4,
+     -0.67,
+     -0.35,
+     -0.5
+    ],
+    "floor_max_per_line": [
+     -0.17,
+     -0.11,
+     0.19,
+     -0.05
+    ],
+    "floor_min_pooled": -0.67,
+    "floor_max_pooled": 0.19,
+    "comparator_means": {
+     "Aspirin": -0.22,
+     "Cyclophosphamide": -0.1,
+     "Lapatinib": -0.31,
+     "Chloroquine": -0.2,
+     "Sunitinib": -0.43,
+     "Doxorubicin": -0.2
+    },
+    "verdict": "CFZ-only",
+    "n_lines_pass_BTZ": 2,
+    "n_lines_pass_CFZ": 3
+   },
+   {
+    "entry": "RIPK3",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.4,
+     0.06,
+     0.19,
+     2.97
+    ],
+    "Bortezomib_mean": 0.91,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     1.6,
+     0.97,
+     0.23,
+     2.85
+    ],
+    "Carfilzomib_mean": 1.41,
+    "Carfilzomib_n_up": 3,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": true,
+    "Carfilzomib_dir": "up",
+    "floor_min_per_line": [
+     0.17,
+     -0.98,
+     -0.34,
+     1.42
+    ],
+    "floor_max_per_line": [
+     0.61,
+     0.92,
+     0.25,
+     2.09
+    ],
+    "floor_min_pooled": -0.98,
+    "floor_max_pooled": 2.09,
+    "comparator_means": {
+     "Aspirin": 0.77,
+     "Cyclophosphamide": 0.27,
+     "Lapatinib": 0.31,
+     "Chloroquine": 0.44,
+     "Sunitinib": 0.28,
+     "Doxorubicin": 0.22
+    },
+    "verdict": "CFZ-only",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 3
+   },
+   {
+    "entry": "MLKL",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.9,
+     0.63,
+     -0.13,
+     1.19
+    ],
+    "Bortezomib_mean": 0.65,
+    "Bortezomib_n_up": 2,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     0.03,
+     0.48,
+     0.54,
+     1.19
+    ],
+    "Carfilzomib_mean": 0.56,
+    "Carfilzomib_n_up": 2,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.39,
+     0.07,
+     -0.27,
+     0.28
+    ],
+    "floor_max_per_line": [
+     0.66,
+     0.9,
+     0.2,
+     0.5
+    ],
+    "floor_min_pooled": -0.39,
+    "floor_max_pooled": 0.9,
+    "comparator_means": {
+     "Aspirin": 0.15,
+     "Cyclophosphamide": 0.46,
+     "Lapatinib": 0.39,
+     "Chloroquine": 0.33,
+     "Sunitinib": 0.09,
+     "Doxorubicin": 0.2
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 2,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "BCL2",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.82,
+     -1.0,
+     0.3,
+     -1.48
+    ],
+    "Bortezomib_mean": -0.75,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -0.93,
+     -0.24,
+     -2.09,
+     -1.52
+    ],
+    "Carfilzomib_mean": -1.2,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 2,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -1.03,
+     -1.04,
+     -0.13,
+     -0.1
+    ],
+    "floor_max_per_line": [
+     -0.02,
+     0.27,
+     0.28,
+     0.51
+    ],
+    "floor_min_pooled": -1.04,
+    "floor_max_pooled": 0.51,
+    "comparator_means": {
+     "Aspirin": -0.15,
+     "Cyclophosphamide": 0.06,
+     "Lapatinib": 0.12,
+     "Chloroquine": 0.06,
+     "Sunitinib": -0.16,
+     "Doxorubicin": -0.54
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "MAP1LC3B",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.28,
+     0.13,
+     0.03,
+     0.62
+    ],
+    "Bortezomib_mean": 0.26,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -0.15,
+     -0.54,
+     1.57,
+     1.19
+    ],
+    "Carfilzomib_mean": 0.52,
+    "Carfilzomib_n_up": 2,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.16,
+     -0.34,
+     -0.13,
+     -0.32
+    ],
+    "floor_max_per_line": [
+     0.33,
+     0.29,
+     0.14,
+     -0.1
+    ],
+    "floor_min_pooled": -0.34,
+    "floor_max_pooled": 0.33,
+    "comparator_means": {
+     "Aspirin": -0.09,
+     "Cyclophosphamide": -0.0,
+     "Lapatinib": 0.01,
+     "Chloroquine": 0.06,
+     "Sunitinib": -0.01,
+     "Doxorubicin": -0.05
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "TJP1",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -1.33,
+     -3.42,
+     0.18,
+     -0.79
+    ],
+    "Bortezomib_mean": -1.34,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 2,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -1.81,
+     -1.65,
+     -0.0,
+     -1.2
+    ],
+    "Carfilzomib_mean": -1.17,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.61,
+     -2.71,
+     -0.59,
+     -1.76
+    ],
+    "floor_max_per_line": [
+     -0.21,
+     -0.06,
+     0.13,
+     -0.11
+    ],
+    "floor_min_pooled": -2.71,
+    "floor_max_pooled": 0.13,
+    "comparator_means": {
+     "Aspirin": -0.56,
+     "Cyclophosphamide": -0.62,
+     "Lapatinib": -0.43,
+     "Chloroquine": -0.49,
+     "Sunitinib": -0.8,
+     "Doxorubicin": -0.9
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 2,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "CDH5",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -1.49,
+     -2.31,
+     -0.74,
+     -0.92
+    ],
+    "Bortezomib_mean": -1.37,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 4,
+    "Bortezomib_pass": true,
+    "Bortezomib_dir": "down",
+    "Carfilzomib_per_line": [
+     -0.94,
+     -0.51,
+     -1.41,
+     -1.32
+    ],
+    "Carfilzomib_mean": -1.04,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 2,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -1.3,
+     -1.77,
+     -0.51,
+     -0.67
+    ],
+    "floor_max_per_line": [
+     -0.76,
+     -0.63,
+     0.52,
+     -0.12
+    ],
+    "floor_min_pooled": -1.77,
+    "floor_max_pooled": 0.52,
+    "comparator_means": {
+     "Aspirin": -0.53,
+     "Cyclophosphamide": -0.8,
+     "Lapatinib": -0.5,
+     "Chloroquine": -0.83,
+     "Sunitinib": -0.84,
+     "Doxorubicin": -0.74
+    },
+    "verdict": "BTZ-only",
+    "n_lines_pass_BTZ": 4,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "HMOX1",
+    "detected": true,
+    "Bortezomib_per_line": [
+     2.4,
+     2.73,
+     0.31,
+     5.31
+    ],
+    "Bortezomib_mean": 2.69,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     1.09,
+     1.46,
+     4.87,
+     5.69
+    ],
+    "Carfilzomib_mean": 3.28,
+    "Carfilzomib_n_up": 2,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     1.25,
+     1.35,
+     0.25,
+     2.1
+    ],
+    "floor_max_per_line": [
+     2.84,
+     2.93,
+     0.88,
+     2.76
+    ],
+    "floor_min_pooled": 0.25,
+    "floor_max_pooled": 2.93,
+    "comparator_means": {
+     "Aspirin": 1.31,
+     "Cyclophosphamide": 1.69,
+     "Lapatinib": 1.65,
+     "Chloroquine": 1.83,
+     "Sunitinib": 2.03,
+     "Doxorubicin": 2.23
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "CLDN5",
+    "detected": true,
+    "Bortezomib_per_line": [
+     1.13,
+     1.99,
+     0.04,
+     0.43
+    ],
+    "Bortezomib_mean": 0.9,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     0.93,
+     1.21,
+     -1.65,
+     -0.62
+    ],
+    "Carfilzomib_mean": -0.03,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 2,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.3,
+     0.26,
+     0.12,
+     1.54
+    ],
+    "floor_max_per_line": [
+     1.17,
+     1.82,
+     1.85,
+     2.41
+    ],
+    "floor_min_pooled": -0.3,
+    "floor_max_pooled": 2.41,
+    "comparator_means": {
+     "Aspirin": 1.0,
+     "Cyclophosphamide": 1.17,
+     "Lapatinib": 1.49,
+     "Chloroquine": 1.2,
+     "Sunitinib": 1.0,
+     "Doxorubicin": 1.22
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "OCLN",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.26,
+     -0.84,
+     -0.07,
+     -0.8
+    ],
+    "Bortezomib_mean": -0.49,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -1.08,
+     -0.84,
+     0.42,
+     -1.63
+    ],
+    "Carfilzomib_mean": -0.78,
+    "Carfilzomib_n_up": 1,
+    "Carfilzomib_n_down": 2,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.72,
+     -1.65,
+     -0.43,
+     -0.61
+    ],
+    "floor_max_per_line": [
+     0.31,
+     -0.04,
+     -0.11,
+     0.18
+    ],
+    "floor_min_pooled": -1.65,
+    "floor_max_pooled": 0.31,
+    "comparator_means": {
+     "Aspirin": -0.06,
+     "Cyclophosphamide": -0.32,
+     "Lapatinib": -0.14,
+     "Chloroquine": -0.11,
+     "Sunitinib": -0.1,
+     "Doxorubicin": -0.78
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "PSM_module_34",
+    "detected": true,
+    "n_subunits_detected": 34,
+    "Bortezomib_per_line": [
+     0.92,
+     1.28,
+     -0.01,
+     1.17
+    ],
+    "Bortezomib_mean": 0.84,
+    "Bortezomib_n_up": 3,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": true,
+    "Bortezomib_dir": "up",
+    "Carfilzomib_per_line": [
+     0.7,
+     0.68,
+     1.17,
+     1.26
+    ],
+    "Carfilzomib_mean": 0.95,
+    "Carfilzomib_n_up": 4,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": true,
+    "Carfilzomib_dir": "up",
+    "floor_min_per_line": [
+     -0.14,
+     0.1,
+     -0.02,
+     -0.2
+    ],
+    "floor_max_per_line": [
+     0.13,
+     0.32,
+     0.32,
+     0.29
+    ],
+    "floor_min_pooled": -0.2,
+    "floor_max_pooled": 0.32,
+    "comparator_means": {
+     "Aspirin": 0.14,
+     "Cyclophosphamide": 0.09,
+     "Lapatinib": 0.03,
+     "Chloroquine": 0.1,
+     "Sunitinib": 0.05,
+     "Doxorubicin": -0.03
+    },
+    "verdict": "specific",
+    "n_lines_pass_BTZ": 3,
+    "n_lines_pass_CFZ": 4
+   }
+  ]
+ },
+ "secondary_72h_minusPAE1": {
+  "time": "72",
+  "lines": [
+   "PAE2",
+   "iPSC_EC1",
+   "iPSC_EC2"
+  ],
+  "n_expressed": 13442,
+  "rows": [
+   {
+    "entry": "DDIT3",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.8,
+     0.32,
+     0.11
+    ],
+    "Bortezomib_mean": -0.12,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     1.39,
+     1.06,
+     -0.54
+    ],
+    "Carfilzomib_mean": 0.64,
+    "Carfilzomib_n_up": 2,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.44,
+     0.33,
+     -0.09
+    ],
+    "floor_max_per_line": [
+     0.27,
+     0.88,
+     0.43
+    ],
+    "floor_min_pooled": -0.44,
+    "floor_max_pooled": 0.88,
+    "comparator_means": {
+     "Aspirin": 0.14,
+     "Cyclophosphamide": 0.26,
+     "Lapatinib": 0.3,
+     "Chloroquine": 0.29,
+     "Sunitinib": 0.38,
+     "Doxorubicin": 0.14
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "HSPA5",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.08,
+     -0.01,
+     -0.91
+    ],
+    "Bortezomib_mean": -0.28,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -0.75,
+     -0.0,
+     -0.81
+    ],
+    "Carfilzomib_mean": -0.52,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.24,
+     -0.29,
+     -0.84
+    ],
+    "floor_max_per_line": [
+     0.17,
+     -0.04,
+     -0.69
+    ],
+    "floor_min_pooled": -0.84,
+    "floor_max_pooled": 0.17,
+    "comparator_means": {
+     "Aspirin": -0.32,
+     "Cyclophosphamide": -0.4,
+     "Lapatinib": -0.43,
+     "Chloroquine": -0.39,
+     "Sunitinib": -0.37,
+     "Doxorubicin": -0.19
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "EIF2AK3",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.69,
+     -0.22,
+     -0.9
+    ],
+    "Bortezomib_mean": -0.6,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -1.15,
+     -0.34,
+     -0.94
+    ],
+    "Carfilzomib_mean": -0.81,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 2,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.94,
+     -0.23,
+     -1.01
+    ],
+    "floor_max_per_line": [
+     -0.31,
+     0.16,
+     -0.16
+    ],
+    "floor_min_pooled": -1.01,
+    "floor_max_pooled": 0.16,
+    "comparator_means": {
+     "Aspirin": -0.56,
+     "Cyclophosphamide": -0.61,
+     "Lapatinib": -0.49,
+     "Chloroquine": -0.54,
+     "Sunitinib": -0.57,
+     "Doxorubicin": -0.13
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 0,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "ERN1",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.39,
+     -0.11,
+     -0.21
+    ],
+    "Bortezomib_mean": -0.24,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -1.02,
+     -0.13,
+     -0.22
+    ],
+    "Carfilzomib_mean": -0.45,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.7,
+     -0.14,
+     -1.51
+    ],
+    "floor_max_per_line": [
+     -0.19,
+     0.27,
+     -0.3
+    ],
+    "floor_min_pooled": -1.51,
+    "floor_max_pooled": 0.27,
+    "comparator_means": {
+     "Aspirin": -0.37,
+     "Cyclophosphamide": -0.46,
+     "Lapatinib": -0.5,
+     "Chloroquine": -0.51,
+     "Sunitinib": -0.28,
+     "Doxorubicin": -0.27
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 0,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "ICAM1",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.98,
+     0.14,
+     1.54
+    ],
+    "Bortezomib_mean": 0.24,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -1.4,
+     0.02,
+     2.48
+    ],
+    "Carfilzomib_mean": 0.37,
+    "Carfilzomib_n_up": 1,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -1.24,
+     0.1,
+     0.5
+    ],
+    "floor_max_per_line": [
+     -0.85,
+     0.34,
+     1.25
+    ],
+    "floor_min_pooled": -1.24,
+    "floor_max_pooled": 1.25,
+    "comparator_means": {
+     "Aspirin": -0.04,
+     "Cyclophosphamide": -0.17,
+     "Lapatinib": 0.09,
+     "Chloroquine": -0.06,
+     "Sunitinib": -0.09,
+     "Doxorubicin": 0.24
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "CASP8",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.43,
+     0.35,
+     1.16
+    ],
+    "Bortezomib_mean": 0.65,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -0.23,
+     0.97,
+     0.79
+    ],
+    "Carfilzomib_mean": 0.51,
+    "Carfilzomib_n_up": 1,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     0.18,
+     -0.01,
+     0.46
+    ],
+    "floor_max_per_line": [
+     0.45,
+     0.38,
+     0.95
+    ],
+    "floor_min_pooled": -0.01,
+    "floor_max_pooled": 0.95,
+    "comparator_means": {
+     "Aspirin": 0.39,
+     "Cyclophosphamide": 0.49,
+     "Lapatinib": 0.46,
+     "Chloroquine": 0.41,
+     "Sunitinib": 0.4,
+     "Doxorubicin": 0.34
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "RIPK1",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.18,
+     -0.19,
+     0.0
+    ],
+    "Bortezomib_mean": -0.12,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -0.49,
+     -0.33,
+     0.37
+    ],
+    "Carfilzomib_mean": -0.15,
+    "Carfilzomib_n_up": 1,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.5,
+     -0.38,
+     -0.26
+    ],
+    "floor_max_per_line": [
+     -0.24,
+     -0.06,
+     0.14
+    ],
+    "floor_min_pooled": -0.5,
+    "floor_max_pooled": 0.14,
+    "comparator_means": {
+     "Aspirin": -0.14,
+     "Cyclophosphamide": -0.13,
+     "Lapatinib": -0.31,
+     "Chloroquine": -0.32,
+     "Sunitinib": -0.23,
+     "Doxorubicin": -0.12
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 0,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "RIPK3",
+    "detected": true,
+    "Bortezomib_per_line": [
+     1.02,
+     0.05,
+     2.9
+    ],
+    "Bortezomib_mean": 1.33,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     0.19,
+     0.61,
+     2.29
+    ],
+    "Carfilzomib_mean": 1.03,
+    "Carfilzomib_n_up": 2,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     0.48,
+     -0.18,
+     1.32
+    ],
+    "floor_max_per_line": [
+     1.31,
+     0.16,
+     2.0
+    ],
+    "floor_min_pooled": -0.18,
+    "floor_max_pooled": 2.0,
+    "comparator_means": {
+     "Aspirin": 0.71,
+     "Cyclophosphamide": 0.73,
+     "Lapatinib": 0.76,
+     "Chloroquine": 1.04,
+     "Sunitinib": 0.99,
+     "Doxorubicin": 1.16
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "MLKL",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.67,
+     0.33,
+     1.51
+    ],
+    "Bortezomib_mean": 0.84,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     0.76,
+     0.8,
+     2.16
+    ],
+    "Carfilzomib_mean": 1.24,
+    "Carfilzomib_n_up": 2,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     0.48,
+     0.08,
+     0.9
+    ],
+    "floor_max_per_line": [
+     0.82,
+     0.2,
+     1.61
+    ],
+    "floor_min_pooled": 0.08,
+    "floor_max_pooled": 1.61,
+    "comparator_means": {
+     "Aspirin": 0.6,
+     "Cyclophosphamide": 0.58,
+     "Lapatinib": 0.64,
+     "Chloroquine": 0.65,
+     "Sunitinib": 0.53,
+     "Doxorubicin": 0.74
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "BCL2",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.57,
+     0.11,
+     -0.65
+    ],
+    "Bortezomib_mean": 0.01,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     0.5,
+     -1.61,
+     -1.13
+    ],
+    "Carfilzomib_mean": -0.75,
+    "Carfilzomib_n_up": 1,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.04,
+     -0.41,
+     -1.31
+    ],
+    "floor_max_per_line": [
+     0.45,
+     0.14,
+     -0.34
+    ],
+    "floor_min_pooled": -1.31,
+    "floor_max_pooled": 0.45,
+    "comparator_means": {
+     "Aspirin": -0.28,
+     "Cyclophosphamide": -0.17,
+     "Lapatinib": -0.03,
+     "Chloroquine": -0.07,
+     "Sunitinib": -0.25,
+     "Doxorubicin": -0.5
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "MAP1LC3B",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.32,
+     0.14,
+     -0.1
+    ],
+    "Bortezomib_mean": -0.09,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     0.49,
+     1.05,
+     -0.09
+    ],
+    "Carfilzomib_mean": 0.49,
+    "Carfilzomib_n_up": 2,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.16,
+     0.18,
+     -0.27
+    ],
+    "floor_max_per_line": [
+     0.09,
+     0.4,
+     0.0
+    ],
+    "floor_min_pooled": -0.27,
+    "floor_max_pooled": 0.4,
+    "comparator_means": {
+     "Aspirin": 0.0,
+     "Cyclophosphamide": 0.03,
+     "Lapatinib": 0.13,
+     "Chloroquine": 0.06,
+     "Sunitinib": 0.11,
+     "Doxorubicin": 0.05
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "TJP1",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -0.36,
+     -0.36,
+     -0.32
+    ],
+    "Bortezomib_mean": -0.35,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -2.37,
+     -0.39,
+     -0.26
+    ],
+    "Carfilzomib_mean": -1.0,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 2,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -1.11,
+     -0.28,
+     -0.88
+    ],
+    "floor_max_per_line": [
+     -0.48,
+     0.04,
+     -0.13
+    ],
+    "floor_min_pooled": -1.11,
+    "floor_max_pooled": 0.04,
+    "comparator_means": {
+     "Aspirin": -0.38,
+     "Cyclophosphamide": -0.41,
+     "Lapatinib": -0.32,
+     "Chloroquine": -0.56,
+     "Sunitinib": -0.61,
+     "Doxorubicin": -0.35
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "CDH5",
+    "detected": true,
+    "Bortezomib_per_line": [
+     -1.13,
+     -0.51,
+     -1.31
+    ],
+    "Bortezomib_mean": -0.98,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -1.62,
+     -0.88,
+     -1.2
+    ],
+    "Carfilzomib_mean": -1.23,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 2,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -1.38,
+     -0.3,
+     -1.44
+    ],
+    "floor_max_per_line": [
+     -0.84,
+     -0.05,
+     -1.1
+    ],
+    "floor_min_pooled": -1.44,
+    "floor_max_pooled": -0.05,
+    "comparator_means": {
+     "Aspirin": -0.93,
+     "Cyclophosphamide": -0.92,
+     "Lapatinib": -0.87,
+     "Chloroquine": -0.95,
+     "Sunitinib": -1.01,
+     "Doxorubicin": -0.7
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 2
+   },
+   {
+    "entry": "HMOX1",
+    "detected": true,
+    "Bortezomib_per_line": [
+     1.71,
+     0.57,
+     3.41
+    ],
+    "Bortezomib_mean": 1.9,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     2.73,
+     3.74,
+     2.97
+    ],
+    "Carfilzomib_mean": 3.15,
+    "Carfilzomib_n_up": 3,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": true,
+    "Carfilzomib_dir": "up",
+    "floor_min_per_line": [
+     1.63,
+     0.57,
+     2.08
+    ],
+    "floor_max_per_line": [
+     2.67,
+     1.63,
+     2.81
+    ],
+    "floor_min_pooled": 0.57,
+    "floor_max_pooled": 2.81,
+    "comparator_means": {
+     "Aspirin": 2.07,
+     "Cyclophosphamide": 1.97,
+     "Lapatinib": 2.21,
+     "Chloroquine": 2.32,
+     "Sunitinib": 1.81,
+     "Doxorubicin": 1.43
+    },
+    "verdict": "CFZ-only",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 3
+   },
+   {
+    "entry": "CLDN5",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.19,
+     0.64,
+     1.1
+    ],
+    "Bortezomib_mean": 0.64,
+    "Bortezomib_n_up": 0,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     1.53,
+     -0.92,
+     0.83
+    ],
+    "Carfilzomib_mean": 0.48,
+    "Carfilzomib_n_up": 1,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -0.02,
+     0.3,
+     0.78
+    ],
+    "floor_max_per_line": [
+     0.51,
+     0.92,
+     1.64
+    ],
+    "floor_min_pooled": -0.02,
+    "floor_max_pooled": 1.64,
+    "comparator_means": {
+     "Aspirin": 0.68,
+     "Cyclophosphamide": 0.89,
+     "Lapatinib": 0.87,
+     "Chloroquine": 0.77,
+     "Sunitinib": 0.5,
+     "Doxorubicin": 0.61
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 0,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "OCLN",
+    "detected": true,
+    "Bortezomib_per_line": [
+     0.09,
+     -0.12,
+     -0.25
+    ],
+    "Bortezomib_mean": -0.1,
+    "Bortezomib_n_up": 1,
+    "Bortezomib_n_down": 1,
+    "Bortezomib_pass": false,
+    "Bortezomib_dir": "",
+    "Carfilzomib_per_line": [
+     -1.7,
+     0.33,
+     -0.14
+    ],
+    "Carfilzomib_mean": -0.5,
+    "Carfilzomib_n_up": 0,
+    "Carfilzomib_n_down": 1,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     -1.02,
+     -0.07,
+     -0.56
+    ],
+    "floor_max_per_line": [
+     -0.43,
+     0.74,
+     0.24
+    ],
+    "floor_min_pooled": -1.02,
+    "floor_max_pooled": 0.74,
+    "comparator_means": {
+     "Aspirin": -0.05,
+     "Cyclophosphamide": -0.19,
+     "Lapatinib": -0.14,
+     "Chloroquine": -0.22,
+     "Sunitinib": -0.22,
+     "Doxorubicin": -0.03
+    },
+    "verdict": "generic",
+    "n_lines_pass_BTZ": 1,
+    "n_lines_pass_CFZ": 1
+   },
+   {
+    "entry": "PSM_module_34",
+    "detected": true,
+    "n_subunits_detected": 34,
+    "Bortezomib_per_line": [
+     0.29,
+     0.22,
+     0.58
+    ],
+    "Bortezomib_mean": 0.36,
+    "Bortezomib_n_up": 3,
+    "Bortezomib_n_down": 0,
+    "Bortezomib_pass": true,
+    "Bortezomib_dir": "up",
+    "Carfilzomib_per_line": [
+     0.5,
+     1.21,
+     0.03
+    ],
+    "Carfilzomib_mean": 0.58,
+    "Carfilzomib_n_up": 2,
+    "Carfilzomib_n_down": 0,
+    "Carfilzomib_pass": false,
+    "Carfilzomib_dir": "",
+    "floor_min_per_line": [
+     0.02,
+     -0.04,
+     -0.15
+    ],
+    "floor_max_per_line": [
+     0.19,
+     0.06,
+     0.19
+    ],
+    "floor_min_pooled": -0.15,
+    "floor_max_pooled": 0.19,
+    "comparator_means": {
+     "Aspirin": 0.07,
+     "Cyclophosphamide": 0.07,
+     "Lapatinib": 0.03,
+     "Chloroquine": 0.12,
+     "Sunitinib": 0.09,
+     "Doxorubicin": -0.02
+    },
+    "verdict": "BTZ-only",
+    "n_lines_pass_BTZ": 3,
+    "n_lines_pass_CFZ": 2
+   }
+  ]
+ }
+}

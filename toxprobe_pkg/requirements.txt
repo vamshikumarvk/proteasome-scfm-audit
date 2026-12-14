@@ -1,0 +1,13 @@
+# Pinned loosely on purpose: tighten once the dataset and backbone are chosen.
+torch>=2.2
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+pyyaml>=6.0
+tqdm>=4.66
+# --- needed only for real data / real backbones, not for the synthetic smoke test ---
+# transformers>=4.44
+# anndata>=0.10
+# scanpy>=1.10
+# datasets>=2.20

@@ -1,0 +1,147 @@
+# Tahoe-100M analysis: bortezomib vs ixazomib in Tahoe-100M single-cell perturbation data.
+#
+# Ixazomib replaces carfilzomib, which the data check found absent. NOTE: ixazomib is a
+# reversible boronate like bortezomib, so this pair does NOT reproduce the
+# reversible-versus-irreversible contrast of the brief. The two are near-equipotent on
+# beta5 and differ in kinetics, so the contrast is time-integrated proteasome occupancy,
+# never "different transcriptional programs".
+#
+# WHAT CHANGED AFTER THE DATA CHECK, and why the label is not what the design said.
+# Tahoe contains NO proteasome inhibitor other than bortezomib, ixazomib and ixazomib
+# citrate: MG-132, epoxomicin and lactacystin are all absent, and a search of the target
+# annotations for PSMB returns only those three compounds. The design required the
+# coupled-stress positives to come from a proteasome inhibitor outside the evaluated
+# pair, so that scheme is dead.
+#
+# The replacement: positives are selected by MODULE SCORE across all non-evaluated
+# drugs, and the data decides which compounds produce coupled cells. This is defensible
+# because experiment one's claim is cross-tissue generalisation, whose binding constraint
+# is that CELL LINES are held out, not drugs -- the drug hold-out was protecting the
+# twin-drug contrast and the patching experiment, which are different claims. Bortezomib
+# and ixazomib still never enter probe training, so the twin evaluation stays out of
+# distribution.
+#
+# Two costs that must travel with every number from this config:
+#   1. The positives are mechanism-heterogeneous, so the claim is "a coupled
+#      multi-organelle stress direction", NOT "the proteasome-inhibitor stress program".
+#   2. "Elevated on all three axes" may mean "dying". exp1 reports
+#      abs_cosine_with_severity_direction for exactly this reason; if the coupled
+#      direction is collinear with library-size collapse and mitochondrial fraction,
+#      the specificity claim is refuted and that is the result.
+#
+# Run scripts/preflight_tahoe.py FIRST. It gates on the coupled-cell census, costs no
+# GPU, and can refute the experiment in minutes.
+seed: 0
+device: cuda
+
+data:
+  adapter: tahoe
+  # Local parquet. Pull only the samples below; never stream the 100M-row table per run.
+  expression_path: null     # .../expression_data.parquet
+  obs_path: null            # .../obs_metadata.parquet
+  gene_meta_path: null      # .../gene_metadata.parquet  (carries the Ensembl ids)
+  path: null
+
+  # PRIMARY PAIR: bortezomib and PLAIN ixazomib, both on plates 1/2/3 at 0.05/0.5/5.0
+  # uM, so plate, dose, vehicle and cell-line pool are matched by construction. Ixazomib
+  # CITRATE is a different salt on plates 10/11/12 and is NOT the primary comparator.
+  #
+  # DOSE IS PERFECTLY CONFOUNDED WITH PLATE in the six primary samples, so every
+  # dose-response claim is also a plate claim. The citrate arm is the only
+  # plate-disjoint repeat of the dose axis -- but it changes PLATE AND FORMULATION
+  # together, so it REPLICATES the dose axis rather than controlling for batch. Hence
+  # the name: `batch_control_samples` is the deprecated alias and overstated what the
+  # arm can do. Its real value is that it gives the one evaluation here with ZERO
+  # shared wells, which experiments/common.assert_zero_shared_wells enforces.
+  #
+  # IF YOU USE THIS ARM, FETCH THE PLATE 10-12 VEHICLE WELLS TOO. The empirical DMSO
+  # noise floor and the escaper test are both defined against vehicle cells of the same
+  # cell line AND plate, so citrate conditions with no vehicle on plates 10-12 come back
+  # as UNSCORABLE -- which is correct, and is not the same as "did not move".
+  replication_samples: [smp_2438, smp_2534, smp_2630]
+
+  # THE WELL IS THE SAMPLE in Tahoe -- there is no `well` column, and one sample is one
+  # drug at one dose on one plate with ~50 cell lines POOLED inside it. Two consequences:
+  #   * holding out a well holds out a whole (drug, dose) arm, because no second
+  #     independent well of the same drug-dose exists on the same plate. So
+  #     `well_inflation` measures drug-dose-arm inflation, not replicate-well inflation.
+  #   * cell line is nested INSIDE the well rather than crossed with it, so cross-cell-
+  #     line transfer costs no wells and both splits can be done at once.
+  split_by: well
+
+  # The cross-cell axis. Tahoe is cancer lines only -- there is NO endothelial arm -- so
+  # this is tissue of origin across cancer lines, and the write-up says that rather than
+  # borrowing the vascular framing. Fill from `cell_name` after the preflight prints the
+  # lines present, and FREEZE the list before reporting any number: cross_cell_mode
+  # 'auto_holdout' is for a first pass only, because its held-out set moves with the data.
+  cross_cell_cell_types: []
+  cross_cell_mode: auto_holdout
+  cross_cell_frac: 0.3
+  tumor_cell_types: []
+  vascular_cell_types: []   # stays empty for Tahoe; HA1E in LINCS is the healthy proxy
+
+  # Which lines to READ. Empty means all of them.
+  cell_names: null
+  # Cap per (sample, cell line) so one huge arm cannot dominate the probe, and so the
+  # extraction budget is predictable: a forward pass per cell is the cost.
+  max_cells_per_group: 150
+
+  # EMPTY means "every drug except the evaluated pair", which is what this dataset needs.
+  # Do not list MG-132 or epoxomicin here: they are not in Tahoe.
+  probe_train_drugs: []
+  twin_drugs: [bortezomib, ixazomib]
+  secondary_twin_drugs: [bortezomib, carfilzomib]
+  # Tahoe spells the vehicle DMSO_TF; the loader resolves aliases and raises if it finds
+  # none, because without a vehicle arm the robust-z label silently becomes a
+  # whole-stratum z, which is a different label.
+  controls: [DMSO]
+  match_on: [cell_type, dose_bin, time_h, plate]
+  n_hvg: 2048
+
+gene_sets:
+  # PRIMARY label: the data-derived cross-inhibitor consensus, split into three axes that
+  # can be elevated independently (see data/gene_sets.consensus_axis_sets). GO sets are
+  # secondary sanity checks; report the Jaccard overlap matrix.
+  # Do NOT use HALLMARK_UNFOLDED_PROTEIN_RESPONSE (M5922: carries a translation/ribosome
+  # block that tracks cell size, cycle and depth) or HALLMARK_ROS (M5938: has HMOX2, not
+  # HMOX1). Secondary GO: GO:0034976 (M10844), GO:0034599, GO:0070059.
+  # HSPA5 is NOT the signal: it is in neither consensus signature and its sign is not the
+  # sign of ER stress.
+  source: consensus
+  gmt_path: null
+  z_high: 1.5
+  z_low: 0.5
+  mask_label_genes: false   # rerun with true; the length-matched random deletion is automatic
+  # The gate refuses to extract activations below these. Raising them is a scientific
+  # decision; lowering them to get a run is not.
+  min_coupled_positives: 200
+  min_cell_lines_with_positives: 4
+
+model:
+  backbone: geneformer
+  checkpoint: ctheodoris/Geneformer   # V2-316M is the repo default: 18 layers, d=1152
+  random_init: false        # rerun with true; trained MINUS random-init is the headline
+  n_input_genes: 2048
+  fp16: true                # T4 is Turing, so fp16 and not bf16
+  batch_size: 8
+  layers: all               # sweep all 18 and report the whole curve
+  # Pre-register the primary layer by leave-one-cell-line-out, never on the reported
+  # metric. Literature anchors for 18 layers: ~11 and ~13 to interpret, ~9 to steer; the
+  # optimum is usually in the last third but not the final layer.
+  # preregistered_layer: loco   # NOT READ by ModelCfg (config load failed on it); layer choice is by leave-one-cell-line-out per the comment above
+
+probe: {pooling: mean, l2: 1.0, epochs: 200, lr: 0.01, standardize: true}
+
+patching:
+  align: gene_matched       # REQUIRED on Geneformer: positions are expression ranks
+  components: [resid, attn_preout, mlp_out]
+  top_k_frac: 0.05
+
+steering:
+  alphas: [0.0, 0.25, 0.5, 1.0, 2.0, 4.0]
+  layer: best_probe_layer
+  # NOT READ by SteerCfg (config load failed): n_random_directions: 19   # beating all 19 is p <= 1/20 by rank; one proves nothing
+  # NOT READ by SteerCfg: dose_response_rho: 0.5
+  controls: [matched_norm_null_19, orthogonalized, wrong_layer, knob_sanity_check]
+
+out_dir: runs/tahoe

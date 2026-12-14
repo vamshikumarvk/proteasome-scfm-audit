@@ -1,0 +1,11 @@
+pair,role,n_units,n_both_active,min_auc_mean,n_lines,cos_mean,cos_resid_mean,rep,space
+Binimetinib | Trametinib,same_mech,274,274,0.8253024964235457,49,0.39519360224895145,0.37905912649251855,gf_random@12,geneadj_raw
+Bortezomib | Binimetinib,cross_mech,144,144,0.8536441603160435,49,0.30604202756608845,0.26134734261696035,gf_random@12,geneadj_raw
+Bortezomib | Ixazomib,descriptive_inert,150,129,0.7590445893146195,50,0.3121900533765794,0.2796517538803807,gf_random@12,geneadj_raw
+Bortezomib | Ixazomib citrate,same_mech,134,134,0.8638986466423842,50,0.2056271931468323,0.135472941376319,gf_random@12,geneadj_raw
+Bortezomib | Pimitespib,cross_mech,123,123,0.7372554416414262,48,0.32764868425942445,0.2918029557166293,gf_random@12,geneadj_raw
+Bortezomib | Trametinib,cross_mech,144,144,0.8691018625246543,49,0.29326979400414616,0.26304337661797056,gf_random@12,geneadj_raw
+Ixazomib citrate | Binimetinib,cross_mech,122,122,0.7846412182990052,49,0.27274372346545905,0.24496115478226882,gf_random@12,geneadj_raw
+Ixazomib citrate | Trametinib,cross_mech,124,124,0.8094408042114696,47,0.31235091055115755,0.27891676165967977,gf_random@12,geneadj_raw
+Pimitespib | Binimetinib,cross_mech,122,122,0.7380581672559734,48,0.3633031290882424,0.34361182226161885,gf_random@12,geneadj_raw
+Pimitespib | Trametinib,cross_mech,122,122,0.7373822223561556,48,0.3109943731084243,0.2943633980451684,gf_random@12,geneadj_raw

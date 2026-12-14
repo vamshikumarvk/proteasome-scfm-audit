@@ -1,0 +1,252 @@
+{
+ "B_load": {
+  "group_means": {
+   "brain(walchli)": 0.093,
+   "brain(census mixed)": 0.089,
+   "lung": 0.043,
+   "PBMC": -0.094
+  },
+  "within_type_assay_shift": {
+   "brain(walchli)": null,
+   "brain(census mixed)": 0.675,
+   "lung": 0.482,
+   "PBMC": 0.23
+  },
+  "pairs": [
+   {
+    "pair": "brain(walchli) vs lung",
+    "gap": 0.05,
+    "shift[brain(walchli)]": "not testable (1 assay)",
+    "P(shift>=gap)[brain(walchli)]": "fail by default",
+    "shift[lung]": 0.482,
+    "P(shift>=gap)[lung]": 1.0
+   },
+   {
+    "pair": "brain(walchli) vs PBMC",
+    "gap": 0.187,
+    "shift[brain(walchli)]": "not testable (1 assay)",
+    "P(shift>=gap)[brain(walchli)]": "fail by default",
+    "shift[PBMC]": 0.23,
+    "P(shift>=gap)[PBMC]": 0.906
+   },
+   {
+    "pair": "brain(census mixed) vs lung",
+    "gap": 0.046,
+    "shift[brain(census mixed)]": 0.675,
+    "P(shift>=gap)[brain(census mixed)]": 0.984,
+    "shift[lung]": 0.482,
+    "P(shift>=gap)[lung]": 1.0
+   },
+   {
+    "pair": "brain(census mixed) vs PBMC",
+    "gap": 0.184,
+    "shift[brain(census mixed)]": 0.675,
+    "P(shift>=gap)[brain(census mixed)]": 0.99,
+    "shift[PBMC]": 0.23,
+    "P(shift>=gap)[PBMC]": 0.716
+   },
+   {
+    "pair": "lung vs PBMC",
+    "gap": 0.137,
+    "shift[lung]": 0.482,
+    "P(shift>=gap)[lung]": 1.0,
+    "shift[PBMC]": 0.23,
+    "P(shift>=gap)[PBMC]": 1.0
+   }
+  ]
+ },
+ "B_ratio": {
+  "group_means": {
+   "brain(walchli)": 0.115,
+   "brain(census mixed)": 0.963,
+   "lung": 0.211,
+   "PBMC": -0.509
+  },
+  "within_type_assay_shift": {
+   "brain(walchli)": null,
+   "brain(census mixed)": 1.213,
+   "lung": 1.09,
+   "PBMC": 0.767
+  },
+  "pairs": [
+   {
+    "pair": "brain(walchli) vs lung",
+    "gap": 0.096,
+    "shift[brain(walchli)]": "not testable (1 assay)",
+    "P(shift>=gap)[brain(walchli)]": "fail by default",
+    "shift[lung]": 1.09,
+    "P(shift>=gap)[lung]": 0.998
+   },
+   {
+    "pair": "brain(walchli) vs PBMC",
+    "gap": 0.625,
+    "shift[brain(walchli)]": "not testable (1 assay)",
+    "P(shift>=gap)[brain(walchli)]": "fail by default",
+    "shift[PBMC]": 0.767,
+    "P(shift>=gap)[PBMC]": 0.702
+   },
+   {
+    "pair": "brain(census mixed) vs lung",
+    "gap": 0.752,
+    "shift[brain(census mixed)]": 1.213,
+    "P(shift>=gap)[brain(census mixed)]": 0.97,
+    "shift[lung]": 1.09,
+    "P(shift>=gap)[lung]": 0.788
+   },
+   {
+    "pair": "brain(census mixed) vs PBMC",
+    "gap": 1.473,
+    "shift[brain(census mixed)]": 1.213,
+    "P(shift>=gap)[brain(census mixed)]": 0.09,
+    "shift[PBMC]": 0.767,
+    "P(shift>=gap)[PBMC]": 0.002
+   },
+   {
+    "pair": "lung vs PBMC",
+    "gap": 0.721,
+    "shift[lung]": 1.09,
+    "P(shift>=gap)[lung]": 0.864,
+    "shift[PBMC]": 0.767,
+    "P(shift>=gap)[PBMC]": 0.52
+   }
+  ]
+ },
+ "genecount": {
+  "group_means": {
+   "brain(walchli)": 0.147,
+   "brain(census mixed)": -0.272,
+   "lung": -0.178,
+   "PBMC": -0.258
+  },
+  "within_type_assay_shift": {
+   "brain(walchli)": null,
+   "brain(census mixed)": 2.911,
+   "lung": 1.289,
+   "PBMC": 1.266
+  },
+  "pairs": [
+   {
+    "pair": "brain(walchli) vs lung",
+    "gap": 0.325,
+    "shift[brain(walchli)]": "not testable (1 assay)",
+    "P(shift>=gap)[brain(walchli)]": "fail by default",
+    "shift[lung]": 1.289,
+    "P(shift>=gap)[lung]": 1.0
+   },
+   {
+    "pair": "brain(walchli) vs PBMC",
+    "gap": 0.405,
+    "shift[brain(walchli)]": "not testable (1 assay)",
+    "P(shift>=gap)[brain(walchli)]": "fail by default",
+    "shift[PBMC]": 1.266,
+    "P(shift>=gap)[PBMC]": 1.0
+   },
+   {
+    "pair": "brain(census mixed) vs lung",
+    "gap": 0.094,
+    "shift[brain(census mixed)]": 2.911,
+    "P(shift>=gap)[brain(census mixed)]": 0.878,
+    "shift[lung]": 1.289,
+    "P(shift>=gap)[lung]": 1.0
+   },
+   {
+    "pair": "brain(census mixed) vs PBMC",
+    "gap": 0.014,
+    "shift[brain(census mixed)]": 2.911,
+    "P(shift>=gap)[brain(census mixed)]": 0.908,
+    "shift[PBMC]": 1.266,
+    "P(shift>=gap)[PBMC]": 1.0
+   },
+   {
+    "pair": "lung vs PBMC",
+    "gap": 0.08,
+    "shift[lung]": 1.289,
+    "P(shift>=gap)[lung]": 1.0,
+    "shift[PBMC]": 1.266,
+    "P(shift>=gap)[PBMC]": 1.0
+   }
+  ]
+ },
+ "stress": {
+  "group_means": {
+   "brain(walchli)": 0.552,
+   "brain(census mixed)": -0.072,
+   "lung": 0.035,
+   "PBMC": -0.007
+  },
+  "within_type_assay_shift": {
+   "brain(walchli)": null,
+   "brain(census mixed)": 0.932,
+   "lung": 0.725,
+   "PBMC": 0.821
+  },
+  "pairs": [
+   {
+    "pair": "brain(walchli) vs lung",
+    "gap": 0.518,
+    "shift[brain(walchli)]": "not testable (1 assay)",
+    "P(shift>=gap)[brain(walchli)]": "fail by default",
+    "shift[lung]": 0.725,
+    "P(shift>=gap)[lung]": 0.846
+   },
+   {
+    "pair": "brain(walchli) vs PBMC",
+    "gap": 0.559,
+    "shift[brain(walchli)]": "not testable (1 assay)",
+    "P(shift>=gap)[brain(walchli)]": "fail by default",
+    "shift[PBMC]": 0.821,
+    "P(shift>=gap)[PBMC]": 0.914
+   },
+   {
+    "pair": "brain(census mixed) vs lung",
+    "gap": 0.107,
+    "shift[brain(census mixed)]": 0.932,
+    "P(shift>=gap)[brain(census mixed)]": 0.932,
+    "shift[lung]": 0.725,
+    "P(shift>=gap)[lung]": 0.996
+   },
+   {
+    "pair": "brain(census mixed) vs PBMC",
+    "gap": 0.065,
+    "shift[brain(census mixed)]": 0.932,
+    "P(shift>=gap)[brain(census mixed)]": 0.958,
+    "shift[PBMC]": 0.821,
+    "P(shift>=gap)[PBMC]": 1.0
+   },
+   {
+    "pair": "lung vs PBMC",
+    "gap": 0.041,
+    "shift[lung]": 0.725,
+    "P(shift>=gap)[lung]": 1.0,
+    "shift[PBMC]": 0.821,
+    "P(shift>=gap)[PBMC]": 1.0
+   }
+  ]
+ },
+ "eta2_assay_within_type": {
+  "brain(walchli)": {
+   "B_load": 0.0,
+   "B_ratio": 0.0,
+   "genecount": 0.0,
+   "stress": 0.0
+  },
+  "brain(census mixed)": {
+   "B_load": 0.314,
+   "B_ratio": 0.179,
+   "genecount": 0.515,
+   "stress": 0.34
+  },
+  "lung": {
+   "B_load": 0.145,
+   "B_ratio": 0.053,
+   "genecount": 0.137,
+   "stress": 0.079
+  },
+  "PBMC": {
+   "B_load": 0.15,
+   "B_ratio": 0.055,
+   "genecount": 0.327,
+   "stress": 0.37
+  }
+ }
+}

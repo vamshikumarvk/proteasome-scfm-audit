@@ -1,0 +1,131 @@
+[
+ [
+  "module BTZ PAE1",
+  0.92,
+  0.92,
+  "MATCH"
+ ],
+ [
+  "module BTZ PAE2",
+  1.28,
+  1.28,
+  "MATCH"
+ ],
+ [
+  "module BTZ iPSC_EC1",
+  -0.01,
+  -0.01,
+  "MATCH"
+ ],
+ [
+  "module BTZ iPSC_EC2",
+  1.17,
+  1.17,
+  "MATCH"
+ ],
+ [
+  "module BTZ mean",
+  0.84,
+  0.84,
+  "MATCH"
+ ],
+ [
+  "module CFZ mean",
+  0.95,
+  0.95,
+  "MATCH"
+ ],
+ [
+  "module best comparator mean",
+  0.14,
+  0.14,
+  "MATCH"
+ ],
+ [
+  "HSPA5 BTZ",
+  -0.41,
+  -0.41,
+  "MATCH"
+ ],
+ [
+  "HSPA5 CFZ",
+  0.2,
+  0.2,
+  "MATCH"
+ ],
+ [
+  "HSPA5 chloroquine",
+  -0.53,
+  -0.53,
+  "MATCH"
+ ],
+ [
+  "HSPA5 doxorubicin",
+  -0.72,
+  -0.72,
+  "MATCH"
+ ],
+ [
+  "HMOX1 BTZ",
+  2.69,
+  2.69,
+  "MATCH"
+ ],
+ [
+  "HMOX1 CFZ",
+  3.28,
+  3.28,
+  "MATCH"
+ ],
+ [
+  "HMOX1 aspirin",
+  1.31,
+  1.31,
+  "MATCH"
+ ],
+ [
+  "DDIT3 lines passing (BTZ)",
+  2,
+  2,
+  "MATCH"
+ ],
+ [
+  "CDH5 lines passing (BTZ)",
+  4,
+  4,
+  "MATCH"
+ ],
+ [
+  "TJP1 lines passing (BTZ)",
+  2,
+  2,
+  "MATCH"
+ ],
+ [
+  "CLDN5 up under both (mean>0)",
+  [
+   0.9,
+   -0.03
+  ],
+  "both>0",
+  "MISMATCH"
+ ],
+ [
+  "HSPA5 fails",
+  "generic",
+  "generic",
+  "MATCH"
+ ],
+ [
+  "HMOX1 fails (not 'specific')",
+  "generic",
+  "not specific",
+  "MATCH"
+ ],
+ [
+  "n expressed genes 24h",
+  13184,
+  "13.2-13.8k",
+  "MATCH"
+ ]
+]

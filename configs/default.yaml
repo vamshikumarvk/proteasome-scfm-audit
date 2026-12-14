@@ -1,0 +1,60 @@
+# Single source of truth for a run. Nothing below is hardcoded in the experiment scripts.
+seed: 0
+device: cuda          # falls back to cpu automatically
+
+data:
+  adapter: synthetic  # synthetic | lincs | tahoe | h5ad   <- CHOOSE ONCE DATASET IS CONFIRMED
+  path: null
+  tumor_cell_types: [MM1S]
+  vascular_cell_types: [HUVEC, HMVEC-L]
+  # Probe-training drugs: single-axis canonical stressors only, so the twin drugs stay held out.
+  probe_train_drugs: [tunicamycin, thapsigargin, rotenone, antimycin-a, menadione, MG-132]
+  # PRIMARY contrast: both are present together in single-cell perturbation data.
+  # NOTE: ixazomib is a reversible boronate like bortezomib, so this pair does NOT
+  # reproduce the reversible-vs-irreversible kinetic contrast of the project brief.
+  twin_drugs: [bortezomib, ixazomib]
+  # SECONDARY out-of-distribution check (GSE217898, bulk, n=72): bortezomib vs carfilzomib
+  secondary_twin_drugs: [bortezomib, carfilzomib]
+  controls: [DMSO, untreated]
+  match_on: [cell_type, dose_bin, time_h, plate]
+  n_hvg: 2048
+
+gene_sets:
+  source: builtin_placeholder   # builtin_placeholder | gmt
+  gmt_path: null
+  terms:
+    er_stress: GO:0034976
+    oxidative_stress: GO:0006979
+    proteotoxic_stress: GO:0006986
+  # robust z against the vehicle controls of the same cell_type x plate stratum
+  z_high: 1.5
+  z_low: 0.5
+  mask_label_genes: false       # H1 circularity control: rerun with true
+
+model:
+  backbone: geneformer          # toy | geneformer | scgpt  (Geneformer V2-316M is primary)
+  checkpoint: null              # Geneformer V2-316M; Apache-2.0, runs on a T4 in fp16
+  random_init: false            # random-init control
+  n_input_genes: 2048
+  fp16: true
+  batch_size: 8
+  layers: all                   # or a list, e.g. [4, 8, 12]
+
+probe:
+  pooling: mean                 # mean | cls
+  l2: 1.0
+  epochs: 200
+  lr: 0.01
+  standardize: true
+
+patching:
+  align: gene_matched           # gene_matched | positional | pooled
+  components: [resid, attn_head, mlp]
+  top_k_frac: 0.05
+
+steering:
+  alphas: [0.0, 0.25, 0.5, 1.0, 2.0, 4.0]
+  layer: best_probe_layer
+  controls: [random_direction, orthogonalized]
+
+out_dir: runs/default

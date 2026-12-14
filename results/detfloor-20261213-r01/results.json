@@ -1,0 +1,453 @@
+{
+ "run_id": "detfloor-20261213-r01",
+ "item1_lonp1": {
+  "n_random_sets": 5000,
+  "module_size": 10,
+  "random_set_mean_D_95pct_threshold": 0.2058624575226653,
+  "observed_D_per_line": {
+   "PAE1": 0.09829878968272317,
+   "PAE2": 0.16951991109650438,
+   "iPSC_EC1": -0.9174720203924551,
+   "iPSC_EC2": -0.3917188471451194
+  },
+  "observed_mean_D": -0.2603430416895868,
+  "null_false_pass_rate(delta=0)": 0.0478,
+  "floor_delta80_all4lines_log2": 0.26,
+  "floor_delta80_3lines_no_iPSC_EC1_log2": 0.34,
+  "power_at": {
+   "0.1": [
+    0.2472,
+    0.177
+   ],
+   "0.2": [
+    0.636,
+    0.4382
+   ],
+   "0.3": [
+    0.9208,
+    0.7178
+   ],
+   "0.4": [
+    0.989,
+    0.914
+   ],
+   "0.5": [
+    0.9988,
+    0.977
+   ],
+   "0.76": [
+    1.0,
+    0.999
+   ],
+   "1.0": [
+    1.0,
+    1.0
+   ]
+  },
+  "margin_the_real_module_would_have_needed_uniform_delta": 0.4662054992122521,
+  "note": "delta = extra BTZ-minus-CFZ module log2 difference ABOVE what random gene sets show (which already absorbs CFZ being globally stronger)."
+ },
+ "item2_markers_24h": {
+  "n_expressed": 13184,
+  "ensemble_floor_by_drug": {
+   "Bortezomib_up": {
+    "median_required_margin": 0.5717451398863247,
+    "delta80_required_margin": 0.9496098711041351,
+    "delta80_by_expr_quartile": [
+     1.0042856028819986,
+     1.0162144528664943,
+     0.9249340839211735,
+     0.8424467831731741
+    ]
+   },
+   "Bortezomib_down": {
+    "median_required_margin": 0.4540135079158591,
+    "delta80_required_margin": 0.7602975900431548,
+    "delta80_by_expr_quartile": [
+     0.8726788685212019,
+     0.7562559120234407,
+     0.6897048678887181,
+     0.6964136246806136
+    ]
+   },
+   "Carfilzomib_up": {
+    "median_required_margin": 0.7141460464820786,
+    "delta80_required_margin": 1.2153258375150373,
+    "delta80_by_expr_quartile": [
+     1.2079863397034047,
+     1.3222341459699614,
+     1.213577591714742,
+     1.0955761947906106
+    ]
+   },
+   "Carfilzomib_down": {
+    "median_required_margin": 0.5133520864503291,
+    "delta80_required_margin": 0.9216662050837988,
+    "delta80_by_expr_quartile": [
+     0.9517030251201128,
+     0.9062538109866765,
+     0.8964586365846463,
+     0.9258065772006834
+    ]
+   }
+  },
+  "per_gene": {
+   "DDIT3": {
+    "expr_quartile": 1,
+    "Bortezomib_up_needed": 0.36,
+    "Bortezomib_down_needed": 1.53,
+    "Carfilzomib_up_needed": 0.0,
+    "Carfilzomib_down_needed": 2.25
+   },
+   "HSPA5": {
+    "expr_quartile": 3,
+    "Bortezomib_up_needed": 0.4,
+    "Bortezomib_down_needed": 0.54,
+    "Carfilzomib_up_needed": 0.1,
+    "Carfilzomib_down_needed": 0.87
+   },
+   "EIF2AK3": {
+    "expr_quartile": 1,
+    "Bortezomib_up_needed": 0.92,
+    "Bortezomib_down_needed": 0.38,
+    "Carfilzomib_up_needed": 0.93,
+    "Carfilzomib_down_needed": 0.67
+   },
+   "ERN1": {
+    "expr_quartile": 1,
+    "Bortezomib_up_needed": 0.75,
+    "Bortezomib_down_needed": 0.38,
+    "Carfilzomib_up_needed": 0.25,
+    "Carfilzomib_down_needed": 1.82
+   },
+   "ICAM1": {
+    "expr_quartile": 3,
+    "Bortezomib_up_needed": 0.4,
+    "Bortezomib_down_needed": 0.52,
+    "Carfilzomib_up_needed": 0.37,
+    "Carfilzomib_down_needed": 0.77
+   },
+   "CASP8": {
+    "expr_quartile": 1,
+    "Bortezomib_up_needed": 0.27,
+    "Bortezomib_down_needed": 1.08,
+    "Carfilzomib_up_needed": 0.14,
+    "Carfilzomib_down_needed": 0.83
+   },
+   "RIPK1": {
+    "expr_quartile": 2,
+    "Bortezomib_up_needed": 0.6,
+    "Bortezomib_down_needed": 0.1,
+    "Carfilzomib_up_needed": 0.66,
+    "Carfilzomib_down_needed": 0.0
+   },
+   "RIPK3": {
+    "expr_quartile": 0,
+    "Bortezomib_up_needed": 0.21,
+    "Bortezomib_down_needed": 1.05,
+    "Carfilzomib_up_needed": 0.0,
+    "Carfilzomib_down_needed": 1.95
+   },
+   "MLKL": {
+    "expr_quartile": 2,
+    "Bortezomib_up_needed": 0.27,
+    "Bortezomib_down_needed": 1.19,
+    "Carfilzomib_up_needed": 0.41,
+    "Carfilzomib_down_needed": 0.81
+   },
+   "BCL2": {
+    "expr_quartile": 0,
+    "Bortezomib_up_needed": 1.27,
+    "Bortezomib_down_needed": 0.21,
+    "Carfilzomib_up_needed": 2.04,
+    "Carfilzomib_down_needed": 0.1
+   },
+   "MAP1LC3B": {
+    "expr_quartile": 3,
+    "Bortezomib_up_needed": 0.11,
+    "Bortezomib_down_needed": 0.47,
+    "Carfilzomib_up_needed": 0.48,
+    "Carfilzomib_down_needed": 1.5
+   },
+   "TJP1": {
+    "expr_quartile": 2,
+    "Bortezomib_up_needed": 1.33,
+    "Bortezomib_down_needed": 0.77,
+    "Carfilzomib_up_needed": 1.65,
+    "Carfilzomib_down_needed": 0.59
+   },
+   "CDH5": {
+    "expr_quartile": 3,
+    "Bortezomib_up_needed": 1.49,
+    "Bortezomib_down_needed": 0.0,
+    "Carfilzomib_up_needed": 1.32,
+    "Carfilzomib_down_needed": 0.36
+   },
+   "HMOX1": {
+    "expr_quartile": 3,
+    "Bortezomib_up_needed": 0.44,
+    "Bortezomib_down_needed": 2.73,
+    "Carfilzomib_up_needed": 1.47,
+    "Carfilzomib_down_needed": 4.87
+   },
+   "CLDN5": {
+    "expr_quartile": 3,
+    "Bortezomib_up_needed": 1.81,
+    "Bortezomib_down_needed": 1.43,
+    "Carfilzomib_up_needed": 3.02,
+    "Carfilzomib_down_needed": 1.21
+   },
+   "OCLN": {
+    "expr_quartile": 0,
+    "Bortezomib_up_needed": 0.84,
+    "Bortezomib_down_needed": 0.45,
+    "Carfilzomib_up_needed": 1.38,
+    "Carfilzomib_down_needed": 0.81
+   }
+  },
+  "expr_quartile_cuts_log2cpm": [
+   3.2599976527621606,
+   4.771843626324724,
+   6.042391668074172
+  ],
+  "module_floor_delta80": {
+   "k10_Bortezomib_up": 0.3995754605291603,
+   "k10_Bortezomib_down": 0.23028492073585793,
+   "k10_Carfilzomib_up": 0.5353471816806954,
+   "k10_Carfilzomib_down": 0.2632174440635606,
+   "k34_Bortezomib_up": 0.2744501840191393,
+   "k34_Bortezomib_down": 0.13181256632913074,
+   "k34_Carfilzomib_up": 0.3845585839676616,
+   "k34_Carfilzomib_down": 0.12228294054096124
+  }
+ },
+ "item2_markers_72h_3lines": {
+  "Bortezomib_up": 0.8310050711787722,
+  "Bortezomib_down": 0.9018125673792391,
+  "Carfilzomib_up": 1.3726923449330612,
+  "Carfilzomib_down": 1.1157812344884424
+ },
+ "item3_tier1": {
+  "ranking_design_floor": {
+   "n3_min_p_one_sided": 0.16666666666666666,
+   "n4_min_p": 0.041666666666666664,
+   "note": "with 3 cell types only 6 orderings exist: no effect size, however large, can give p<0.05. Analytic, no data."
+  },
+  "B_load": {
+   "group_mean": {
+    "brain(walchli)": 0.09277005874755556,
+    "brain(census mixed)": 0.08940990817893567,
+    "lung": 0.04294031641387299,
+    "PBMC": -0.09422564196021443
+   },
+   "unit_bootstrap_se_of_mean": {
+    "brain(walchli)": 0.040030942524560874,
+    "brain(census mixed)": 0.12316727918756112,
+    "lung": 0.026147815176342407,
+    "PBMC": 0.005516801471306192
+   },
+   "within_type_assay_shift_point": {
+    "brain(walchli)": NaN,
+    "brain(census mixed)": 0.6750434178778377,
+    "lung": 0.4815049692184774,
+    "PBMC": 0.2300134000546572
+   },
+   "shift_q95_boot": {
+    "brain(walchli)": null,
+    "brain(census mixed)": 0.9029953037933617,
+    "lung": 0.5508474877267979,
+    "PBMC": 0.2876280811299762
+   },
+   "pairs": {
+    "brain(walchli) vs lung": {
+     "order_mde_sampling_only": 0.11886576002873366,
+     "protocol_control_floor": "not computable (one assay: shift untestable, control fails by default)"
+    },
+    "brain(walchli) vs PBMC": {
+     "order_mde_sampling_only": 0.10045751768949346,
+     "protocol_control_floor": "not computable (one assay: shift untestable, control fails by default)"
+    },
+    "brain(census mixed) vs lung": {
+     "observed_gap": 0.04646959176506268,
+     "order_mde_sampling_only": 0.31301777650763324,
+     "protocol_threshold_q95_max_shift": 0.9029953037933617,
+     "protocol_control_floor_delta80": 0.99
+    },
+    "brain(census mixed) vs PBMC": {
+     "observed_gap": 0.18363555013915012,
+     "order_mde_sampling_only": 0.306500852140592,
+     "protocol_threshold_q95_max_shift": 0.9029953037933617,
+     "protocol_control_floor_delta80": 0.85
+    },
+    "lung vs PBMC": {
+     "observed_gap": 0.13716595837408743,
+     "order_mde_sampling_only": 0.06643452261112781,
+     "protocol_threshold_q95_max_shift": 0.5508474877267979,
+     "protocol_control_floor_delta80": 0.44
+    }
+   }
+  },
+  "B_ratio": {
+   "group_mean": {
+    "brain(walchli)": 0.11523935070177778,
+    "brain(census mixed)": 0.9633434750587584,
+    "lung": 0.2113347549596433,
+    "PBMC": -0.5093173883133514
+   },
+   "unit_bootstrap_se_of_mean": {
+    "brain(walchli)": 0.039533037016106984,
+    "brain(census mixed)": 0.24430016112321917,
+    "lung": 0.050748226395268436,
+    "PBMC": 0.012170136834032794
+   },
+   "within_type_assay_shift_point": {
+    "brain(walchli)": NaN,
+    "brain(census mixed)": 1.2129049273927823,
+    "lung": 1.090388380631951,
+    "PBMC": 0.7674563238426078
+   },
+   "shift_q95_boot": {
+    "brain(walchli)": null,
+    "brain(census mixed)": 1.6839389796597604,
+    "lung": 1.251219706239237,
+    "PBMC": 0.9187657442235848
+   },
+   "pairs": {
+    "brain(walchli) vs lung": {
+     "order_mde_sampling_only": 0.15992234338345673,
+     "protocol_control_floor": "not computable (one assay: shift untestable, control fails by default)"
+    },
+    "brain(walchli) vs PBMC": {
+     "order_mde_sampling_only": 0.10283068614349389,
+     "protocol_control_floor": "not computable (one assay: shift untestable, control fails by default)"
+    },
+    "brain(census mixed) vs lung": {
+     "observed_gap": 0.7520087200991151,
+     "order_mde_sampling_only": 0.6202953659493932,
+     "protocol_threshold_q95_max_shift": 1.6839389796597604,
+     "protocol_control_floor_delta80": 1.16
+    },
+    "brain(census mixed) vs PBMC": {
+     "observed_gap": 1.4726608633721097,
+     "order_mde_sampling_only": 0.6080833290904932,
+     "protocol_threshold_q95_max_shift": 1.6839389796597604,
+     "protocol_control_floor_delta80": 0.43
+    },
+    "lung vs PBMC": {
+     "observed_gap": 0.7206521432729946,
+     "order_mde_sampling_only": 0.12973716171636843,
+     "protocol_threshold_q95_max_shift": 1.251219706239237,
+     "protocol_control_floor_delta80": 0.58
+    }
+   }
+  },
+  "genecount": {
+   "group_mean": {
+    "brain(walchli)": 0.14746105747787533,
+    "brain(census mixed)": -0.27236890502491073,
+    "lung": -0.1779809172152586,
+    "PBMC": -0.25792238003800644
+   },
+   "unit_bootstrap_se_of_mean": {
+    "brain(walchli)": 0.1264232732048933,
+    "brain(census mixed)": 0.2972608958255981,
+    "lung": 0.09883542714046156,
+    "PBMC": 0.01603638144126909
+   },
+   "within_type_assay_shift_point": {
+    "brain(walchli)": NaN,
+    "brain(census mixed)": 2.9108108926949177,
+    "lung": 1.2888726817954996,
+    "PBMC": 1.2655300882893843
+   },
+   "shift_q95_boot": {
+    "brain(walchli)": null,
+    "brain(census mixed)": 2.952642040658394,
+    "lung": 1.6270015147332952,
+    "PBMC": 1.434694659910822
+   },
+   "pairs": {
+    "brain(walchli) vs lung": {
+     "order_mde_sampling_only": 0.39893356924067924,
+     "protocol_control_floor": "not computable (one assay: shift untestable, control fails by default)"
+    },
+    "brain(walchli) vs PBMC": {
+     "order_mde_sampling_only": 0.3168066318498488,
+     "protocol_control_floor": "not computable (one assay: shift untestable, control fails by default)"
+    },
+    "brain(census mixed) vs lung": {
+     "observed_gap": 0.09438798780965213,
+     "order_mde_sampling_only": 0.7787669560073813,
+     "protocol_threshold_q95_max_shift": 2.952642040658394,
+     "protocol_control_floor_delta80": null
+    },
+    "brain(census mixed) vs PBMC": {
+     "observed_gap": 0.014446524986904297,
+     "order_mde_sampling_only": 0.7400651465147785,
+     "protocol_threshold_q95_max_shift": 2.952642040658394,
+     "protocol_control_floor_delta80": null
+    },
+    "lung vs PBMC": {
+     "observed_gap": 0.07994146282274783,
+     "order_mde_sampling_only": 0.24891809383693092,
+     "protocol_threshold_q95_max_shift": 1.6270015147332952,
+     "protocol_control_floor_delta80": null
+    }
+   }
+  },
+  "stress": {
+   "group_mean": {
+    "brain(walchli)": 0.5524391211457556,
+    "brain(census mixed)": -0.07208471219878049,
+    "lung": 0.03455854957187334,
+    "PBMC": -0.006738829551582215
+   },
+   "unit_bootstrap_se_of_mean": {
+    "brain(walchli)": 0.09803791633063047,
+    "brain(census mixed)": 0.11776157898569162,
+    "lung": 0.048161381288650405,
+    "PBMC": 0.009816641680082325
+   },
+   "within_type_assay_shift_point": {
+    "brain(walchli)": NaN,
+    "brain(census mixed)": 0.9318051912126744,
+    "lung": 0.7246486354819842,
+    "PBMC": 0.821383907051018
+   },
+   "shift_q95_boot": {
+    "brain(walchli)": null,
+    "brain(census mixed)": 1.051970445146048,
+    "lung": 0.9372174781664521,
+    "PBMC": 0.9029986483727893
+   },
+   "pairs": {
+    "brain(walchli) vs lung": {
+     "order_mde_sampling_only": 0.2715430350543356,
+     "protocol_control_floor": "not computable (one assay: shift untestable, control fails by default)"
+    },
+    "brain(walchli) vs PBMC": {
+     "order_mde_sampling_only": 0.24494102063819428,
+     "protocol_control_floor": "not computable (one assay: shift untestable, control fails by default)"
+    },
+    "brain(census mixed) vs lung": {
+     "observed_gap": 0.10664326177065384,
+     "order_mde_sampling_only": 0.3162921702687382,
+     "protocol_threshold_q95_max_shift": 1.051970445146048,
+     "protocol_control_floor_delta80": 1.27
+    },
+    "brain(census mixed) vs PBMC": {
+     "observed_gap": 0.06534588264719828,
+     "order_mde_sampling_only": 0.2937706940422558,
+     "protocol_threshold_q95_max_shift": 1.051970445146048,
+     "protocol_control_floor_delta80": 1.23
+    },
+    "lung vs PBMC": {
+     "observed_gap": 0.04129737912345555,
+     "order_mde_sampling_only": 0.12219101211131009,
+     "protocol_threshold_q95_max_shift": 0.9372174781664521,
+     "protocol_control_floor_delta80": 0.94
+    }
+   }
+  }
+ }
+}

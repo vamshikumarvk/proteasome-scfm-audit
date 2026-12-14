@@ -1,0 +1,162 @@
+{
+ "script_id": "lonp1-uprmt-20261213-r01",
+ "primary_24h": {
+  "time": "24",
+  "lines": [
+   "PAE1",
+   "PAE2",
+   "iPSC_EC1",
+   "iPSC_EC2"
+  ],
+  "module_used": [
+   "HSPD1",
+   "HSPE1",
+   "HSPA9",
+   "CLPP",
+   "LONP1",
+   "YME1L1",
+   "SPG7",
+   "HTRA2",
+   "ATF5",
+   "TRAP1"
+  ],
+  "module_not_expressed": [],
+  "D_per_line": {
+   "PAE1": 0.09829878968272321,
+   "PAE2": 0.1695199110965044,
+   "iPSC_EC1": -0.9174720203924551,
+   "iPSC_EC2": -0.3917188471451195
+  },
+  "D_per_line_leaveLONP1out": {
+   "PAE1": 0.0904323868006229,
+   "PAE2": 0.1736092538714032,
+   "iPSC_EC1": -0.8790931052305521,
+   "iPSC_EC2": -0.3749410120450103
+  },
+  "n_lines_D_positive": 2,
+  "mean_D": -0.2603430416895868,
+  "random_set_percentile_of_mean_D": 0.002,
+  "random_set_mean_D_quantiles": {
+   "0.05": -0.1111686408044107,
+   "0.5": 0.04230032107104751,
+   "0.95": 0.20320957553244934
+  },
+  "severity_slope": 0.3334177756686809,
+  "severity_only_predicted_meanD": -0.03225108783986338,
+  "observed_minus_severity_pred": -0.2280919538497234,
+  "severity_BTZ": {
+   "PAE1": 0.49205035958906274,
+   "PAE2": 0.8898177091244752,
+   "iPSC_EC1": 0.23825875038834335,
+   "iPSC_EC2": 0.6945437973257617
+  },
+  "severity_CFZ": {
+   "PAE1": 0.5763535986776634,
+   "PAE2": 0.6691340187565341,
+   "iPSC_EC1": 0.6482613530537591,
+   "iPSC_EC2": 0.8078366839898645
+  },
+  "comparator_severity_range": [
+   0.2370894081411163,
+   0.9321540819431129
+  ],
+  "PI_above_comparator_range": {
+   "PAE1": [
+    false,
+    false
+   ],
+   "PAE2": [
+    false,
+    false
+   ],
+   "iPSC_EC1": [
+    false,
+    false
+   ],
+   "iPSC_EC2": [
+    false,
+    false
+   ]
+  },
+  "pass_a": false,
+  "pass_b": false,
+  "pass_c": false,
+  "check_d": false,
+  "VERDICT": "NULL"
+ },
+ "secondary_72h_minusPAE1": {
+  "time": "72",
+  "lines": [
+   "PAE2",
+   "iPSC_EC1",
+   "iPSC_EC2"
+  ],
+  "module_used": [
+   "HSPD1",
+   "HSPE1",
+   "HSPA9",
+   "CLPP",
+   "LONP1",
+   "YME1L1",
+   "SPG7",
+   "HTRA2",
+   "ATF5",
+   "TRAP1"
+  ],
+  "module_not_expressed": [],
+  "D_per_line": {
+   "PAE2": -0.25666047815030585,
+   "iPSC_EC1": -0.3447100485916692,
+   "iPSC_EC2": 0.15978802917043905
+  },
+  "D_per_line_leaveLONP1out": {
+   "PAE2": -0.20784760326390084,
+   "iPSC_EC1": -0.3191000484355143,
+   "iPSC_EC2": 0.1500762686060564
+  },
+  "n_lines_D_positive": 1,
+  "mean_D": -0.14719416585717868,
+  "random_set_percentile_of_mean_D": 0.007,
+  "random_set_mean_D_quantiles": {
+   "0.05": -0.04949392340649492,
+   "0.5": 0.13594255086020776,
+   "0.95": 0.351375934961049
+  },
+  "severity_slope": 0.225886069778313,
+  "severity_only_predicted_meanD": -0.050307142742105716,
+  "observed_minus_severity_pred": -0.09688702311507297,
+  "severity_BTZ": {
+   "PAE2": 0.41057522816469155,
+   "iPSC_EC1": 0.20453781555811448,
+   "iPSC_EC2": 0.511558118965704
+  },
+  "severity_CFZ": {
+   "PAE2": 0.6831793850797547,
+   "iPSC_EC1": 0.6161852507010226,
+   "iPSC_EC2": 0.4954372725284478
+  },
+  "comparator_severity_range": [
+   0.19930661250772277,
+   0.5951092093165077
+  ],
+  "PI_above_comparator_range": {
+   "PAE2": [
+    false,
+    true
+   ],
+   "iPSC_EC1": [
+    false,
+    true
+   ],
+   "iPSC_EC2": [
+    false,
+    false
+   ]
+  },
+  "pass_a": false,
+  "pass_b": false,
+  "pass_c": false,
+  "check_d": false,
+  "VERDICT": "NULL"
+ }
+}

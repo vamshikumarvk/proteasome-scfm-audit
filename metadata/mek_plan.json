@@ -1,0 +1,86 @@
+{
+ "samples": [
+  "smp_1518",
+  "smp_1529",
+  "smp_1614",
+  "smp_1625",
+  "smp_1710",
+  "smp_1721",
+  "smp_2427",
+  "smp_2447",
+  "smp_2523",
+  "smp_2543",
+  "smp_2619",
+  "smp_2639"
+ ],
+ "plates": [
+  "plate1",
+  "plate10",
+  "plate11",
+  "plate12",
+  "plate2",
+  "plate3"
+ ],
+ "rows": [
+  {
+   "plate": "plate1",
+   "drug": "Binimetinib",
+   "sample": "smp_1518"
+  },
+  {
+   "plate": "plate2",
+   "drug": "Binimetinib",
+   "sample": "smp_1614"
+  },
+  {
+   "plate": "plate3",
+   "drug": "Binimetinib",
+   "sample": "smp_1710"
+  },
+  {
+   "plate": "plate10",
+   "drug": "Binimetinib",
+   "sample": "smp_2447"
+  },
+  {
+   "plate": "plate11",
+   "drug": "Binimetinib",
+   "sample": "smp_2543"
+  },
+  {
+   "plate": "plate12",
+   "drug": "Binimetinib",
+   "sample": "smp_2639"
+  },
+  {
+   "plate": "plate1",
+   "drug": "Trametinib",
+   "sample": "smp_1529"
+  },
+  {
+   "plate": "plate2",
+   "drug": "Trametinib",
+   "sample": "smp_1625"
+  },
+  {
+   "plate": "plate3",
+   "drug": "Trametinib",
+   "sample": "smp_1721"
+  },
+  {
+   "plate": "plate10",
+   "drug": "Trametinib",
+   "sample": "smp_2427"
+  },
+  {
+   "plate": "plate11",
+   "drug": "Trametinib",
+   "sample": "smp_2523"
+  },
+  {
+   "plate": "plate12",
+   "drug": "Trametinib",
+   "sample": "smp_2619"
+  }
+ ]
+}
