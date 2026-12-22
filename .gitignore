@@ -8,7 +8,7 @@ __pycache__/
 *.zip
 *.pdf
 *.docx
-data/
-emb/
+/data/
+/emb/
 venv/
 .venv/

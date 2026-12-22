@@ -373,11 +373,12 @@ an ML-side gloss.
 
 60. **`[authors not recorded]`.** Cross-proteasome-inhibitor consensus signature from iLINCS/CMap.
     *Scientific Reports*, 2024. PMC11322189; <https://www.nature.com/articles/s41598-024-69465-6>.
-    → **Supplies the label.** A 12-gene cross-PI program invariant across drug, time, concentration and
-    cell line (up: BAG3, CXCL2, DDIT4, DNAJB1, GADD45A, HMOX1, KCTD5, MYC; down: IGFBP3, HMGA2, HOXA10,
+    → **Supplies the label.** A 12-gene cross-PI set recurrently dysregulated across bortezomib (iLINCS), MG-132 and
+    MLN-2238 = ixazomib (CMap), despite differences between the two datasets in drugs, time, concentration
+    and cell lines; the paper does not claim invariance. Ixazomib is part of its derivation (up: BAG3, CXCL2, DDIT4, DNAJB1, GADD45A, HMOX1, KCTD5, MYC; down: IGFBP3, HMGA2, HOXA10,
     RRS1) plus an 11-gene bortezomib-only set. In ML terms: a fixed-weight linear probe whose weights
-    were fitted by someone else on different data, which is why it can serve as a label at all. It also
-    states the consensus is **convergence**, so our divergence contradicts a stated consensus.
+    were fitted by someone else on different data, which is why it can serve as a label at all. The paper reports the 12 genes as recurrently
+    dysregulated across the three inhibitors; it does not test whether the inhibitors differ.
 
 61. **`[authors not recorded]`.** *Spotlight on ixazomib* `[title partial]`. PMC4714737.
     → The pharmacology that reframes the contrast: bortezomib β5 IC50 2.4 nM, dissociation t½ ~110 min,

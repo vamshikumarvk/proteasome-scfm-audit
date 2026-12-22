@@ -1,4 +1,4 @@
-# proteasome-scfm-audit
+# Proteasome-scfm-audit
 
 Can a single-cell foundation model (Geneformer V2-316M) tell *drug mechanism* from generic *cell distress*, tested on Tahoe-100M (50 cancer lines; same-target drug pairs at matched severity) and endothelial GSE217898? A mechanistic reliability audit, not a safety claim; see [`AUDIT_LOG.md`](AUDIT_LOG.md) for the full record (run ids, retractions, known issues).
 
