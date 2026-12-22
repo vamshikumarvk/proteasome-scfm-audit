@@ -29,7 +29,7 @@ Layer 17 fixed before results; raw space; 1,000 cell-line bootstraps. Point esti
 | Same architecture, random-init | **-0.017** | -0.040 to +0.008 |
 | PCA-50 of the expression | **+0.455** | 0.414 to 0.496 |
 
-Mechanism structure needs the pretrained weights, but a 50-dimensional PCA of the expression does as well or better. The "same" side is only two pairs, one of them the near-null binimetinib/trametinib pair.
+Mechanism structure appears to need the pretrained weights (directional only at the well level, see below), but a 50-dimensional PCA of the expression does as well or better. The "same" side is only two pairs, one of them the near-null binimetinib/trametinib pair.
 
 - **Well as unit:** permutation p = 0.0062 trained, 0.0004 PCA-50, 0.109 random-init. PCA over trained is detectable (-0.218 vs floor 0.185); trained over random (+0.220) is below its floor (0.295), so "from pretraining" is directional only.
 - **DMSO-vs-DMSO leakage:** AUROC 0.746 trained, 0.671 PCA-50, so pairwise separability cannot be read as drug-specific.
