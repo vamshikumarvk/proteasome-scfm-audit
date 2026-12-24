@@ -1,13 +1,13 @@
 # Proteasome-scfm-audit
 
-Can a single-cell foundation model (Geneformer V2-316M) tell *drug mechanism* from generic *cell distress*, tested on Tahoe-100M (50 cancer lines; same-target drug pairs at matched nominal dose or plate, with activity filtering) and endothelial GSE217898? A mechanistic reliability audit, not a safety claim. **Exploratory research · Not peer-reviewed.** Well-level inference is under reanalysis (see [`AUDIT_LOG.md`](AUDIT_LOG.md#reanalysis-status)); see see [`AUDIT_LOG.md`](AUDIT_LOG.md) for the full record (run ids, retractions, known issues).
+Can a single-cell foundation model (Geneformer V2-316M) tell *drug mechanism* from generic *cell distress*, tested on Tahoe-100M (50 cancer lines; same-target drug pairs at matched nominal dose or plate, with activity filtering) and endothelial GSE217898? A mechanistic reliability audit, not a safety claim. **Exploratory research · Not peer-reviewed.** Earlier well-level significance claims are **withdrawn** (see [`AUDIT_LOG.md`](AUDIT_LOG.md#reanalysis-status)); see [`AUDIT_LOG.md`](AUDIT_LOG.md) for the full record (run ids, retractions, known issues).
 
 ![Summary: (A) Geneformer vs PCA-50 vs random-init; (B) DMSO leakage AUROC; (C) proteasome module heatmap; (D) CDH5 across endothelial lines](figures/summary.png)
 
 *Panel D is descriptive only: CDH5 also falls under carfilzomib and most comparator drugs, and the two drugs' doses differ 12.5x.*
 
 ## Key Findings
-- **Endothelium:** the 34-subunit proteasome module rises under bortezomib (BTZ) and carfilzomib (CFZ), beyond six comparator drugs.
+- **Endothelium:** the 34-subunit proteasome module rises under bortezomib (BTZ, 3 of 4 lines; `iPSC_EC1` did not respond) and carfilzomib (CFZ, 4 of 4), beyond six comparator drugs. n = 1 per condition.
 - **Model:** PCA-50 achieved a higher residual mechanism gap than Geneformer V2-316M on this benchmark.
 - **Leakage:** two empty (DMSO) wells are already separable (AUROC 0.746).
 
@@ -33,13 +33,14 @@ Layer 17 fixed before results; raw space; 1,000 cell-line bootstraps. Point esti
 | Same architecture, random-init | **-0.017** | -0.040 to +0.008 |
 | PCA-50 of the expression | **+0.455** | 0.414 to 0.496 |
 
-Random-init shows no mechanism structure at this layer, and PCA-50 of the expression achieved a higher residual mechanism gap than the trained model on this benchmark. The "same" side is only two pairs, one of them the near-null binimetinib/trametinib pair.
+Random-init shows no mechanism structure in the row-level gap at this layer (this does not show that pretraining is necessary), and PCA-50 of the expression achieved a higher residual mechanism gap than the trained model on this benchmark. The "same" side is only two drug pairs, and the binimetinib/trametinib pair, flagged in the code as a weak (cytostatic) case, supplies 274 of the 408 same-class rows (`results/audit-repro-20261224-r02/results.json`, `inputs.units`).
 
-- **Well-level inference:** well-level significance tests and detection-floor comparisons are withdrawn from the headline pending reanalysis (shared wells, see [`AUDIT_LOG.md`](AUDIT_LOG.md#reanalysis-status)). Cell-line bootstrap intervals above are the only intervals reported here.
+- **Well-level inference: withdrawn.** The earlier well-level p-values (0.0062, 0.0004, 0.109) and detection floors were invalid (shared wells) and must not be quoted. The corrected drug-level test (`audit-repro-20261224-r02`, five drugs, 15 label assignments) gives p = 0.0667 for both trained Geneformer and PCA-50 (0.1333 random-init), which is the smallest value the design can produce; no well-level significance is claimed. Plate and dose are confounded and drugs may not be exchangeable ([`AUDIT_LOG.md`](AUDIT_LOG.md#reanalysis-status)). Cell-line bootstrap intervals above vary cell lines only, not wells or drugs.
 - **DMSO-vs-DMSO leakage:** AUROC 0.746 trained, 0.671 PCA-50, so pairwise separability cannot be read as drug-specific.
-- **Independent vehicles:** gap +0.243 trained, +0.011 random-init, +0.300 PCA-50.
+- **Independent vehicles** (metric `mech_gap`, no distress-axis removal, so not comparable with `gap_resid` above): +0.243 trained, +0.011 random-init, +0.300 PCA-50.
 
 ## Limitations
+- Five drugs in the Geneformer audit; well-level labels cannot be permuted into a test that reaches p < 0.05. Plain ixazomib is excluded as inert; counting it as a proteasome inhibitor roughly halves the trained and PCA-50 residual gaps (+0.159 and +0.243) while random-init stays near zero (-0.057), and keeps the order PCA-50 > trained > random-init (`results/audit-repro-20261224-r03-ixazomib-included/`).
 - Single 24 h endpoint in Tahoe-100M (GSE217898: 24 h and 72 h); no early time course.
 - Well is the unit: one drug and dose per well, lines pooled, no replicate wells; plate and dose are collinear.
 - The distress axis is not out-of-sample, and no intervention was run: the evidence is observational.

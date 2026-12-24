@@ -8,10 +8,11 @@ what trained-minus-PCA difference in the same-vs-cross-mechanism cosine gap woul
      project's own. Activity filter = the saved activity_and_escapers.csv (lenient 'keep' filter, plain ixazomib excluded).
   2. Per pair of wells (pair, well): average the distress-axis-residualised deltas over cell lines on each side, take the cosine.
   3. d_i = cos_trained_i - cos_PCA_i per well pair. T = mean_same(d) - mean_cross(d)  (= trained gap_resid minus PCA gap_resid).
-  4. Null: permute same/cross labels over the well pairs (20,000). Two-sided 95% threshold on |T|.
-  5. Injection: add delta to d of the same-mech well pairs, power(delta) = P(|T+delta-shift| > threshold) over permutations;
-     report delta80. Also a well-BOOTSTRAP SE of T (resample wells, keep pairs whose both wells were drawn).
-CAVEATS stated up front: pairs share wells, so the pair-level permutation is anti-conservative; the well bootstrap is the check.
+  4. (r02) NO permutation null and NO detection floor: the pair-level permutation was invalid (shared wells) and the drug-level design
+     has 15 assignments (min one-sided p = 1/15), so no floor exists. See audit_repro r02 block B2 for the drug-label ranks.
+  5. Report the observed T with a well-BOOTSTRAP interval (resample physical wells drug@plate, pair weight = product of multiplicities).
+     The bootstrap holds drug identities, control wells, PCA, activity labels and the distress axis fixed.
+CAVEATS stated up front: pairs share wells; the bootstrap addresses well sampling only and is conditional on the five drugs.
 Raw (not whitened) space, headline layer 17 fixed in advance. Observed T is reported beside the floor.
 """
 import os, sys, json, time, warnings
@@ -68,15 +69,13 @@ if SYNTH:
                             "pca50": rng.normal(size=(n, 50)).astype(np.float32),
                             "random": rng.normal(size=(n, 64)).astype(np.float32)}
 else:
-    from sklearn.decomposition import PCA, TruncatedSVD
     tok, tr_rec, rd_rec, layers = G.check_recipes(Path(DATA), Path(EMB))
     X = G.expression_matrix(Path(DATA), tok.extra["specials"], len(cells))
     det = np.asarray((X > 0).mean(0)).ravel() >= 0.05
     Xg = X[:, det].tocsr()
-    try:
-        pca = PCA(50, svd_solver="arpack", random_state=G.SEED).fit_transform(Xg)
-    except (TypeError, ValueError):
-        pca = TruncatedSVD(50, random_state=G.SEED).fit_transform(Xg)
+    sys.path.insert(0, str(Path(__file__).resolve().parent)) if "__file__" in globals() else None
+    from pcautil_20261224 import centered_pca
+    pca, _pca_note = centered_pca(Xg, 50, G.SEED)   # centred PCA-50 only; no uncentred fallback exists
     li = layers.index(LAYER)
     trained = G.load_run(Path(EMB) / "trained", len(cells), tr_rec.fingerprint, layers)[:, li].astype(np.float32)
     random_ = G.load_run(Path(EMB) / "random", len(cells), rd_rec.fingerprint, layers)[:, li].astype(np.float32)
@@ -104,25 +103,21 @@ same = base.is_same.values
 res = {"run_id": RUN, "layer": LAYER, "n_well_pairs": len(base), "n_same": int(same.sum()), "n_cross": int((~same).sum()),
        "observed_gap_resid_well_level": {k: gap(base[f"cos_{k}"].values, same) for k in ("trained", "pca50", "random")}}
 
-# ---- floor for T = gap_trained - gap_pca ----
-def floor_for(a, b, name, NP=20000):
+# ---- observed contrast + shared-well bootstrap (NO detection floor) ----
+# The pair-level label permutation (and the threshold / delta80 / p derived from it) is invalid: well pairs share physical wells, and a
+# drug-level relabelling of this design has only 15 distinct assignments, so a one-sided 5% test cannot reach significance and no
+# effect size can give 80% power. Those fields are intentionally not computed. See AUDIT_LOG.md#reanalysis-status.
+def floor_for(a, b, name):
     d = base[f"cos_{a}"].values - base[f"cos_{b}"].values
     T_obs = gap(d, same)
-    ns = int(same.sum())
-    perm_T = np.empty(NP)
-    for i in range(NP):
-        p = rng.permutation(len(d)); perm_T[i] = d[p[:ns]].mean() - d[p[ns:]].mean()
-    thr = float(np.percentile(np.abs(perm_T - perm_T.mean()), 95))
-    grid = np.round(np.arange(0, 1.0001, 0.005), 3)
-    pw = [float((np.abs(perm_T + dl - perm_T.mean()) > thr).mean()) for dl in grid]
-    ok = [g for g, p in zip(grid, pw) if p >= 0.8]
     # shared-well bootstrap of T: resample PHYSICAL wells (drug@plate); a pair needs both of its wells (weight = product of multiplicities)
     wb_ = WS.shared_well_bootstrap(d, same, base.well_a.values, base.well_b.values, n_boot=2000, seed=20261224)
-    wb = None
-    return {"contrast": name, "T_observed": T_obs, "perm_p_two_sided": float((np.abs(perm_T - perm_T.mean()) >= abs(T_obs - perm_T.mean())).mean()),
-            "perm_threshold_abs95": thr, "perm_sd": float(perm_T.std()), "delta80_floor": float(ok[0]) if ok else None,
-            "shared_well_bootstrap": wb_,
-            "pair_permutation_status": "SUPERSEDED: pair-level label permutation treats well pairs sharing physical wells as exchangeable; use drug-level permutation (audit_repro r02 block B2) and the shared-well bootstrap"}
+    return {"contrast": name, "T_observed": T_obs, "shared_well_bootstrap": wb_,
+            "detection_floor": "NOT COMPUTED: the pair-level permutation null is invalid and the 15-assignment drug-level design cannot reach p < 0.05 or 80% power",
+            "bootstrap_scope": "resamples physical wells only; drug identities, control wells, PCA, activity labels and the distress axis are held fixed"}
 res["floors"] = [floor_for("trained", "pca50", "trained minus PCA-50"), floor_for("trained", "random", "trained minus random-init")]
-json.dump(res, open(f"{OUT}/results.json", "w"), indent=1, default=float)
+import provenance_20261224 as PV      # staged next to gf_analysis in CODE (on sys.path)
+res["provenance"] = PV.collect(globals().get("__file__"))
+PV.assert_no_local_paths(json.dumps(res, default=float), "detfloor results")
+with open(f"{OUT}/results.json", "w") as _f: json.dump(res, _f, indent=1, default=float)
 print(json.dumps(res, indent=1, default=float)); print("OUT", OUT)

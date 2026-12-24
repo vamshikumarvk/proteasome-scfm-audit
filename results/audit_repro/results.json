@@ -3,7 +3,7 @@
  "created_utc": "2026-12-14T00:19:19Z",
  "inputs": {
   "cells": {
-   "path": "/tmp/ab/data/cells.parquet",
+   "path": "<local path removed>/cells.parquet",
    "bytes": 1399516,
    "n": 83969
   },

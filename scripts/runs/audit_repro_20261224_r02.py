@@ -26,15 +26,21 @@ import numpy as np, pandas as pd, scipy.sparse as sp
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent)) if "__file__" in globals() else None
 import wellstats_20261224_r01 as WS
+import embcheck_20261224 as EC
+import pcautil_20261224 as PU
+import runguard_20261224 as RG
+import provenance_20261224 as PV
 warnings.filterwarnings("ignore")
 
-RUN = "audit-repro-20261224-r02"
+INCLUDE_INERT = os.environ.get("AUDIT_REPRO_INCLUDE_INERT") == "1"   # sensitivity: treat plain ixazomib as an ordinary proteasome-inhibitor arm
+ONLY_STATS = os.environ.get("AUDIT_REPRO_ONLY_AB") == "1"            # stop after blocks A/B/B2 (skips leakage, vehicle and step28 blocks)
+RUN = RG.run_id("audit-repro-20261224-r02", INCLUDE_INERT, ONLY_STATS)   # distinct id and default folder per mode
 BASE = Path(os.environ.get("AUDIT_REPRO_BASE", r"colab_upload\toxprobe_gf"))
 ACT = Path(os.environ.get("AUDIT_REPRO_ACT", str(BASE / "results_boot1000" / "activity_and_escapers.csv")))
 SCORES = Path(os.environ.get("AUDIT_REPRO_SCORES", r"tahoe_data\scores_cap20.npz"))
 AUDIT = Path(os.environ.get("AUDIT_REPRO_AUDIT", r"tahoe_data\pair_audit.json"))
 SAVED = Path(os.environ.get("AUDIT_REPRO_SAVED", str(BASE / "results_boot1000" / "results.json")))   # headline run, for comparison only
-OUT = Path(os.environ.get("AUDIT_REPRO_OUT", r"results\audit_repro_20261224_r02"))
+OUT = Path(os.environ.get("AUDIT_REPRO_OUT", str(Path("results") / RUN)))
 FLAT_T = os.environ.get("AUDIT_REPRO_L17_TRAINED"); FLAT_R = os.environ.get("AUDIT_REPRO_L17_RANDOM")
 N_PERM = int(os.environ.get("AUDIT_REPRO_NPERM", "20000"))
 LAYER, VEH, INERT, SEED = 17, "DMSO_TF", "Ixazomib", 0
@@ -43,33 +49,76 @@ PAIRS = [("Bortezomib", "Ixazomib citrate", "dose", "same_mech"), ("Binimetinib"
          ("Bortezomib", "Trametinib", "plate", "cross_mech"), ("Ixazomib citrate", "Binimetinib", "plate", "cross_mech"),
          ("Ixazomib citrate", "Trametinib", "plate", "cross_mech"), ("Pimitespib", "Binimetinib", "plate", "cross_mech"),
          ("Pimitespib", "Trametinib", "plate", "cross_mech"), ("Bortezomib", INERT, "plate", "descriptive_inert")]
-OUT.mkdir(parents=True, exist_ok=True)
-R = {"run_id": RUN, "created_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "inputs": {}, "status": {}}
+if INCLUDE_INERT:
+    # SENSITIVITY DESIGN (not the headline): plain ixazomib is treated as an ordinary proteasome-inhibitor arm. It enters the distress axis, is paired
+    # same-mechanism with bortezomib and ixazomib citrate, and cross-mechanism with the MEK and HSP90 drugs (six drugs, classes 3/2/1).
+    PAIRS = [x for x in PAIRS if x[3] != "descriptive_inert"] + [
+        ("Bortezomib", INERT, "plate", "same_mech"), ("Ixazomib citrate", INERT, "dose", "same_mech"),
+        (INERT, "Binimetinib", "plate", "cross_mech"), (INERT, "Trametinib", "plate", "cross_mech"), (INERT, "Pimitespib", "plate", "cross_mech")]
+OUT = RG.prepare_out(OUT, overwrite=os.environ.get("AUDIT_REPRO_OVERWRITE") == "1")   # refuses a folder that already holds results
+R = {"run_id": RUN, "mode": {"include_plain_ixazomib": INCLUDE_INERT, "only_ab": ONLY_STATS}, "created_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "inputs": {}, "status": {}}
 T0 = time.time()
 def log(*a): print(f"[{time.time()-T0:6.0f}s]", *a, flush=True)
 def fp(p):
-    p = Path(p); return {"path": str(p), "bytes": p.stat().st_size}
+    p = Path(p); return {"file": p.name, "bytes": p.stat().st_size}      # file name only: results files must not carry local paths
 
 # ------------------------------------------------------------------ load
 cells = pd.read_parquet(BASE / "data" / "cells.parquet")
 rec = json.loads((BASE / "data" / "recipe.json").read_text()); SPEC = rec["extra"]["specials"]
 R["inputs"]["cells"] = fp(BASE / "data" / "cells.parquet") | {"n": len(cells)}
 R["inputs"]["recipe_fingerprint_tokens"] = rec["fingerprint"]
-def load_flat(f, want_fp=None):
-    z = np.load(f); a = np.zeros(z["emb"].shape, np.float32)
-    a[z["ci"]] = z["emb"]; return a, str(z["fp"])
-def load_dir(d):
-    arr, fps = None, set()
+# ---- embedding identity: the fingerprint inside every embedding file must equal the fingerprint of a PINNED, self-consistent recipe
+from recipe import PreprocessingRecipe
+from dataclasses import replace as _dc_replace
+REPO = Path(__file__).resolve().parents[2] if "__file__" in globals() else Path.cwd()
+PINNED_REVISION = "1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5"          # Geneformer-V2-316M revision used for every reported run
+def load_pinned(path):
+    d = json.loads(Path(path).read_text()); want = d.pop("fingerprint"); r = PreprocessingRecipe(**d)
+    if r.fingerprint != want: raise SystemExit(f"{path}: stored fingerprint {want} does not match recipe contents ({r.fingerprint})")
+    return r
+RECIPE_TR_PATH = Path(os.environ.get("AUDIT_REPRO_RECIPE_TRAINED", REPO / "metadata" / "trained_run_recipe.json")); REC_TR = load_pinned(RECIPE_TR_PATH)
+RECIPE_RD_PATH = Path(os.environ.get("AUDIT_REPRO_RECIPE_RANDOM", REPO / "metadata" / "random_run_recipe.json")); REC_RD = load_pinned(RECIPE_RD_PATH)
+REC_TOK = load_pinned(BASE / "data" / "recipe.json")
+if REC_TR.random_init or not REC_RD.random_init: raise SystemExit("pinned recipes: trained must have random_init=False and random must have random_init=True")
+for r_, n_ in ((REC_TR, "trained"), (REC_RD, "random")):
+    if not str(r_.checkpoint).endswith("@" + PINNED_REVISION): raise SystemExit(f"{n_} recipe checkpoint {r_.checkpoint} is not the pinned revision {PINNED_REVISION}")
+    if LAYER not in (r_.extra or {}).get("layers", []): raise SystemExit(f"{n_} recipe does not list layer {LAYER}")
+_dc_replace(REC_RD, random_init=False).assert_same(REC_TR, what="random-init control vs trained")
+_dc_replace(REC_TR, fp16=REC_TOK.fp16).assert_same(REC_TOK, what="trained run vs tokenised input")
+R["provenance"] = PV.collect(__file__ if "__file__" in globals() else None, extra_files=[RECIPE_TR_PATH, RECIPE_RD_PATH, BASE / "data" / "recipe.json"])
+R["inputs"]["pinned_recipes"] = {"trained": REC_TR.fingerprint, "random": REC_RD.fingerprint, "tokens": REC_TOK.fingerprint, "checkpoint_revision": PINNED_REVISION}
+check_coverage, check_finite, check_rows, check_shape = EC.check_coverage, EC.check_rows, EC.check_rows, EC.check_shape   # check_finite kept as an alias: now also rejects all-zero rows
+EMB_DIM = 1152          # Geneformer V2-316M hidden size (REPRODUCE.md); a different width means different or damaged embeddings
+LC_MAX = None if os.environ.get("AUDIT_REPRO_LAYER_CHECK_ALL") == "1" else 12      # default: spot check of 12 evenly spaced shards; =1 checks every shard
+def load_flat(f, want_fp=None, run=None):
+    z = np.load(f); ci, emb, fp_ = z["ci"], z["emb"], str(z["fp"])      # each array is decompressed ONCE and reused below
+    nm = f"flat embedding {Path(f).name}"
+    if "layer" in z.files and int(z["layer"]) != LAYER: raise SystemExit(f"{nm}: file declares layer {int(z['layer'])}, expected {LAYER}")
+    EC.check_dim(emb, 2, EMB_DIM, nm); check_shape(ci, emb, nm); check_coverage(ci, len(cells), nm)
+    a = np.zeros(emb.shape, np.float32); a[ci] = emb; check_finite(a, nm)
+    if want_fp and fp_ != want_fp: raise SystemExit(f"{Path(f).name}: fingerprint {fp_} != expected {want_fp}")
+    # a flat file has no layer tag and all layers share one fingerprint: verify the layer against the layer-indexed shards
+    lc = EC.check_flat_layer(f, BASE / "emb" / run, LAYER, LC_MAX, n_cells=len(cells), expected_dim=EMB_DIM, flat_arrays=(ci, emb))
+    return a, fp_, lc
+def load_dir(d, want_fp=None):
+    arr, fps, seen = None, set(), []
     for f in sorted(Path(d).glob("*.npz")):
         if f.name.endswith(".tmp.npz"): continue
-        z = np.load(f); li = list(z["layers"]).index(LAYER)
-        if arr is None: arr = np.zeros((len(cells), z["emb"].shape[-1]), np.float32)
-        arr[z["cell_index"]] = z["emb"][:, li]; fps.add(str(z["fingerprint"]))
+        z = np.load(f); layers_ = list(z["layers"]); li = layers_.index(LAYER); cix, semb = z["cell_index"], z["emb"]   # one decompression each
+        EC.check_dim(semb, 3, EMB_DIM, f.name); check_shape(cix, semb, f.name)
+        if semb.shape[1] != len(layers_): raise SystemExit(f"{f.name}: {semb.shape[1]} layer slots for {len(layers_)} listed layers")
+        if arr is None: arr = np.zeros((len(cells), semb.shape[-1]), np.float32)
+        arr[cix] = semb[:, li]; fps.add(str(z["fingerprint"])); seen.append(np.asarray(cix).ravel())
+    if arr is None: raise SystemExit(f"no embedding shards in {d}")
+    check_coverage(np.concatenate(seen), len(cells), f"embedding shards in {d}"); check_finite(arr, f"embeddings in {d}")
+    if len(fps) != 1: raise SystemExit(f"{d}: shards carry {len(fps)} different fingerprints: {sorted(fps)}")
+    if want_fp and fps != {want_fp}: raise SystemExit(f"{d}: fingerprint {sorted(fps)} != pinned recipe {want_fp}")
     return arr, ",".join(sorted(fps))
 if FLAT_T:
-    E_tr, fp_tr = load_flat(FLAT_T); E_rd, fp_rd = load_flat(FLAT_R)
+    E_tr, fp_tr, lc_tr = load_flat(FLAT_T, REC_TR.fingerprint, "trained"); E_rd, fp_rd, lc_rd = load_flat(FLAT_R, REC_RD.fingerprint, "random")
+    R["inputs"]["flat_layer_check"] = {"trained": lc_tr, "random": lc_rd}
 else:
-    E_tr, fp_tr = load_dir(BASE / "emb" / "trained"); E_rd, fp_rd = load_dir(BASE / "emb" / "random")
+    E_tr, fp_tr = load_dir(BASE / "emb" / "trained", REC_TR.fingerprint); E_rd, fp_rd = load_dir(BASE / "emb" / "random", REC_RD.fingerprint)
 R["inputs"]["embedding_fingerprints"] = {"trained": fp_tr, "random": fp_rd}
 log("embeddings", E_tr.shape, fp_tr, fp_rd)
 
@@ -81,9 +130,7 @@ X = sp.csr_matrix((vals[keep].astype(np.float32), ids[keep].astype(np.int32), in
 det = np.asarray((X > 0).mean(0)).ravel() >= 0.05
 Xg = X[:, det].tocsr(); del X, z, ids, vals
 R["inputs"]["data_space_genes"] = int(det.sum())
-from sklearn.decomposition import PCA, TruncatedSVD
-try: E_pca = PCA(50, svd_solver="arpack", random_state=SEED).fit_transform(Xg).astype(np.float32); R["inputs"]["pca"] = "PCA-50 arpack, sparse"
-except (TypeError, ValueError): E_pca = TruncatedSVD(50, random_state=SEED).fit_transform(Xg).astype(np.float32); R["inputs"]["pca"] = "TruncatedSVD-50 (fallback)"
+E_pca, R["inputs"]["pca"] = PU.centered_pca(Xg, 50, SEED)   # centred PCA-50 only; no uncentred fallback exists
 log("PCA", R["inputs"]["pca"])
 
 # ------------------------------------------------------------------ design (same definitions as gf_analysis.py)
@@ -104,7 +151,7 @@ def deltas(E):
     mu = dense(M @ E); return mu[drug_conds] - mu[cond.veh.values[drug_conds]]
 act = pd.read_csv(ACT)
 assert len(act) == len(drug_conds) and (act.cond.values == drug_conds).all(), "activity csv not aligned with Design"
-active = act.active.values & (act.drug.values != INERT)
+active = act.active.values if INCLUDE_INERT else (act.active.values & (act.drug.values != INERT))
 pos = {c: k for k, c in enumerate(drug_conds)}; a_ = act.set_index("cond")
 rows = []
 for da, db, match, role in PAIRS:
@@ -166,7 +213,7 @@ B_out["n_perm"] = N_PERM; B_out["wells_table"] = {k: v.round(4).to_dict("records
 B_out["status"] = ("SUPERSEDED: pair-level label permutation treats well pairs that share physical wells as exchangeable (anti-conservative). "
                    "Kept to reproduce audit-repro-20261213-r01; see B2 below.")
 # ---- B2: shared-well-aware statistics (drug-level exact permutation; bootstrap resampling physical wells)
-MECH = {"Bortezomib": "PI", "Ixazomib citrate": "PI", "Binimetinib": "MEK", "Trametinib": "MEK", "Pimitespib": "HSP90"}
+MECH = {"Bortezomib": "PI", "Ixazomib citrate": "PI", "Binimetinib": "MEK", "Trametinib": "MEK", "Pimitespib": "HSP90"} | ({INERT: "PI"} if INCLUDE_INERT else {})
 B2 = {}
 for k in REPS:
     w = WT[k]; v = w.cos_resid.values; sm = (w.role == "same_mech").values
@@ -175,6 +222,9 @@ for k in REPS:
              "n_physical_wells": int(pd.concat([w.well_a, w.well_b]).nunique()), "n_well_pairs": int(len(w))}
 R["B2_shared_well_statistics"] = B2; log("B2", {k: (B2[k]["drug_label_permutation"]["p_one_sided"], B2[k]["shared_well_bootstrap"]["ci95"]) for k in REPS})
 R["B_well_level_permutation"] = B_out; log("B", {k: B_out[k]["cos_resid"] for k in REPS})
+if ONLY_STATS or INCLUDE_INERT:
+    R["status"]["partial"] = "blocks A, B and B2 only (leakage, vehicle and step28 blocks skipped by AUDIT_REPRO_ONLY_AB / AUDIT_REPRO_INCLUDE_INERT)"
+    _txt = json.dumps(R, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)); PV.assert_no_local_paths(_txt, "r02 results"); RG.atomic_write_text(OUT / "results.json", _txt); log("wrote partial", OUT / "results.json"); sys.exit(0)
 
 # ------------------------------------------------------------------ C leakage
 from sklearn.linear_model import LogisticRegression
@@ -347,6 +397,6 @@ for n, e, o, tol in EXP:
     st = "not computed" if o is None else ("reproduced" if tol is not None and abs(e - o) <= tol else ("see value (no tolerance set; permutation/other statistic)" if tol is None else "DIFFERS"))
     tab.append({"item": n, "quoted_in_audit_note": e, "this_run": o, "status": st})
 R["expected_vs_observed"] = tab
-(OUT / "results.json").write_text(json.dumps(R, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)))
+_txt = json.dumps(R, indent=1, default=lambda o: o.item() if hasattr(o, "item") else str(o)); PV.assert_no_local_paths(_txt, "r02 results"); RG.atomic_write_text(OUT / "results.json", _txt)
 log("wrote", OUT / "results.json")
 for r in tab: print(r)

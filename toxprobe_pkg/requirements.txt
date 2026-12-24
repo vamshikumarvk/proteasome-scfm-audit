@@ -4,6 +4,8 @@ numpy>=1.26
 pandas>=2.1
 scipy>=1.11
 scikit-learn>=1.4
+pyarrow>=14          # parquet I/O (cells.parquet, Tahoe shards); the tests and r02 scripts import it
+pytest>=8
 pyyaml>=6.0
 tqdm>=4.66
 # --- needed only for real data / real backbones, not for the synthetic smoke test ---

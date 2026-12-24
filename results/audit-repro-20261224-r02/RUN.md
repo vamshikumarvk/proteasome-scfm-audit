@@ -1,0 +1,9 @@
+# audit-repro-20261224-r02
+
+Output of `scripts/runs/audit_repro_20261224_r02.py` (seed 0, layer 17, 83,969 cached cell embeddings, 1,309 headline rows, 21 physical wells, 30 well pairs). Created 2026-12-24T03:09Z from the local workspace inputs; local absolute paths were removed from `results.json`.
+
+Read first: block `B2_shared_well_statistics` (drug-label permutation over 15 assignments, minimum one-sided p = 1/15 = 0.0667; shared-well bootstrap). Block `B_well_level_permutation` is the legacy pair-level permutation, kept in the file but marked SUPERSEDED and not to be quoted.
+
+`rerun_with_integrity_checks_A_B2.json` is a rerun of blocks A and B2 after the embedding-integrity and pinned-recipe checks were added: both pass on the real embeddings and reproduce this run (trained and random-init identically, PCA-50 to about 1e-7, ARPACK noise). Ixazomib inclusion sensitivity is in `../audit-repro-20261224-r03-ixazomib-included/`. See `AUDIT_LOG.md#reanalysis-status`.
+
+**Provenance gap.** Exact code revision NOT recorded and not recoverable: this output was produced 2026-12-24 from the local workspace on top of commit `a4767b3` with uncommitted edits to `audit_repro_20261224_r02.py`, `wellstats_20261224_r01.py` and `gf_analysis.py`, before the provenance block existed (so no file hashes, command line or package versions were stored). What can be said: the headline numbers it contains were reproduced to 4 decimals by later reruns of the hardened script. `rerun_with_integrity_checks_A_B2.json` is one of them, but it was also produced before the provenance block existed, so it carries no code hashes either. Later reruns that did record a provenance block (a full 300-shard layer check, 2026-12-24) wrote to scratch folders that were not kept. No kept file therefore carries code hashes for these numbers. The environment was the local `gf_gpu_venv` (numpy 2.5.5, scikit-learn 1.10.0).

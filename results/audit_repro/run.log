@@ -11,7 +11,7 @@
 [   215s] C dmso plate3 {'trained': 0.733, 'pca50': 0.676, 'random': 0.593, 'gene_count': 0.524}
 [   414s] C done {'dmso_vs_dmso': 0.07458460679566892, 'mek_pair': 0.1124318571969708}
 [   419s] D {'trained_L17': {'mech_gap': 0.2429872350572927, 'gap_resid': 0.30379635223085005}, 'random_L17': {'mech_gap': 0.011126233206334046, 'gap_resid': 0.029461777232964004}, 'pca50': {'mech_gap': 0.3001593218087993, 'gap_resid': 0.3990552861480032}, 'expression_log1p': {'mech_gap': 0.13361186815297443, 'gap_resid': 0.14439766086635009}}
-[   422s] wrote /tmp/ab/out/results.json
+[   422s] wrote <local path removed>/results.json
 {'item': 'A trained gap_resid', 'quoted_in_audit_note': 0.329, 'this_run': 0.3293888563983942, 'status': 'reproduced'}
 {'item': 'A random gap_resid', 'quoted_in_audit_note': -0.017, 'this_run': -0.01673523768281837, 'status': 'reproduced'}
 {'item': 'A PCA-50 gap_resid', 'quoted_in_audit_note': 0.455, 'this_run': 0.4552059529528625, 'status': 'reproduced'}

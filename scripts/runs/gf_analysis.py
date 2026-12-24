@@ -36,6 +36,7 @@ from __future__ import annotations
 import argparse
 import warnings
 import json
+import os
 import sys
 from dataclasses import replace
 from pathlib import Path
@@ -43,6 +44,9 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import scipy.sparse as sp
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pcautil_20261224 import centered_pca  # noqa: E402
+from runguard_20261224 import prepare_out  # noqa: E402
 from scipy.stats import spearmanr
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -432,8 +436,9 @@ def main():
     ap.add_argument("--emb", required=True, type=Path)
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--boot", type=int, default=1000)
+    ap.add_argument("--overwrite", action="store_true", help="allow writing into an output folder that already holds results")
     a = ap.parse_args()
-    a.out.mkdir(parents=True, exist_ok=True)
+    a.out = prepare_out(a.out, overwrite=a.overwrite)
 
     tok, tr_rec, rd_rec, layers = check_recipes(a.data, a.emb)
     if HEADLINE_LAYER not in layers:
@@ -453,23 +458,15 @@ def main():
     ref_cos_adj = pd.Series(cos_rows(ds["delta_z_adj"][units.ka], ds["delta_z_adj"][units.kb]),
                             index=units.index)
 
-    results = {"recipe": {"tokens": tok.fingerprint, "trained": tr_rec.fingerprint,
+    from provenance_20261224 import collect as _collect_provenance
+    results = {"provenance": _collect_provenance(__file__), "recipe": {"tokens": tok.fingerprint, "trained": tr_rec.fingerprint,
                           "random": rd_rec.fingerprint, "dtype_fp16": tr_rec.fp16},
                "n_cells": int(len(cells)), "n_genes_data_space": ds["n_genes"],
                "headline_layer": HEADLINE_LAYER, "reps": {}}
 
     # data space is the reference; its own "comparison" gives the target pattern
     reps = {"data_z": ds["delta_z"], "data_z_gcadj": ds["delta_z_adj"], "data_log1p": ds["delta_raw"]}
-    pca = None
-    try:
-        from sklearn.decomposition import PCA
-        pca = PCA(50, svd_solver="arpack", random_state=SEED).fit_transform(ds["Xg"])
-        pca_note = "PCA-50, implicit centring on sparse input"
-    except (TypeError, ValueError):
-        from sklearn.decomposition import TruncatedSVD
-        pca = TruncatedSVD(50, random_state=SEED).fit_transform(ds["Xg"])
-        pca_note = "TruncatedSVD-50 (this sklearn cannot centre sparse PCA)"
-    pca = pca.astype(np.float32)
+    pca, pca_note = centered_pca(ds["Xg"], 50, SEED)   # centred PCA-50 only; no uncentred fallback exists
     results["pca"] = pca_note
 
     # Both runs held as float16 (~1.4 GB each); one layer is widened to float32 at a time.
@@ -581,7 +578,10 @@ def main():
                                "drug. Bootstrap CIs resample cell lines and understate well-level "
                                "uncertainty. Bortezomib vs ixazomib citrate is cross-plate by "
                                "design (plates 1-3 vs 10-12); plate offset measured +0.040.")
-    (a.out / "results.json").write_text(json.dumps(results, indent=1, default=float))
+    _txt = json.dumps(results, indent=1, default=float)
+    from provenance_20261224 import assert_no_local_paths
+    assert_no_local_paths(_txt, "gf_analysis results")
+    (a.out / "results.json").write_text(_txt)
     print("wrote", a.out)
 
 

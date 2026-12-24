@@ -65,15 +65,15 @@ if SYNTH:
                             "pca50": rng.normal(size=(n, 50)).astype(np.float32),
                             "random": rng.normal(size=(n, 64)).astype(np.float32)}
 else:
-    from sklearn.decomposition import PCA, TruncatedSVD
+    from sklearn.decomposition import PCA
     tok, tr_rec, rd_rec, layers = G.check_recipes(Path(DATA), Path(EMB))
     X = G.expression_matrix(Path(DATA), tok.extra["specials"], len(cells))
     det = np.asarray((X > 0).mean(0)).ravel() >= 0.05
     Xg = X[:, det].tocsr()
     try:
         pca = PCA(50, svd_solver="arpack", random_state=G.SEED).fit_transform(Xg)
-    except (TypeError, ValueError):
-        pca = TruncatedSVD(50, random_state=G.SEED).fit_transform(Xg)
+    except (TypeError, ValueError) as e:   # 2026-12-24: the uncentred TruncatedSVD fallback was removed (it would be mislabelled PCA-50)
+        raise SystemExit(f"centred sparse PCA unavailable ({e}); no uncentred fallback")
     li = layers.index(LAYER)
     trained = G.load_run(Path(EMB) / "trained", len(cells), tr_rec.fingerprint, layers)[:, li].astype(np.float32)
     random_ = G.load_run(Path(EMB) / "random", len(cells), rd_rec.fingerprint, layers)[:, li].astype(np.float32)

@@ -1,0 +1,38 @@
+{
+ "normalization": "log1p_cp10k",
+ "encoding": "geneformer_rank_value",
+ "gene_id_namespace": "ensembl",
+ "seq_len": 4096,
+ "n_input_genes": 4096,
+ "sentinel_stripped": true,
+ "hvg_selection": null,
+ "backbone": "geneformer",
+ "checkpoint": "ctheodoris/Geneformer/Geneformer-V2-316M@1f7fbae4e469a5f4f1af8c111a529cfe1b3829f5",
+ "random_init": true,
+ "fp16": true,
+ "pooling": "mean_excluding_cls_eos",
+ "token_dictionary_sha": "67c445f4385127ad",
+ "gene_median_dictionary_sha": "a51c53f6a771d645",
+ "mask_label_genes": false,
+ "n_label_genes_masked": 0,
+ "extra": {
+  "note": "model-side fields (random_init, fp16) are set per run on Colab",
+  "specials": {
+   "pad": 0,
+   "cls": 2,
+   "eos": 3
+  },
+  "pca_input": "log1p(count / all-gene total * 1e4) of the tokenized genes",
+  "layers": [
+   0,
+   4,
+   8,
+   12,
+   16,
+   17,
+   18
+  ],
+  "seed": 0
+ },
+ "fingerprint": "58e904eb4959ee8c"
+}

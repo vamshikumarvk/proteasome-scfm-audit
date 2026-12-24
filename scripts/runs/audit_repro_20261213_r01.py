@@ -79,9 +79,9 @@ X = sp.csr_matrix((vals[keep].astype(np.float32), ids[keep].astype(np.int32), in
 det = np.asarray((X > 0).mean(0)).ravel() >= 0.05
 Xg = X[:, det].tocsr(); del X, z, ids, vals
 R["inputs"]["data_space_genes"] = int(det.sum())
-from sklearn.decomposition import PCA, TruncatedSVD
+from sklearn.decomposition import PCA
 try: E_pca = PCA(50, svd_solver="arpack", random_state=SEED).fit_transform(Xg).astype(np.float32); R["inputs"]["pca"] = "PCA-50 arpack, sparse"
-except (TypeError, ValueError): E_pca = TruncatedSVD(50, random_state=SEED).fit_transform(Xg).astype(np.float32); R["inputs"]["pca"] = "TruncatedSVD-50 (fallback)"
+except (TypeError, ValueError) as e: raise SystemExit(f"centred sparse PCA unavailable ({e}); 2026-12-24: the uncentred TruncatedSVD fallback was removed (it would be mislabelled PCA-50)")
 log("PCA", R["inputs"]["pca"])
 
 # ------------------------------------------------------------------ design (same definitions as gf_analysis.py)
