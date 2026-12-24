@@ -309,6 +309,7 @@ def unit_table(D: Design, act: pd.DataFrame) -> pd.DataFrame:
                 continue
             out.append(dict(pair=f"{da} | {db}", role=role, match=match, cell_line=r.cell_line,
                             well=(r.plate if match == "plate" else f"{r.plate_a}/{r.plate_b}"),
+                            plate_a=(r.plate if match == "plate" else r.plate_a), plate_b=(r.plate if match == "plate" else r.plate_b),
                             ka=pos[r.cond_a], kb=pos[r.cond_b], both_active=both,
                             min_auc=float(min(a.loc[r.cond_a, "auc"], a.loc[r.cond_b, "auc"]))))
     return pd.DataFrame(out)

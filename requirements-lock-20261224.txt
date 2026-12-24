@@ -1,0 +1,8 @@
+# Versions actually used to run the lightweight path below on 2026-12-24 (Python 3.10.12, Linux).
+# Covers: scripts/repro/reproduce_headline_*.py, scripts/figures/make_summary_figure_*.py, toxprobe_pkg/tests/test_wellstats.py.
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.9
+pytest>=8        # not installed where this lock was produced; tests ran with a minimal runner. Pin after your first run.
+# NOT pinned (versions of the Colab runs were not recorded): torch, transformers, scikit-learn, scipy, pyarrow.
+# Run `pip freeze` in the Colab runtime that produces the r02 outputs and append the result here.

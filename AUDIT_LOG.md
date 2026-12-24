@@ -80,3 +80,26 @@ Raw data and model weights are not included; `scripts/fetch/` and `toxprobe_pkg/
 ## Citations
 
 **Citations.** Well-level non-independence in Tahoe-100M: Huang, arXiv:2611.01604 (the bibliography entry records no author list). Phan (DataXight blog, Dec 2026; hidden well-position effect in Tahoe-100M), DenAdel et al. (*Nature Methods* 2026; pretraining dataset size and diversity for scFMs, doi:10.1038/s41592-026-03120-y), Kedzierska et al. (*Genome Biology* 2025; zero-shot scFMs vs PCA, doi:10.1186/s13059-025-03574-x), Miller et al. (*Nature Biotechnology* 2026; perturbation models vs baselines on calibrated metrics, doi:10.1038/s41587-026-03307-w): full entries in `literature/bibliography.md` §9. Signal-injection detection floors: Qiu & Zhao 2026 (doi 10.64898/2026.08.04.732812). The distinction drawn here between what can be decoded and what has been shown causally is inspired by Srivastava, Krishna, Singh & Singh, *Probing isn't Causality in Molecular Models* (AI4DD at NeurIPS 2026), which studies molecular encoders (Uni-Mol, MolCLR) and uses no single-cell data. Static-embedding baselines on CRISPRi screens: Yanovsky & Chernomoretz (ICBINB-BIO, OpenReview FqezsO78Un). Proteasome feedback mechanism: Steffen et al. 2010 *Mol Cell* (PMID 20932482).
+
+## Reanalysis status
+
+Added 2026-12-24. Well-level inference is withdrawn from the README headline pending a rerun of the code below on the raw Tahoe-100M embeddings (not in this repo).
+
+**Defects found in the well-level code** (`audit_repro_20261213_r01.py`, `detfloor_wells_20261213_r01.py`, `gf_analysis.py`):
+1. A "well" was keyed by the plate label (plate-matched pairs) or `plateA/plateB` (dose-matched pairs). The physical well of each drug (drug on a plate) was not recorded, so the two drugs' wells were not identifiable.
+2. The same physical well (e.g. bortezomib on plate 1) appears in several well pairs. The pair-level label permutation therefore permuted non-exchangeable units and is anti-conservative.
+3. The well bootstrap in `detfloor_wells` resampled pair keys, not physical wells, so its interval does not reflect well-level sampling.
+
+**Fixes:** `scripts/runs/wellstats_20261224_r01.py` (physical well id `drug@plate` for both drugs; bootstrap that resamples physical wells with pair weight = product of multiplicities; exact drug-level label permutation). With five drugs and classes of size 2/2/1 there are 15 distinct assignments, so the smallest attainable one-sided p is 1/15 = 0.067: this design cannot reach p < 0.05 at the well level, whatever the data. `gf_analysis.unit_table` now also returns `plate_a`, `plate_b`. New runs: `audit-repro-20261224-r02` (`audit_repro_20261224_r02.py`, block `B2_shared_well_statistics`) and `detfloor-wells-20261224-r02` (`detfloor_wells_20261224_r02.py`). Regression tests: `toxprobe_pkg/tests/test_wellstats.py`.
+
+**Status of the rerun:** code and tests written; the two r02 scripts have **not** been run on the real embeddings yet, so no r02 numbers exist.
+
+**Superseded results (kept for the record, not for citation):**
+| Result | Source | Why superseded |
+|---|---|---|
+| Well permutation p: trained 0.0062, PCA-50 0.0004, random-init 0.109 | `audit-repro-20261213-r01` block B | pair-level permutation over wells that share physical wells |
+| PCA over trained, T = -0.218 vs floor 0.185, p 0.0002, CI -0.32 to -0.14 | `detfloor-wells-20261213-r01` | same permutation scheme; bootstrap resampled pair keys |
+| Trained over random-init, T = +0.220 vs floor 0.295, p 0.032, CI 0.014 to 0.50 | `detfloor-wells-20261213-r01` | same |
+| Detection floors quoted for the well-level comparisons | same | depend on the superseded permutation null |
+
+The previous script versions are in `scripts/runs/superseded/`. Point estimates (gap_resid, DMSO leakage AUROC, independent-vehicle gaps) and cell-line bootstrap intervals are unaffected by these defects. Earlier wording in this log that says "matched severity" refers to cell-line matching on dose or plate with the lenient activity filter, not to a measured severity match.
